@@ -11,13 +11,27 @@
 * **_Want_** = Menor prioridade, requisitos desejáveis para o projeto.
 
 ## Requisitos Funcionais:
-
+#### Chat
 | ID | Descrição | Prioridade |
 |--|--|--|
-| RF1 |  | _MUST_ |
-| RF1 |  | _MUST_ |
-| RF1 |  | _MUST_ |
-| RF1 |  | _MUST_ |
-| RF1 |  | _MUST_ |
-| RF1 |  | _MUST_ |
-| RF1 |  | _MUST_ |
+#### Servidor
+| ID | Descrição | Prioridade |
+|--|--|--|
+#### Configurações do aplicativo
+| ID | Descrição | Prioridade |
+|--|--|--|
+#### Conta do Usuário
+| ID | Descrição | Prioridade |
+|--|--|--|
+
+## Requisitos Não-Funcionais:
+| ID | Descrição | Prioridade |
+|--|--|--|
+| RNF1 | O sistema deve permitir o uso parcial do software, pela versão web, ao usuário não cadastrado | MUST |
+| RNF2 | O sistema deve proporcionar mais segurança nas conexões | MUST |
+| RNF3 | O sistema deve permitir fácil interação entre o aplicativo e os jogos instalados | MUST |
+| RNF4 | O sistema deve proporcionar uma interface intuitiva | MUST |
+| RNF5 | O sistema deve proporcionar baixa latência nas conversas de voz e vídeo | SHOULD |
+| RNF6 | O sistema deve ser multiplataforma (Android, iOS, Windows, macOS e Linux) | SHOULD |
+| RNF7 | O sistema deve proporcionar qualidade no compartilhamento de tela | COULD |
+| RNF8 | O sistema deve transmitir as alterações do sistema de forma informal | COULD |
