@@ -4,7 +4,7 @@
 
 #### Módulo II - Pré-Rastreabilidade
  * [RichPicture](https://github.com/Discord-Requisitos-2018-2/discord/wiki/RichPicture)
- * [Argumentação]
+ * [Argumentação](https://github.com/Discord-Requisitos-2018-2/discord/wiki/)
 
 ### Módulo III - Elicitação
  *
