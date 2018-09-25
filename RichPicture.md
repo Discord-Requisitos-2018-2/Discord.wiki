@@ -13,8 +13,12 @@
 
 
 ### RichPictures de Conexões
-[[Rich Picture/Rich-picture-spotify.png|Conexão spotify]]
+[[Rich Picture/Rich-picture-spotify.png|Conexão steam]]
+* Rich Picture conexão-spotify
 
 [[Rich Picture/Rich-picture-steam.png|Conexão steam]]
+* Rich Picture conexão-steam
 
-[[Rich Picture/Rich-picture-spotify.png|Conexão spotify]]
+
+[[Rich Picture/Rich-picture-twitch.png|Conexão twitch]]
+* Rich Picture conexão-spotify
