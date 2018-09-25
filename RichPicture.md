@@ -21,4 +21,4 @@
 
 
 [[Rich Picture/Rich-picture-twitch.png|Conexão twitch]]
-* Rich Picture conexão-spotify
+* Rich Picture conexão-twitch
