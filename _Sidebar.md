@@ -7,5 +7,4 @@
  * [Argumentação](https://github.com/Discord-Requisitos-2018-2/discord/wiki/)
 
 #### Módulo III - Elicitação
- *
- *
+[MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/MoSCoW)
