@@ -10,5 +10,5 @@
 <details><summary>MoSCoW</summary><br>
 
 - [Priorização MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/MoSCoW)
-- [Conflitos Moscow]()
+- [Conflitos MoSCoW]()
 </details>
