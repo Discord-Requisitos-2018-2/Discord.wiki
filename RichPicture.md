@@ -4,7 +4,7 @@
 |--|--|--|--|
 | Caio Oliveira | 03/09/2018 | Criação do documento | 1.0 |
 | Caio Oliveira | 24/09/2018 | Criação da introdução, adição RichPictures de conexões | 1.1 |
-|Byron Kamal| 26/09/2018| Adição de Rich Picture - Bot Discor|1.2|
+|Byron Kamal| 26/09/2018| Adição de Rich Picture - Bot Discord|1.2|
 
 
 
