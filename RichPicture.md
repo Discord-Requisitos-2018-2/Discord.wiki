@@ -13,7 +13,7 @@
 >RichPicture é um artefato usado para entender de forma visual o fluxo e a complexidade de uma situação. Geralmente usado na fase de pré-rastreabilidade para analisar problemas e expressar ideias.
 
 # Geral
-### Conexões
+## Conexões
 [[Rich Picture/Rich-picture-spotify.png|Conexão steam]]
 * Rich Picture conexão-spotify
 
@@ -24,5 +24,5 @@
 [[Rich Picture/Rich-picture-twitch.png|Conexão twitch]]
 * Rich Picture conexão-twitch
 
-### Bot
+## Bot
  <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/Bot-Rich_Picture-ByronKamal.png"/>
