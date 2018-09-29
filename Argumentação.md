@@ -5,4 +5,4 @@
 >ACE é um framework utilizado para verificar e estruturar a validade dos argumentos e artefatos discutidos em uma reunião envolvendos as pessoas interessadas no projeto.
  
 ### "Por que utiliza um Bot?"
-![Bot-argumentação](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Bot-Argumenta%C3%A7%C3%A3o-ByronKamal.png)
+![Bot-argumentação](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Bot-argumenta%C3%A7%C3%A3o.jpg)
