@@ -3,6 +3,7 @@
 |--|--|--|--|
 | Caio Oliveira | 03/10/2018 | Criação do documento | 0.1 |
 | Byron Kamal e Igor Veludo | 03/10/2018 | Adição UC01 até UC05 | 0.2 |
+| Caio Oliveira | 03/10/2018 | Adição UC06 até UC09 | 0.3 |
 
 # Especificação dos Casos de Uso
 
@@ -163,5 +164,52 @@ Senha|De 6 até 218 caracteres|Sim|
 2. Nenhum resultado é retornado. 	
 
 **Pós-condições:** Amigo encontrado na busca.
+
+## UC06 -  Convidar para servidor
+||  |
+|--|--|
+|**Descrição**  | Esse caso permite o usuário convidar algum usuário para participar de um servidor. |
+|**Ator(es)**  | Usuário. |
+|**Pré-Requisito**  |<ul> <li>Estar logado no discord</li> <li>Ter permissão</li></ul>  |
+|**Fluxo Principal**  | <ol><li>Usuário entra no servidor.</li><li>Usuário abre aba opções do servidor.</li><li>Usuário</li><li>Usuário envia link para quem deseja convidar.</li></ol>|
+|**Fluxo Alternativo**  | **FA01**  <ol><li>Usuário vai na lista de amigos</li><li>Clica em qual amigo deseja convidar para servidor</li><li>Escolhe qual para servidor deseja convidar </li></ol> **FA02** <ol><li>Usuário entra no servidor</li><li>Usuário entra na opção de convite instantâneo</li><li>Usuário envia link para quem deseja convidar.</li></ol>|
+|**Fluxo Exceção**  | **FE01 - Usuário perde permissão de enviar convites** <ol><li>Usuário abre na aba de opção de servidor</li><li>Usuário não possui mais a opção de convidar usuários </li></ol>|
+|**Pós-Condições**  | Usuário que recebeu convite pode acessar servidor. 
+
+
+## UC07 - Enviar Arquivo
+
+| | |
+| ---- | ---- |
+| **Descrição** | Esse caso permite que o usário envie para um amigo ou servidor um arquivo.  |
+| **Ator(es)** | Usuário |
+| **Pré-Requisitos** | <ul><li>Estar logado no discord</li><li>Possuir arquivos que deseja enviar</li></ul> |
+| **Fluxo Principal** | <ol><li>O usuário entra no chat privado/servidor que deseja enviar o arquivo</li><li>Clica no botão de enviar arquivos na barra de mensagem.</li><li>Escolhe o arquivo que deseja enviar</li><li>Adiciona um comentário ao arquivo</li><li>Clica no botão enviar</li></ol>|
+| **Fluxo Alternativo** | <ol><li>Usuário arrasta arquivo que deseja enviar no chat privado/servidor que deseja enviar arquivo</li><li>Adiciona um comentário ao arquivo</li><li>Clica no botão enviar</li></ol> |
+| **Fluxo de Exceção** | - |
+| **Pós-condições** | Usuários que receberam o arquivo podem baixar o arquivo. |
+
+## UC08 - Adicionar método de pagamento
+
+|  |  |
+|--|--|
+|**Descrição**  | Nesse caso o usuário pode adicionar métodos de pagamento para fazer compras dentro do discord |
+|**Ator(res)**  | <ul><li>Usuário</li> <li>Sistema</li></ul>|
+|**Pré-Requisito**  | <ul><li>Estar logado no discord</li><li>Possuir método de pagamento válido</li></ul> |
+|**Fluxo Principal**  | <ol><li>Usuário abre aba de configurações</li><li>Usuário abre secção de "billing"</li><li>Usuário clica em adicionar pagamento</li><li>Escolhe entre cartão de crédito ou paypal</li><ol> **Fluxo do Cartão**<li>Usuário digita informações do cartão</li><li>Usuário digita informações do endereço de cobrança</li></ol><ol>**Fluxo do Paypal**<li>Discord abre página do paypal</li><li>Usuário autoriza o uso do Discord no paypal </li></ol></ol> |
+|**Fluxo Alternativo**  | - |
+|**Fluxo de Exceção**  | **FE01 - Informações do cartão incorretas** <ol><li>Usuário digita informação do cartão incorreta</li><li>Discord informa que informação está incorreta e não deixa prosseguir</li></ol> |
+|**Pós-condições**  | Usuário possui método de pagamento para efetuar ccompras dentro do Discord |
+
+## UC09 - Iniciar chamada
+|  |  |
+|--|--|
+|**Descrição**  | Nesse caso o usuário incia chamada |
+|**Ator(res)**  | Usuário |
+|**Pré-Requisito**  | Estar logado no discord |
+|**Fluxo Principal**  | <ol><li>Usuário abre lista de amigos</li><li>Usuário abre conversa com amigo que deseja inciar uma chamada</li><li>Usuário escolhe entre chamada de vídeo/áudio</li><li>Clica no botão  para iniciar o tipo de chamada escolhido</li></ol> |
+|**Fluxo Alternativo**  | **FA01** <ol><li>Usuário abre lista de amigo</li><li>Usuário clica com botão direito no amigo em que deseja inciar chamada</li><li>Usuário clica na opção iniciar chamada</li></ol> |
+|**Fluxo de Exceção**  | **FE01 - Usuário bloqueado** <ol><li>Usuário tenta iniciar chamada com amigo</li><li>Discord abre um mensagem de erro</li><li>Usuário volta à lista de amigos</li></ol>|
+|**Pós-condições**  | Usuário está dentro da chamada com amigo que iniciou a chamda |
 
 
