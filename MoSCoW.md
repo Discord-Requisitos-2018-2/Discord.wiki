@@ -112,4 +112,5 @@
 | RNF7 | O sistema deve proporcionar qualidade no compartilhamento de tela | COULD |
 | RNF8 | O sistema deve transmitir as alterações do sistema de forma informal | COULD |
 
-**Para ouvir O áudio completo da reunião de priorização de requisitos utilizando MOSCOW clique [aqui](https://drive.google.com/file/d/1yIo2sG3DNAyxz95kUA29iJZ65sQZpV7w/view?usp=sharing).**
+-------
+**Para ouvir o áudio completo da reunião de priorização de requisitos clique [aqui](https://drive.google.com/file/d/1yIo2sG3DNAyxz95kUA29iJZ65sQZpV7w/view?usp=sharing).**
