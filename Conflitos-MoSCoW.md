@@ -16,4 +16,4 @@
 ### Conflito 2 - Chamada de Video
 ![Conflito 2 - Chamada de Video](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Conflito%20MoSCoW/Conflito%202%20-%20Chamada%20de%20Video.jpg)
 
-**Para ouvir O áudio completo da reunião de priorização de requisitos utilizando MOSCOW clique [aqui](https://drive.google.com/file/d/1yIo2sG3DNAyxz95kUA29iJZ65sQZpV7w/view?usp=sharing).**
+**Para ouvir o áudio completo da reunião de priorização de requisitos (utilizando MOSCOW) clique [aqui](https://drive.google.com/file/d/1yIo2sG3DNAyxz95kUA29iJZ65sQZpV7w/view?usp=sharing).**
