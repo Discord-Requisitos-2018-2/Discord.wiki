@@ -11,3 +11,6 @@
 - [Priorização MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/MoSCoW)
 - [Conflitos MoSCoW]()
 </details>
+
+#### Módulo IV - Modelagem
+- [Especificação dos Casos de Uso](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
