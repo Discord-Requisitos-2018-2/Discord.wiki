@@ -5,11 +5,13 @@
 #### Módulo II - Pré-Rastreabilidade
  * [RichPicture](https://github.com/Discord-Requisitos-2018-2/discord/wiki/RichPicture)
  * [Argumentação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Argumentação)
+ *[]
 #### Módulo III - Elicitação
+-[Elicitação de Requisitos(técnicas por módulos)](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos-(t%C3%A9cnicas-por-m%C3%B3dulos))
 <details><summary>MoSCoW</summary><br>
 
 - [Priorização MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/MoSCoW)
-- [Conflitos MoSCoW]()
+- [Conflitos MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Conflitos-MoSCoW)
 </details>
 
 #### Módulo IV - Modelagem
