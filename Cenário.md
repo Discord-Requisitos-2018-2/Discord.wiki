@@ -1,10 +1,10 @@
 ## Histórico de Versão
-| Responsável | Data | Descrição | Versão |
+| Data | Autor | Descrição | Versão |
 |--|--|--|--|
-| Byron Kamal | 04/10/2018 | Criação do documento e adição de alguns cenários| 0.1 |
+| 04/10/2018 | Byron Kamal | Criação do documento e adição de alguns cenários| 0.1 |
 
 # Canários
-> A utilização da técnica de cenário leva em consideração aspectos de usabilidade e nele é descrito, em linguagem natural, as interações que ocorrem entre o sistema e o usuário em um determinado contexto com pré e pós condições, bem como definir uma parte comportamental do sistema. 
+A utilização da técnica de cenário leva em consideração aspectos de usabilidade e nele é descrito, em linguagem natural, as interações que ocorrem entre o sistema e o usuário em um determinado contexto com pré e pós condições, bem como definir uma parte comportamental do sistema. 
 
 <br/>
 
