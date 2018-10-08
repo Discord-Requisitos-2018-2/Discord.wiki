@@ -8,7 +8,7 @@
 1. [Introdução](#1introdução)  
 2. [Argumentação](#2argumentação)  
    2.1 [Bot](#21-por-que-utilizar-um-bot)<br>
-   2.2 [Servidor](#22-
+   2.2 [Servidor](#22-por-que-usar-um-servidor)
 
 
 ## 1.Introdução
@@ -17,6 +17,8 @@ ACE é um framework utilizado para verificar e estruturar a validade dos argumen
 ## 2.Argumentação
 ### 2.1 "Por que utilizar um Bot?"
 ![Bot-argumentação](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Bot-argumenta%C3%A7%C3%A3o.jpg)
+>Autor: Byron Karnal
 
 ### 2.2 "Por que usar um servidor?"
-
+[[Argumentacao/ArgumentaçãoDiscordServidorMiguel.jpg]]
+>Autor: Miguel Alves
