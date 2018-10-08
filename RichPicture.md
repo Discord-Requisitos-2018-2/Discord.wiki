@@ -62,4 +62,5 @@ RichPicture é um artefato usado para entender de forma visual o fluxo e a compl
 
 ### 2.7 Utilização diária
  <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/rich_picture_utilizacao_diaria.png"/>
+
 >Autor: João Pedro Mota
