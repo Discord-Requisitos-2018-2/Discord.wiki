@@ -9,6 +9,7 @@
 |08/10/2018| Miguel Alves, Igor Aragão e William Almeida | Adição do Rich Picture Geral do Discord | 0.5 |
 |08/10/2018| Miguel Alves | Refatoração do Documento | 0.6 |
 |08/10/2018| Miguel Alves | Adição do RichPicture Servidor e criação do sumário| 0.7 |
+|08/10/2018| João Pedro Mota |  Adição do Rich Picture da utilização diária | 0.8|
 
 
 # Sumário
@@ -19,7 +20,8 @@
   2.3 [Configuração de Usuário](#23-configuração-de-usuário)<br>
   2.4 [Conexões](#24-conexões)<br>
   2.5 [Bot](#25-bot)<br>
-  2.6 [Servidor](#26-servidor)
+  2.6 [Servidor](#26-servidor)<br>
+  2.7 [Utilização diária](#27-utilização-diária)<br>
 
 
 ## 1.Introdução
@@ -52,8 +54,12 @@ RichPicture é um artefato usado para entender de forma visual o fluxo e a compl
 ### 2.5 Bot
  <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/Bot-Rich_Picture-ByronKamal.png"/>
 
->Autor: Byron Karnal
+>Autor: Byron Kamal
 
 ### 2.6 Servidor
 [[Rich Picture/RichPictureDiscordServidorMiguel.jpg]]
 >Autor: Miguel Alves
+
+### 2.7 Utilização diária
+ <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/rich_picture_utilizacao_diaria.png"/>
+>Autor: João Pedro Mota
