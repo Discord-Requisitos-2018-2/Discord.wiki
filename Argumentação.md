@@ -20,5 +20,5 @@ ACE é um framework utilizado para verificar e estruturar a validade dos argumen
 >Autor: Byron Karnal
 
 ### 2.2 "Por que usar um servidor?"
-[[Argumentacao/ArgumentaçãoDiscordServidorMiguel.jpg]]
+[[Argumentacao/ArgumentacaoDiscordServidorMiguel.jpg]]
 >Autor: Miguel Alves
