@@ -5,12 +5,14 @@
 |08/10/2018| Miguel Alves | Adição da argumentação de Servidor |0.3|
 |08/10/2018| Miguel Alves, Igor Aragão e William Almeida | Adição da argumentação Diferencial do Discord | 0.4|
 |08/10/2018| João Pedro Mota, Byron Kamal e Igor Veludo |  Adição da argumentação Monetização do Discord | 0.5|
+|08/10/2018| William Almeida |  Adição da argumentação do Sistema de Parceria Discord | 0.6|
 # Sumário
 1. [Introdução](#1introdução)  
 2. [Argumentação](#2argumentação) <br>
    2.1 [Diferencial](#21-diferencial-discord)<br> 
    2.2 [Bot](#22-por-que-utilizar-um-bot)<br>
-   2.3 [Servidor](#23-por-que-usar-um-servidor)
+   2.3 [Servidor](#23-por-que-usar-um-servidor)<br>
+   2.5 [Sistema de Parceria](#25-porque-ser-parceiro-do-discord)<br>
 
 
 ## 1.Introdução
@@ -32,3 +34,7 @@ ACE é um framework utilizado para verificar e estruturar a validade dos argumen
 ### 2.4 "Monetização Discord"
 ![Monetizacao Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Money-argumentacao.jpg)
 >Autores: João Pedro Mota, Byron Kamal e Igor Veludo
+
+### 2.5 "Porque ser parceiro do Discord?"
+![Sistema Parceria Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/sistem_parceria_argumentacao.jpg)
+>Autor: William Almeida
