@@ -2,23 +2,29 @@
 |--|--|--|--|
 |28/09/2018| Byron Karnal | Criação de documento e adição da argumentação do Bot |0.1|
 |08/10/2018| Miguel Alves | Refatoração do documento |0.2|
-|08/10/2018| Miguel Alves | Adição argumentação de Servidor |0.3|
+|08/10/2018| Miguel Alves | Adição da argumentação de Servidor |0.3|
+|08/10/2018| Miguel Alves, Igor Aragão e William Almeida | Adição da argumentação Diferencial do Discord | 0.4|
 
 # Sumário
 1. [Introdução](#1introdução)  
-2. [Argumentação](#2argumentação)  
-   2.1 [Bot](#21-por-que-utilizar-um-bot)<br>
-   2.2 [Servidor](#22-por-que-usar-um-servidor)
+2. [Argumentação](#2argumentação) <br>
+   2.1 [Diferencial](#21-diferencial-discord)<br> 
+   2.2 [Bot](#22-por-que-utilizar-um-bot)<br>
+   2.3 [Servidor](#23-por-que-usar-um-servidor)
 
 
 ## 1.Introdução
 ACE é um framework utilizado para verificar e estruturar a validade dos argumentos e artefatos discutidos em uma reunião envolvendo as pessoas interessadas no projeto.
  
 ## 2.Argumentação
-### 2.1 "Por que utilizar um Bot?"
+### 2.1 "Diferencial Discord"
+[[Argumentacao/ArgumentacaoDiferencial.png]]
+>Autores: Miguel Alves, Igor Aragão e William Almeida
+
+### 2.2 "Por que utilizar um Bot?"
 ![Bot-argumentação](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Bot-argumenta%C3%A7%C3%A3o.jpg)
 >Autor: Byron Karnal
 
-### 2.2 "Por que usar um servidor?"
+### 2.3 "Por que usar um servidor?"
 [[Argumentacao/ArgumentacaoDiscordServidorMiguel.jpg]]
 >Autor: Miguel Alves
