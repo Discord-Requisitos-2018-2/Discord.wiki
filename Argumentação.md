@@ -1,8 +1,18 @@
-|   Data   |  Versão  |        Descrição       |          Autor(es)          |
-|:--------:|:--------:|:----------------------:|:---------------------------:|
-|28/09/2018| 0.1      | Criação de documento e adição da argumentação do Bot| Byron Kamal |
+|   Data   | Autor(es) | Descrição | Versão |
+|--|--|--|--|
+|28/09/2018| Byron Karnal | Criação de documento e adição da argumentação do Bot|0.1|
+|08/10/2018| Miguel Alves | Refatoração do documento |0.2|
 
->ACE é um framework utilizado para verificar e estruturar a validade dos argumentos e artefatos discutidos em uma reunião envolvendo as pessoas interessadas no projeto.
+
+# Sumário
+1. [Introdução](#1introdução)  
+2. [Argumentação](#2argumentação)  
+   2.1 [Bot](#21-por-que-utilizar-um-bot)
+
+
+## 1.Introdução
+ACE é um framework utilizado para verificar e estruturar a validade dos argumentos e artefatos discutidos em uma reunião envolvendo as pessoas interessadas no projeto.
  
-### "Por que utiliza um Bot?"
+## 2.Argumentação
+### 2.1 "Por que utilizar um Bot?"
 ![Bot-argumentação](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Bot-argumenta%C3%A7%C3%A3o.jpg)
