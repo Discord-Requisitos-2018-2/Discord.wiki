@@ -1,9 +1,9 @@
 ## Histórico de Versão
-| Responsável | Data | Descrição | Versão |
+| Data | Autor | Descrição | Versão |
 |--|--|--|--|
-| Caio Oliveira | 03/10/2018 | Criação do documento | 0.1 |
-| Byron Kamal e Igor Veludo | 03/10/2018 | Adição UC01 até UC05 | 0.2 |
-| Caio Oliveira | 03/10/2018 | Adição UC06 até UC09 | 0.3 |
+| 03/10/2018 | Caio Oliveira | Criação do documento | 0.1 |
+| 03/10/2018 | Byron Kamal e Igor Veludo| Adição UC01 até UC05 | 0.2 |
+| 03/10/2018 | Caio Oliveira | Adição UC06 até UC09 | 0.3 |
 
 # Especificação dos Casos de Uso
 
