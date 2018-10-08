@@ -2,13 +2,13 @@
 ## Histórico de Revisão
 |Data| Autor(es) | Descrição | Versão |
 |--|--|--|--|
-|09/09/2018| Caio Oliveira | Criação do documento | 0.0 |
-|24/09/2018| Caio Oliveira | Criação da introdução, adição RichPictures de conexões | 0.1 |
-|26/09/2018| Byron Kamal | Adição de Rich Picture - Bot Discord | 0.2 |
-|01/10/2018| Matheus Rodrigues | Adição de Rich Picture - Usuários e configuração de usuário| 0.3 |
-|08/10/2018| Miguel Alves, Igor Aragão e William Almeida | Adição do Rich Picture Geral do Discord | 0.4 |
-|08/10/2018| Miguel Alves | Refatoração do Documento | 0.5 |
-|08/10/2018| Miguel Alves | Adição do RichPicture Servidor e criação do sumário| 0.6 |
+|09/09/2018| Caio Oliveira | Criação do documento | 0.1 |
+|24/09/2018| Caio Oliveira | Criação da introdução, adição RichPictures de conexões | 0.2 |
+|26/09/2018| Byron Kamal | Adição de Rich Picture - Bot Discord | 0.3 |
+|01/10/2018| Matheus Rodrigues | Adição de Rich Picture - Usuários e configuração de usuário| 0.4 |
+|08/10/2018| Miguel Alves, Igor Aragão e William Almeida | Adição do Rich Picture Geral do Discord | 0.5 |
+|08/10/2018| Miguel Alves | Refatoração do Documento | 0.6 |
+|08/10/2018| Miguel Alves | Adição do RichPicture Servidor e criação do sumário| 0.7 |
 
 
 # Sumário
