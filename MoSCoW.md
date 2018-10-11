@@ -3,7 +3,7 @@
 |   Data   |  Autor(es)  |        Descrição       |          Versão          |
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |10/09/2018|   Igor Aragão    |  Criação do documento |  0.1  |
-|28/09/2018|   Byron Kamal, Caio César, Caio Oliveira, Igor Aragão, Igor Guimarães, João Pedro, Miguel Alves e William Almeida    | Requisitos RF1 até RF73 | 0.2 |
+|28/09/2018|   Byron Kamal, Caio César, Caio Oliveira, Igor Aragão, Igor Guimarães, João Pedro, Matheus Rodrigues,	Miguel Alves e William Almeida    | Requisitos RF1 até RF73 | 0.2 |
 
 
 
