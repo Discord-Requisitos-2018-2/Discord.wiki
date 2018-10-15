@@ -71,3 +71,8 @@ RichPicture é um artefato usado para entender de forma visual o fluxo e a compl
  <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/rich_picture_sistema_parceria.jpg"/>
 
 >Autor: William Almeida
+
+### 2.9 HypeSquad
+ <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/RichPicture-HypeSquad.png"/>
+
+>Autor: Igor Aragão
