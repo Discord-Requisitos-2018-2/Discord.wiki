@@ -1,8 +1,9 @@
 ## Histórico de Versão
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
-| 04/10/2018 | Byron Karnal | Criação do documento | 0.1 |
+| 04/10/2018 | Byron Kamal | Criação do documento e adição do tópico 2 | 0.1 |
 |08/10/2018| Miguel Alves | Refatoração do documento | 0.2 |
+|15/10/2018| Byron Kamal | Adição do subtópico 3.2 | 0.3 |
 
 
 # Sumário
@@ -34,10 +35,28 @@ Nesta técnica pede-se à uma pessoa realizar uma tarefa específica e, ao mesmo
 
 
 ## 3. Módulos
-### <details><summary>Configuração de aplicativo</summary><br>
+### 3.1 Configuração de aplicativo
 
-### <details><summary>Conta</summary><br>
+### 3.2 Conta do usuário
+- Neste módulo foram usadas as técnicas:<br/> <strong>Storytelling;</strong> (<a href="https://drive.google.com/file/d/1hwugLrkK2r-8NQHCnLUPnrL6aLSJy8pY/view">clique aqui</a> para escutar o audio)<br/><strong>Análise de Protocolo;</strong> (<a href="https://drive.google.com/file/d/1nc_fr8fjIHjKCae5Z9FAhq2Ghj4Ancox/view">clique aqui</a> para ver o vídeo)<br/><strong>Observação.</strong> <br/>Abaixo estão os requisitos elicitados: 
 
-### <details><summary>Chat</summary><br>
+| ID | Descrição |
+|--|--|
+|RF19|O sistema deve ser capaz de realizar o cadastro de usuário|
+|RF20|O sistema deve permitir o login do usuário cadastrado|
+|RF21|O sistema deve permitir ao usuário alterar seus dados|
+|RF22|O sistema deve permitir ao usuário desativar sua conta|
+|RF23|O sistema deve permitir ao usuário recuperar sua conta|
+|RF24|O sistema deve permitir ao usuário excluir sua conta|
+|RF25|O sistema deve permitir que o usuário visualize o perfil de outros usuários|
+|RF26|O sistema deve permitir que o usuário seja capaz de adicionar e remover amigos|
+|RF27|O sistema deve permitir que o usuário veja sua lista de amigos|
+|RF28|O sistema deve permitir ao usuário bloquear usuários indesejados|
+|RF29|O sistema deve permitir que o usuário vincule contas de outras plataformas à sua conta no Discord|
+|RF30|O sistema deve permitir que o usuário crie notas de outros usuários|
 
-### <details><summary>Servidor</summary><br>
+
+### 3.3 Chat
+
+
+### 3.4 Servidor
