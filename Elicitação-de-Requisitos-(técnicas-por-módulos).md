@@ -3,7 +3,7 @@
 |--|--|--|--|
 | 04/10/2018 | Byron Kamal | Criação do documento e adição do tópico 2 | 0.1 |
 |08/10/2018| Miguel Alves | Refatoração do documento | 0.2 |
-|15/10/2018| Byron Kamal | Adição do subtópico 3.2 | 0.3 |
+|15/10/2018| Byron Kamal, João Pedro e Caio Cesar | Adição do subtópico 3.2 | 0.3 |
 
 
 # Sumário
