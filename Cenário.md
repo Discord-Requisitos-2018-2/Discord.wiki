@@ -2,6 +2,7 @@
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
 | 04/10/2018 | Byron Kamal | Criação do documento e adição de alguns cenários| 0.1 |
+| 29/10/2018 | Matheus Rodrigues | Adição dos cenários: alterar avatar e alterar idioma| 0.2 |
 
 # Cenários
 A utilização da técnica de cenário leva em consideração aspectos de usabilidade e nele é descrito, em linguagem natural, as interações que ocorrem entre o sistema e o usuário em um determinado contexto com pré e pós condições, bem como definir uma parte comportamental do sistema. 
@@ -32,6 +33,32 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Episódios**| Usuário acessa lista de bots;<br/>Usuário procura por bot (por nome ou categoria);<br/>Usuário clica no bot;<br/>Usuário convida bot para servidor;<br/>Usuário escolhe em qual servidor adicionará o bot.|
 |**Restrição**| - |
 |**Exceção**| Perda de conexão por parte do usuário ou do Discord durante o processo.|
+
+## Alterar Avatar:
+
+| | |
+| ------| ------|
+|**Título**| Alterar Avatar |
+|**Objetivo**| Descrever a ação de alterar o avatar no Discord.|
+|**Contexto**|**Pré-condições:** Estar logado no Discord.<br>**Pós-condições:** O avatar é alterado.|
+|**Atores**| Usuário|
+|**Recursos**| Dispositivo que possibilite a utilização do Discord e que esteja conectado à internet.|
+|**Episódios**| <li>O usuário clica na opção "Configuração do usuário".</li><li>O usuário clica na opção “Editar”, que está na área "Minha conta".</li><li>O usuário clica na opção "Mudar avatar".</li><li>O usuário escolhe o arquivo.</li><li>O usuário clica em "Salvar".</li>|
+|**Restrição**| - |
+|**Exceção**| <li>A internet parar de funcionar no meio da ação.</li><li>O usuário fechar o aplicativo antes de terminar a ação.</li><li>O usuário não ter arquivo para submeter.</li>|
+
+## Alterar idioma:
+
+| | |
+| ------| ------|
+|**Título**| Alterar idioma|
+|**Objetivo**| Descrever a ação de alterar o idioma no Discord.|
+|**Contexto**|Desejo de alterar o idioma do Discord.<br>Usuário familiarizado ou deseja se familiarizar com um idioma especifico.|
+|**Atores**| Usuário|
+|**Recursos**| Dispositivo que possibilite a utilização do Discord e que esteja conectado à internet.|
+|**Episódios**| <li>O usuário clica na opção "Configuração do usuário".</li><li>O usuário clica na opção “idioma”.</li><li>O usuário seleciona um idioma.</li>|
+|**Restrição**| - |
+|**Exceção**| <li>A internet parar de funcionar no meio da ação.</li><li>O usuário fechar o aplicativo antes de terminar a ação.</li>|
 
 ## Criar servidor
 | | |
