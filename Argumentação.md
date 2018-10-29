@@ -38,3 +38,7 @@ ACE é um framework utilizado para verificar e estruturar a validade dos argumen
 ### 2.5 "Porque ser parceiro do Discord?"
 ![Sistema Parceria Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/sistem_parceria_argumentacao.jpg)
 >Autor: William Almeida
+
+### 2.6 "A opção Desativar conta deve existir ?"
+[[Argumentacao/desativar-conta.png]]
+>Autor: Matheus Rodrigues
