@@ -6,6 +6,8 @@
 |08/10/2018| Miguel Alves, Igor Aragão e William Almeida | Adição da argumentação Diferencial do Discord | 0.4|
 |08/10/2018| João Pedro Mota, Byron Kamal e Igor Veludo |  Adição da argumentação Monetização do Discord | 0.5|
 |08/10/2018| William Almeida |  Adição da argumentação do Sistema de Parceria Discord | 0.6|
+|29/10/2018| Matheus Rodrigues |  Adição da argumentação de Desativar conta | 0.7|
+
 # Sumário
 1. [Introdução](#1introdução)  
 2. [Argumentação](#2argumentação) <br>
