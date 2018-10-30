@@ -19,3 +19,4 @@
 - [Léxico](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico)
 - [Especificação dos Casos de Uso](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
 - [Especificação Suplementar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+- [NRF Framework](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework)
