@@ -1,0 +1,8 @@
+| Data | Autor | Descrição | Versão |
+|--|--|--|--|
+| 30/10/2018 | Byron Kamal | Criação do documento e tópico 1| 0.1 |
+
+## 1. Introdução
+O NFR Framework, também chamado de Softgoal Interdependency Graph(SIG), é utilizado na Engenharia de Requisitos para modelagem de requisitos não funcionais onde estes são representados como metas a serem obtidas.
+### 1.1 Objetivo
+Este documento tem como objetivo apresentar o NFR Framework, dividido em metas gerais: Usabilidade, Suportabilidade, Segurança e Desempenho.
