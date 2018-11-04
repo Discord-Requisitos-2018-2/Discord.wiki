@@ -82,3 +82,5 @@ RichPicture é um artefato usado para entender de forma visual o fluxo e a compl
 
 ### 3.0 Chat
  <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/Rich-picture-Chat.jpg"/>
+
+>Autor: Igor Veludo
