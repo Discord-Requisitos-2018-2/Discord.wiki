@@ -7,6 +7,7 @@
 |08/10/2018| João Pedro Mota, Byron Kamal e Igor Veludo |  Adição da argumentação Monetização do Discord | 0.5|
 |08/10/2018| William Almeida |  Adição da argumentação do Sistema de Parceria Discord | 0.6|
 |29/10/2018| Matheus Rodrigues |  Adição da argumentação de Desativar conta | 0.7|
+|04/11/2018| Igor Veludo |  Adição da argumentação do Chat |0.8|
 
 # Sumário
 1. [Introdução](#1introdução)  
@@ -15,6 +16,7 @@
    2.2 [Bot](#22-por-que-utilizar-um-bot)<br>
    2.3 [Servidor](#23-por-que-usar-um-servidor)<br>
    2.5 [Sistema de Parceria](#25-porque-ser-parceiro-do-discord)<br>
+   2.6 [Chat Discord](#26-chat-discord)<br>
 
 
 ## 1.Introdução
@@ -44,3 +46,7 @@ ACE é um framework utilizado para verificar e estruturar a validade dos argumen
 ### 2.6 "A opção Desativar conta deve existir ?"
 [[Argumentacao/desativar-conta.png]]
 >Autor: Matheus Rodrigues
+
+### 2.7 "Chat Discord"
+![Chat Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/argumentacao_chat_final.png)
+>Autor: Igor Veludo
