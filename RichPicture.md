@@ -12,6 +12,7 @@
 |08/10/2018| João Pedro Mota |  Adição do Rich Picture da utilização diária | 0.8|
 |08/10/2018| William Almeida |  Adição do Rich Picture do sistema de parceria | 0.9|
 |15/10/2018| Igor Aragão |  Adição do Rich Picture do HypeSquad | 1.0 |
+|04/11/2018| Igor Veludo |  Adição do Rich Picture do Chat | 1.1 |
 
 # Sumário
 1. [Introdução](#1introdução)  
@@ -25,6 +26,7 @@
   2.7 [Utilização diária](#27-utilização-diária)<br>
   2.8 [Sistema de Parceria](#28-sistema-de-parceria)<br>
   2.9 [HypeSquad](#29-hypesquad)<br>
+  3.0 [Chat](#30-chat)<br>
 
 
 ## 1.Introdução
@@ -77,3 +79,6 @@ RichPicture é um artefato usado para entender de forma visual o fluxo e a compl
  <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/RichPicture-HypeSquad.png"/>
 
 >Autor: Igor Aragão
+
+### 3.0 Chat
+ <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/Rich-picture-Chat.jpg"/>
