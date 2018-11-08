@@ -1,6 +1,7 @@
 |   Data   | Autor(es) | Descrição | Versão |
 |--|--|--|--|
 |28/09/2018| Byron Kamal | Criação de documento e adição de alguns léxicos|0.1|
+|08/11/2018| Matheus Rodrigues | Adionando léxicos: Avatar, Compartilhar tela, Chamada de voz, Chamada de texto, Canal de voz, Canal de texto, Bloquear|0.2|
 
 ### Índice
 
@@ -12,28 +13,91 @@
 [Usuário](#usuário)<br/>
 [Usuário Nitro](#usuário-nitro)<br/>
 
+## Avatar
+|         |        |
+| ------- | ------ |
+|**Nome**| **Avatar**|
+|**Classificação**| Objeto |
+|**Sinônimo**| - |
+|**Noção**| O avatar é a imagem que referência o perfil de um usuário.|
+|**Impacto**|<li>O usuário nitro coloca um avatar animado.</li><li>O usuário muda de avatar.</li><li>O usuário visualiza o avatar de outro usuário.</li><li>O usuário remove seu avatar.</li>|
+
 ## Amigo 
 |         |        |
 | ------- | ------ |
-|**NOME**|**Amigo**|
+|**Nome**|**Amigo**|
 |**Classificação**|Sujeito|
 |**Sinônimo**| Amigos|
 |**Noção**| Usuário que pode ser adicionado por outro usuário.|
 |**Impacto**|Usuário adiciona amigo;<br/>Usuário conversa com amigo por mensagem de texto;<br/>Usuário<br/>conversa com amigo por chamada de voz;<br/>Usuário faz chamado de vídeo com amigo;<br/>Usuário adiciona amigo ao servidor;<br/>Usuário bloqueia ou exclui amigo;<br/>Usuário ver perfil de amigo;<br/>Usuário pode escrever nota sobre amigo.|
 
+## Bloquear
+|         |        |
+| ------- | ------ |
+|**Nome**| **Bloquear**|
+|**Classificação**| Verbo |
+|**Sinônimo**| Bloqueado, bloqueados |
+|**Noção**| Bloquear impedi a comunicação direta com o usuário bloqueado.|
+|**Impacto**|<li>O usuário bloqueado não tem acesso às atividades do usuário executor da ação.</li><li>O usuário bloqueado não consegue enviar mensagens diretas ao usuário executor da ação.</li><li>O usuário bloqueado não consegue visualizar o perfil do usuário executor da ação.</li>|
+
+## Canal de texto
+|         |        |
+| ------- | ------ |
+|**Nome**| **Canal de texto**|
+|**Classificação**| Objeto |
+|**Sinônimo**| Canais de texto. |
+|**Noção**| Local reservado em um servidor, para usuários se comunicarem por texto.|
+|**Impacto**|<li>O usuário executa tarefas de um bot no canal de texto.</li><li>O usuário envia emoji para os participantes do servidor em um canal de texto</li><li>O usuário compartilha links no canal de texto.</li><li>O usuário pode mencionar outro usuário no canal de texto.</li><li>O usuário pode fixar uma mensagem no canal de texto.</li><li>O usuário pode compartilhar arquivos no canal de texto.</li><li>O usuário pode reagir à uma mensagem do canal de texto.</li>|
+
+## Canal de voz
+|         |        |
+| ------- | ------ |
+|**Nome**| **Canal de voz**|
+|**Classificação**| Objeto |
+|**Sinônimo**| Canais de voz. |
+|**Noção**| Local reservado em um servidor, para comunicação oral.|
+|**Impacto**|<li>O usuário dialoga com os participantes do servidor em um canal de voz.</li><li>Os usuários de um canal de voz se comunicam enquanto jogam.</li><li>O usuário pode categorizar os canais de voz</li><li>O usuário não pode estar em mais de um canal de voz ao mesmo tempo</li><li>O canal de voz é criado em um servidor.</li>|
+
 ## Canal Mutado
 |         |        |
 | ------- | ------ |
-|**NOME**|**Canal Mutado**|
+|**Nome**|**Canal Mutado**|
 |**Classificação**| Estado|
 |**Sinônimo**| Canal mudo, canal em silêncio, canal silenciado|
 |**Noção**| O canal permanece em silêncio.<br/>Usuário silenciou o canal de texto.|
 |**Impacto**| Usuário silencia canal e este torna-se um “canal mutado”;<br/>Canal mutado não emite notificações de mensagem;<br/>Canal mutado não emite som.|
 
+## Chamada de vídeo
+|         |        |
+| ------- | ------ |
+|**Nome**| **Chamada de vídeo**|
+|**Classificação**| Objeto |
+|**Sinônimo**| Conversa por vídeo. |
+|**Noção**| Espaço reservaado para uma conversa audiovisual entre 2 ou mais usuários do Discord.|
+|**Impacto**|<li>O usuário compartilha tela em uma chamada de vídeo.</li><li>O usuário pode mutar o mmicrofone em uma chamada de vídeo.</li><li>O usuário tem uma conversa audiovisual privada com um usuário na chamada de vídeo.</li><li>O usuário tem uma conversa audiovisual privada com um grupo de usuários na chamada de vídeo.</li>|
+
+## Chamada de voz
+|         |        |
+| ------- | ------ |
+|**Nome**| **Chamada de voz**|
+|**Classificação**| Objeto |
+|**Sinônimo**| Voice chat. |
+|**Noção**| Diálogo privado no Discord entre um ou mais usuários.|
+|**Impacto**|<li>O usuário tem um diálogo privado com outro usuário na chamada de voz.</li><li>O usuário tem um diálogo privado com um grupo de usuários na chamda de voz.</li><li>O usuário não pode iniciar uma chamada de voz com um usuário bloqueado.</li><li>O usuário pode mutar o microfone em uma chamada de voz.</li>|
+
+## Compartilhar tela
+|         |        |
+| ------- | ------ |
+|**Nome**| **Compartilhar tela**|
+|**Classificação**| Verbo |
+|**Sinônimo**| Compartilhamento de tela, compartilha tela |
+|**Noção**| Compartilhando tela, o usuário reflete a visualização da tela do seu dispositivo.|
+|**Impacto**|<li>O usuário compartilha tela na chamada de vídeo.</li><li>O usuário ativa o compartilhamento de tela na conversa em grupo.</li><li>O usuário não compartilha tela em um servidor.</li>|
+
 ## Mutar
 |         |        |
 | ------- | ------ |
-|**NOME**| **Mutar**|
+|**Nome**| **Mutar**|
 |**Classificação**| Verbo|
 |**Sinônimo**| Silenciar|
 |**Noção**| Silenciar canal de voz ou texto.<br/>O usuário silencia um canal voz ou texto escolhendo a opção de mutar o canal.|
@@ -42,7 +106,7 @@
 ## Plano Nitro
 |         |        |
 | ------- | ------ |
-|**NOME**| **Plano Nitro**|
+|**Nome**| **Plano Nitro**|
 |**Classificação**| **Objeto**|
 |**Sinônimo**| Nitro, Plano Premium, Premium|
 |**Noção**|Plano pago mensalmente, no qual o usuário adquire mais benefícios que usuários comuns.|
@@ -51,16 +115,16 @@
 ## Tag
 |         |        |
 | ------- | ------ |
-|**NOME**|**Tag**|
+|**Nome**|**Tag**|
 |**Classificação**| Objeto|
 |**Sinônimo**| Tags|
 |**Noção**| Sequência de números para melhor identificação do usuário.|
-|**Impacto**| Usuário Nitro pode escolher sua tag.<br/>O usuário adiciona um amigo: NOME de usuário + tag<br/>O usuário possui: NOME de usuário+tag.|
+|**Impacto**| Usuário Nitro pode escolher sua tag.<br/>O usuário adiciona um amigo: Nome de usuário + tag<br/>O usuário possui: Nome de usuário+tag.|
 
 ## Usuário
 |         |        |
 | ------- | ------ |
-|**NOME**| **Usuário**|
+|**Nome**| **Usuário**|
 |**Classificação**:| Sujeito|
 |**Sinônimo**| Usuários, gamer, gamers.|
 |**Noção**| Possui conta e acessa o Discord para utilizar serviços como chamada de voz, chamada de vídeo e chat e alterar dados.|
@@ -69,7 +133,7 @@
 ## Usuário Nitro
 |         |        |
 | ------- | ------ |
-|**NOME**| **Usuário Nitro**|
+|**Nome**| **Usuário Nitro**|
 |**Classificação**:| Sujeito|
 |**Sinônimo**| Usuário Nitro, usuário Premium|
 |**Noção**| Usuário que assina Plano Nitro e possui mais benefícios que usuários comuns|
