@@ -3,6 +3,7 @@
 |28/09/2018| Byron Kamal | Criação de documento e adição de alguns léxicos|0.1|
 |08/11/2018| Matheus Rodrigues | Adionando léxicos: Avatar, Compartilhar tela, Chamada de voz, Chamada de texto, Canal de voz, Canal de texto, Bloquear|0.2|
 |08/11/2018| Matheus Rodrigues | Ajustando template do documento|0.3|
+|08/11/2018| Matheus Rodrigues | Adicionando léxicos: Cargo, Mensagem direta|0.4|
 
 ## Sumário
 1. [Léxicos](#lexicos)
@@ -14,9 +15,11 @@
 * [Canal de texto](#canal-de-texto)
 * [Canal de voz](#canal-de-voz)
 * [Canal Mutado](#canal-mutado)
+* [Cargo](#cargo)
 * [Chamada de vídeo](#camada-de-video)
 * [Chamada de voz](#camada-de-voz)
 * [Compartilhar tela](#compartilhar-tela)
+* [Mensagem direta](#mensagem-direta)
 * [Mutar](#mutar)
 * [Plano Nitro](#plano-nitro)
 * [Tag](#tag)
@@ -77,6 +80,15 @@
 |**Noção**| O canal permanece em silêncio.<br/>Usuário silenciou o canal de texto.|
 |**Impacto**| Usuário silencia canal e este torna-se um “canal mutado”;<br/>Canal mutado não emite notificações de mensagem;<br/>Canal mutado não emite som.|
 
+## Cargo
+|         |        |
+| ------- | ------ |
+|**Nome**| **Cargo**|
+|**Classificação**| Estado |
+|**Sinônimo**| Cargos |
+|**Noção**| Cargo é o nível de permissão de um determinado usuário no servidor.|
+|**Impacto**|<li>Dependendo do nível do cargo, o usuário remove outro usuário do servidor.</li><li>Dependendo do nível do cargo, o usuário pode silenciar um usuário para o servidor</li><li>Um usuário administrador altera o nome ou região do servidor.</li><li>Dependendo do nível do cargo, o usuário cria canais de voz</li><li>Dependendo do nível do cargo, o usuário exclui canais de texto</li><li>Dependendo do nível do cargo, o usuário atribui cargo a um membro do servidor</li><li>Dependendo do nível do cargo, o usuário expulsa participante do servidor</li>|
+
 ## Chamada de vídeo
 |         |        |
 | ------- | ------ |
@@ -103,6 +115,15 @@
 |**Sinônimo**| Compartilhamento de tela, compartilha tela |
 |**Noção**| Compartilhando tela, o usuário reflete a visualização da tela do seu dispositivo.|
 |**Impacto**|<li>O usuário compartilha tela na chamada de vídeo.</li><li>O usuário ativa o compartilhamento de tela na conversa em grupo.</li><li>O usuário não compartilha tela em um servidor.</li>|
+
+## Mensagem direta
+|         |        |
+| ------- | ------ |
+|**Nome**| **Mensagem direta**|
+|**Classificação**| Objeto |
+|**Sinônimo**| Mensagem privada, direct, chat privado, conversa privada |
+|**Noção**| <li>O usuário tem uma conversa privada com outro usuário.</li><li>O usuário tem uma conversa privada em grupo</li>|
+|**Impacto**|<li>O usuário inicia um direct por voz.</li><li>O usuário inicia um direct por vídeo.</li><li>O usuário envia um arquivo pelo chat privado.</li><li>O usuário envia emoji no chat privado</li>|
 
 ## Mutar
 |         |        |
