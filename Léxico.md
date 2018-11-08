@@ -2,21 +2,26 @@
 |--|--|--|--|
 |28/09/2018| Byron Kamal | Criação de documento e adição de alguns léxicos|0.1|
 |08/11/2018| Matheus Rodrigues | Adionando léxicos: Avatar, Compartilhar tela, Chamada de voz, Chamada de texto, Canal de voz, Canal de texto, Bloquear|0.2|
+|08/11/2018| Matheus Rodrigues | Ajustando template do documento|0.3|
 
 ## Sumário
 1. [Léxicos](#lexicos)
 
 ## Léxicos
-<li>[Amigo](#amigo)</li>
-<li>[Canal Mutado](#canal-mutado)</li>
-<li>[Mutar](#mutar)</li>
-<li>[Plano Nitro](#plano-nitro)</li>
-<li>[Tag](#tag)</li>
-<li>[Usuário](#usuário)</li>
-<li>[Usuário Nitro](#usuário-nitro)</li>
-
-
-
+* [Avatar](#avatar)
+* [Amigo](#amigo)
+* [Bloquear](#bloquear)
+* [Canal de texto](#canal-de-texto)
+* [Canal de voz](#canal-de-voz)
+* [Canal Mutado](#canal-mutado)
+* [Chamada de vídeo](#camada-de-video)
+* [Chamada de voz](#camada-de-voz)
+* [Compartilhar tela](#compartilhar-tela)
+* [Mutar](#mutar)
+* [Plano Nitro](#plano-nitro)
+* [Tag](#tag)
+* [Usuário](#usuário)
+* [Usuário Nitro](#usuário-nitro)
 
 ## Avatar
 |         |        |
