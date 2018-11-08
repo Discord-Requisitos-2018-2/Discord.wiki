@@ -16,7 +16,7 @@
    2.2 [Bot](#22-por-que-utilizar-um-bot)<br>
    2.3 [Servidor](#23-por-que-usar-um-servidor)<br>
    2.5 [Sistema de Parceria](#25-porque-ser-parceiro-do-discord)<br>
-   2.6 [Chat Discord](#26-chat-discord)<br>
+   2.7 [Chat Discord](#27-chat-discord)<br>
 
 
 ## 1.Introdução
