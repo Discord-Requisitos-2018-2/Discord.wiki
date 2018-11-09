@@ -17,9 +17,9 @@
 </details>
 
 #### Módulo IV - Modelagem
-- [:fireworks: Cenário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Cen%C3%A1rio)
+- [:bookmark_tabs: Cenário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Cen%C3%A1rio)
 - [:bookmark: Léxico](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico)
-- [:bookmark_tabs: Especificação dos Casos de Uso](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
+- [:books: Especificação dos Casos de Uso](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
 - [:ledger: Especificação Suplementar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 - [:cloud: NRF Framework](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework)
 
