@@ -22,3 +22,5 @@
 - [NRF Framework](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework)
 
 #### Módulo V - Análise
+
+#### Módulo VI - Pós-Rastreabilidade
