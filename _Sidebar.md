@@ -5,8 +5,8 @@
 ## [Baseline de Requisitos](https://github.com/Discord-Requisitos-2018-2/discord/wiki)
 
 #### Módulo II - Pré-Rastreabilidade
- * [RichPicture](https://github.com/Discord-Requisitos-2018-2/discord/wiki/RichPicture)
- * [Argumentação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Argumentação)
+ * [:art: RichPicture](https://github.com/Discord-Requisitos-2018-2/discord/wiki/RichPicture)
+ * [:clipboard: Argumentação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Argumentação)
 
 #### Módulo III - Elicitação
 - [Elicitação de Requisitos (técnicas por módulos)](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos-(t%C3%A9cnicas-por-m%C3%B3dulos))
