@@ -3,6 +3,7 @@
 |--|--|--|--|
 | 04/10/2018 | Byron Kamal | Criação do documento e adição de alguns cenários| 0.1 |
 | 29/10/2018 | Matheus Rodrigues | Adição dos cenários: alterar avatar e alterar idioma| 0.2 |
+| 09/11/2018 | Matheus Rodrigues | Adição dos cenários: Bloquear usuário, excluir conta e excluir mensagem| 0.3 |
 
 # Cenários
 A utilização da técnica de cenário leva em consideração aspectos de usabilidade e nele é descrito, em linguagem natural, as interações que ocorrem entre o sistema e o usuário em um determinado contexto com pré e pós condições, bem como definir uma parte comportamental do sistema. 
@@ -60,6 +61,17 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Restrição**| - |
 |**Exceção**| <li>A internet parar de funcionar no meio da ação.</li><li>O usuário fechar o aplicativo antes de terminar a ação.</li>|
 
+## Bloquear usuário
+| | |
+| ------| ------|
+|**Título**| Bloquear usuário|
+|**Objetivo**| Descrever a ação de bloquear um usuário no Discord.|
+|**Contexto**| <li>Desejar bloquear um usuário.</li><li>Usuário incomodado com outro usuário.</li> |
+|**Atores**| Usuário.|
+|**Recursos**| Dispositivo que possibilite a utilização do Discord e que esteja conectado à internet.|
+|**Episódios**| <li>O usuário deve fazer login.</li><li>O usuário clica com o botão diretito no perfil que deseja bloquear.</li><li>O usuário clica na opção "Bloquear".</li><li>O usuário confirma que deseja bloquear o perfil.</li>|
+|**Exceção**| O usuário fechar o aplicativo antes de confirmar a ação|
+
 ## Criar servidor
 | | |
 | ------| ------|
@@ -70,6 +82,29 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**| Internet</br>Discord|
 |**Episódios**|Usuário clica em “+” para adicionar um servidor;<br/>Usuário clica em “Criar Servidor” para adicionar as informações do servidor;<br/>Usuário digita um nome para servidor;<br/>Usuário escolhe a região do servidor;<br/>Usuário clica em “Criar”;<br/>Discord cria servidor.|
 |**Exceção**|  Perda de conexão por parte do usuário ou do Discord durante o processo de criação do servidor.|
+
+## Excluir conta
+| | |
+| ------| ------|
+|**Título**| Excluir conta|
+|**Objetivo**| Descrever a ação de excluir conta no Discord.|
+|**Contexto**| Usuário deseja excluir sua conta |
+|**Atores**| Usuário.|
+|**Recursos**| Dispositivo que possibilite a utilização do Discord e que esteja conectado à internet.|
+|**Episódios**| <li>O usuário clica na opção "Configuração do usuário".</li><li>O usuário clica na opção "Editar", que está na área "Minha conta".</li><li>O usuário clica na opção "Excluir conta".</li><li>O usuário confirma a exclusão da conta</li> |
+|**Restição**| Não ser adminstrador de nem servidor |
+|**Exceção**| O usuário fechar o aplicativo antes de confirmar a ação|
+
+## Excluir mensagem
+| | |
+| ------| ------|
+|**Título**| Excluir mensagem|
+|**Objetivo**| Descrever a ação de excluir uma mensagem no Discord.|
+|**Contexto**| Usuário deseja excluir uma mensagem |
+|**Atores**| Usuário.|
+|**Recursos**| Dispositivo que possibilite a utilização do Discord e que esteja conectado à internet.|
+|**Episódios**| <li>O usuário entra no chat de text.</li><li>O usuário clica no ícone no canto superior diretiro da mensagem(três pontinhos).</li><li>O usuário clica na opção "Excluir".</li><li>O usuário confirma a exclusão.</li> |
+|**Exceção**| O usuário fechar o aplicativo antes de confirmar a ação|
 
 ## Interagir com Bot
 | | |
