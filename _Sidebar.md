@@ -1,6 +1,6 @@
 ﻿<h1 align="center">Discord</h1>
 
-[![logo](https://discordapp.com/assets/f8389ca1a741a115313bede9ac02e2c0.svg)](https://github.com/Discord-Requisitos-2018-2/Discord/wiki)
+[![logo](https://img.ibxk.com.br/2015/08/25/25155133485731.jpg)](https://github.com/Discord-Requisitos-2018-2/Discord/wiki)
 
 ## [Baseline de Requisitos](https://github.com/Discord-Requisitos-2018-2/discord/wiki)
 
