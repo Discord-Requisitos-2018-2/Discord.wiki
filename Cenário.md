@@ -3,12 +3,28 @@
 |--|--|--|--|
 | 04/10/2018 | Byron Kamal | Criação do documento e adição de alguns cenários| 0.1 |
 | 29/10/2018 | Matheus Rodrigues | Adição dos cenários: alterar avatar e alterar idioma| 0.2 |
-| 09/11/2018 | Matheus Rodrigues | Adição dos cenários: Bloquear usuário, excluir conta e excluir mensagem| 0.3 |
+| 09/11/2018 | Matheus Rodrigues | Adição dos cenários: Bloquear usuário, excluir conta e excluir mensagem| 0.3|
+| 09/11/2018 | Matheus Rodrigues | Ajustando estrutura do documento| 0.4 |
 
-# Cenários
+
+## Sumário
+1. [Introdução](#introdução)
+2. [Cenários](#cenários)
+
+# Introdução
 A utilização da técnica de cenário leva em consideração aspectos de usabilidade e nele é descrito, em linguagem natural, as interações que ocorrem entre o sistema e o usuário em um determinado contexto com pré e pós condições, bem como definir uma parte comportamental do sistema. 
 
-<br/>
+## Cenários
+* [Adicionar amigo](#adicionar-amigo)
+* [Adicionar bot](#adicionar-bot)
+* [Alterar avatar](#alterar-avatar)
+* [Alterar idioma](#alterar-idioma)
+* [Bloquear usuário](#bloquear-usuário)
+* [Criar servidor](#criar-servidor)
+* [Excluir conta](#excluir-conta)
+* [Excluir mensagem](#excluir-mensagem)
+* [Interagir com bot](#interagir-com-bot)
+* [Fazer login](#fazer-login)
 
 **Obs: Cenários estão em ordem Alfabética**
 
