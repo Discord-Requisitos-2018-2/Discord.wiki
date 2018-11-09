@@ -10,18 +10,18 @@
 
 #### Módulo III - Elicitação
 - [Elicitação de Requisitos (técnicas por módulos)](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos-(t%C3%A9cnicas-por-m%C3%B3dulos))
-<details><summary>MoSCoW</summary><br>
+<details><summary> :open_file_folder: MoSCoW</summary><br>
 
 - [Priorização MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/MoSCoW)
 - [Conflitos MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Conflitos-MoSCoW)
 </details>
 
 #### Módulo IV - Modelagem
-- [Cenário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Cen%C3%A1rio)
-- [Léxico](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico)
-- [Especificação dos Casos de Uso](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
-- [Especificação Suplementar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
-- [NRF Framework](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework)
+- [:fireworks: Cenário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Cen%C3%A1rio)
+- [:bookmark: Léxico](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico)
+- [:bookmark_tabs: Especificação dos Casos de Uso](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
+- [:ledger: Especificação Suplementar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
+- [:cloud: NRF Framework](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework)
 
 #### Módulo V - Análise
 
