@@ -8,13 +8,14 @@
  * [:art: RichPicture](https://github.com/Discord-Requisitos-2018-2/discord/wiki/RichPicture)
  * [:clipboard: Argumentação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Argumentação)
 
-#### Módulo III - Elicitação
-<details><summary> :open_file_folder: Elicitação de Requisitos</summary><br>
+#### Módulo III
+<details><summary> :open_file_folder: Elicitação</summary><br>
 
 - [Elicitação de Requisitos (técnicas por módulos)](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos-(t%C3%A9cnicas-por-m%C3%B3dulos))
+- [Configuração do Aplicativo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Configura%C3%A7%C3%A3o-do-Aplicativo)
 </details>
 
-<details><summary> :open_file_folder: MoSCoW</summary><br>
+<details><summary> :open_file_folder: Priorização</summary><br>
 
 - [Priorização MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/MoSCoW)
 - [Conflitos MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Conflitos-MoSCoW)
