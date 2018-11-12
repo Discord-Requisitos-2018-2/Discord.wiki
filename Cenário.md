@@ -33,6 +33,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Ir para Início](#ir-para-início)
 * [Marcar como lido](#marcar-como-lido)
 * [Mencionar Usuário](#mencionar-usuário)
+* [Sair de Chamada Privada](#sair-de-chamada-privada)
 * [Silenciar Canal](#silenciar-canal)
 
 **Obs: Cenários estão em ordem Alfabética**
@@ -202,6 +203,17 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**| Chat, Discord|
 |**Episódios**|O usuário entra no chat de sua escolha.<br/>O usuário clica na caixa de texto.<br/>O usuário digita o caractere ‘@’, o nome de usuário, o caractere ‘#’ e a tag do usuário que ele deseja mencionar.<br/>O usuário foi mencionado. [EXCEÇÃO: O usuário mencionado não existe][EXCEÇÃO: O usuário mencionado não se encontra no mesmo chat.]|
 |**Exceção**|O usuário mencionado não existe.<br/>O usuário mencionado não se encontra no mesmo chat.|
+
+## Sair de Chamada Privada:
+| | |
+| ------| ------|
+|**Objetivo**| Sair de uma conversa privada.|
+|**Contexto**|Possuir conversa privada com outro usuário.<br> Conexão com a internet.<br>Sair do chat privado.|
+|**Atores**| Usuário |
+|**Recursos**|Internet e Discord.|
+|**Episódios**| <li>Usuário inicia uma chamada privada com outra pessoa.</li><li>Usuário envia mensagem de texto.</li><li>Usuário inicia uma chamada por voz.</li><li>Usuário sai da chamada privada.</li>|
+|**Restrição**| - |
+|**Exceção**| Queda da internet.<br>Usuário bloqueado.|
 
 ## Silenciar Canal
 | | |
