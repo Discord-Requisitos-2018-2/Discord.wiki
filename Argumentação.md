@@ -8,6 +8,7 @@
 |08/10/2018| William Almeida |  Adição da argumentação do Sistema de Parceria Discord | 0.6|
 |29/10/2018| Matheus Rodrigues |  Adição da argumentação de Desativar conta | 0.7|
 |04/11/2018| Igor Veludo |  Adição da argumentação do Chat |0.8|
+|12/11/2018| Igor Aragão |  Adição da argumentação do HypeSquad |0.9|
 
 # Sumário
 1. [Introdução](#1introdução)  
@@ -15,9 +16,11 @@
    2.1 [Diferencial](#21-diferencial-discord)<br> 
    2.2 [Bot](#22-por-que-utilizar-um-bot)<br>
    2.3 [Servidor](#23-por-que-usar-um-servidor)<br>
+   2.4 [Monetização Discord](#24-monetização-discord)<br>
    2.5 [Sistema de Parceria](#25-porque-ser-parceiro-do-discord)<br>
+   2.6 [A opção Desativar conta deve existir?](#26-a-opção-desativar-conta-deve-existir)<br>
    2.7 [Chat Discord](#27-chat-discord)<br>
-
+   2.8 [HypeSquad](#28-hypesquad)<br>
 
 ## 1.Introdução
 ACE é um framework utilizado para verificar e estruturar a validade dos argumentos e artefatos discutidos em uma reunião envolvendo as pessoas interessadas no projeto.
@@ -43,10 +46,14 @@ ACE é um framework utilizado para verificar e estruturar a validade dos argumen
 ![Sistema Parceria Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/sistem_parceria_argumentacao.jpg)
 >Autor: William Almeida
 
-### 2.6 "A opção Desativar conta deve existir ?"
+### 2.6 "A opção Desativar conta deve existir?"
 [[Argumentacao/desativar-conta.png]]
 >Autor: Matheus Rodrigues
 
 ### 2.7 "Chat Discord"
 ![Chat Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/argumentacao_chat_final.png)
 >Autor: Igor Veludo
+
+### 2.8 "HypeSquad"
+![HypeSquad](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Argumentacao-HypeSquad.png)
+>Autor: Igor Aragão
