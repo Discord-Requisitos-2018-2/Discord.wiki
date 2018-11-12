@@ -9,6 +9,7 @@
 |29/10/2018| Matheus Rodrigues |  Adição da argumentação de Desativar conta | 0.7|
 |04/11/2018| Igor Veludo |  Adição da argumentação do Chat |0.8|
 |12/11/2018| Igor Aragão |  Adição da argumentação do HypeSquad |0.9|
+|12/11/2018| João Pedro Mota |  Adição da argumentação de Utilização Diária |0.9.1|
 
 # Sumário
 1. [Introdução](#1introdução)  
@@ -21,6 +22,7 @@
    2.6 [A opção Desativar conta deve existir?](#26-a-opção-desativar-conta-deve-existir)<br>
    2.7 [Chat Discord](#27-chat-discord)<br>
    2.8 [HypeSquad](#28-hypesquad)<br>
+   2.9 [Utilização Diária](#29-Utilização-Diária)<br>
 
 ## 1.Introdução
 ACE é um framework utilizado para verificar e estruturar a validade dos argumentos e artefatos discutidos em uma reunião envolvendo as pessoas interessadas no projeto.
@@ -57,3 +59,7 @@ ACE é um framework utilizado para verificar e estruturar a validade dos argumen
 ### 2.8 "HypeSquad"
 ![HypeSquad](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Argumentacao-HypeSquad.png)
 >Autor: Igor Aragão
+
+### 2.9 "Utilização Diária"
+![Utilização Diária](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Argumentacao-Utilizacao%20Diaria.jpg)
+>Autor: João Pedro Mota
