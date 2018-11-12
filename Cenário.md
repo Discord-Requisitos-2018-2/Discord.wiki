@@ -7,6 +7,7 @@
 | 09/11/2018 | Matheus Rodrigues | Ajustando estrutura do documento| 0.2 |
 | 12/11/2018 | Igor Aragão | Adição dos cenários: Criar Categoria, Silenciar Canal, Ir para o Início, Mencionar Usuário, Marcar como Lido | 0.2.1 |
 | 12/11/2018 | Igor Veludo | Adição dos cenários: Enviar Mensagens, Fixar Mensagens, Sair da Chamada Privada, Buscar Amigos, Criar Cargos | 0.2.2 |
+| 12/11/2018 | Caio César Beleza | Adição do cenário: Cadastrar usuário | 0.2.3 |
 
 
 ## Sumário
@@ -14,7 +15,7 @@
 2. [Cenários](#cenários)
 
 # Introdução
-A utilização da técnica de cenário leva em consideração aspectos de usabilidade e nele é descrito, em linguagem natural, as interações que ocorrem entre o sistema e o usuário em um determinado contexto com pré e pós condições, bem como definir uma parte comportamental do sistema. 
+A utilização da técnica de cenário leva em consideração aspectos de usabilidade e nele é descrito, em linguagem natural, as interações que ocorrem entre o sistema e o usuário em um determinado contexto com pré e pós condições, bem como definir uma parte comportamental do sistema.
 
 ## Cenários
 * [Adicionar amigo](#adicionar-amigo)
@@ -35,6 +36,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Mencionar Usuário](#mencionar-usuário)
 * [Sair de Chamada Privada](#sair-de-chamada-privada)
 * [Silenciar Canal](#silenciar-canal)
+* [Cadastrar Usuário](#cadastrar-usuário)
 
 **Obs: Cenários estão em ordem Alfabética**
 
@@ -90,6 +92,18 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**| Dispositivo que possibilite a utilização do Discord e que esteja conectado à internet.|
 |**Episódios**| <li>O usuário deve fazer login.</li><li>O usuário clica com o botão diretito no perfil que deseja bloquear.</li><li>O usuário clica na opção "Bloquear".</li><li>O usuário confirma que deseja bloquear o perfil.</li>|
 |**Exceção**| O usuário fechar o aplicativo antes de confirmar a ação|
+
+## Cadastrar Usuário
+| | |
+| ------| ------|
+|**Objetivo**| Ter acesso ao Discord e permanecer com os dados de usuário salvos.|
+|**Contexto**|Uma pessoa quer conversar com seus amigos enquanto joga online, então ela fará um cadastro no Discord|
+|**Pré-condições**|<br/> Ter acesso à internet;<br/>Ter E-mail<br/><br/>
+|**Pós-condições**| <br/>Usuário agora possui um cadastro do Discord.
+|**Atores**| Usuário;<br/>Discord<br/>
+|**Episódios**| A pessoa liga o computador;<br/>A pessoa clica no ícone do Discord para abrí-lo;<br/>A pessoa se depara com a tela inicial, onde pode fazer o login, cadastrar uma conta, ou relembrar a senha;<br/>A pessoa clica no botão "Registre-se";<br/>A tela de criação de conta aparece;<br/>A pessoa digita seu e-mail, nome de usuário e senha nos campos correspondentes;<br/>A pessoa clica no botão "continuar";<br/>A pessoa entra em seu e-mail e abre o e-mail enviado à ela pelo Discord;<br/>A pessoa clica no link de ativação de conta e é redirecionada ao Discord;<br/>A pessoa agora é um usuário cadastrado no Discord.
+|**Restrição**| Digitar corretamente os dados de cadastro.
+|**Exceção**| <ul><li>Perda de conexão por parte do usuário ou do Discord.</li><li>O usuário digita algum dado inválido.</li></ul>|
 
 ## Criar Categoria
 | | |
@@ -148,7 +162,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | ------| ------|
 |**Objetivo**| Autenticar o usuário e permitir seu acesso ao Discord.|
 |**Contexto**|**Pré-condições**<br/> Possuir cadastro no Discord<br/>Não estar logado<br/>Ter acesso à internet<br/><br/>**Pós-condições** <br/>Acessar com sucesso e ir para a página incial do Discord.|
-|**Atores**| Usuário| 
+|**Atores**| Usuário|
 |**Recursos**|Discord<br/>Internet<br/>Email<br/>Senha|
 |**Episódios**| Usuário abre a aplicação.<br/>Usuário insere email.<br/>Usuário insere senha.<br/>Usuário clica em "Entrar" para acessar o Discord.|<br/>
 |**Restrição**| Usuário inserir dados corretamente.|
