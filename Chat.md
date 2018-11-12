@@ -3,7 +3,8 @@
 |--|--|--|--|
 | 12/11/2018 | Miguel Alves | Criação do documento| 0.1 |
 |12/11/2018| Igor Veludo | Adição de vídeo |0.2|
-|12/11/2018| Igor Veludo, William Almeida | Adição da tabela |0.3|
+|12/11/2018| Igor Veludo | Adição de áudio |0.3|
+|12/11/2018| Igor Veludo, William Almeida | Adição da tabela |0.4|
 
 ## Sumário
 1. [Introdução](#1-introdução)
@@ -15,7 +16,7 @@
 #### 2.1 Análise de Protocolo
 Nesta técnica pede-se à uma pessoa realizar uma tarefa específica e, ao mesmo tempo, explicar em voz alta o processo que está realizando. A ação pode ser registrada de registro manual ou gravação de áudio/vídeo.
 
-- Neste módulo foi usada a técnica:<br/><strong>Análise de Protocolo</strong> (<a href="https://drive.google.com/file/d/1ptYu50P-fJtfIuXuRDNThhIRSQ8Kp4Wc/view?usp=sharing">clique aqui</a> para ver o vídeo)<br/>
+- Neste módulo foi usada a técnica:<br/><strong>Análise de Protocolo</strong> (<a href="https://drive.google.com/file/d/1ptYu50P-fJtfIuXuRDNThhIRSQ8Kp4Wc/view?usp=sharing">clique aqui</a> para ver o vídeo e <a href="https://drive.google.com/file/d/1zhbPWJlccbGcoOo7wZaybingJGQAMXDh/view?usp=sharing">aqui</a> para escutar o áudio.)<br/>
 Abaixo estão os requisitos elicitados: 
 
 | ID | Descrição |
