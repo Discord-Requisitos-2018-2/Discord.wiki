@@ -9,7 +9,11 @@
  * [:clipboard: Argumentação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Argumentação)
 
 #### Módulo III - Elicitação
+<details><summary> :open_file_folder: Elicitação de Requisitos</summary><br>
+
 - [Elicitação de Requisitos (técnicas por módulos)](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos-(t%C3%A9cnicas-por-m%C3%B3dulos))
+</details>
+
 <details><summary> :open_file_folder: MoSCoW</summary><br>
 
 - [Priorização MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/MoSCoW)
