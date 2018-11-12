@@ -15,6 +15,7 @@
 - [Configuração do Aplicativo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Configura%C3%A7%C3%A3o-do-Aplicativo)
 - [Conta de Usuario](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Conta-de-Usu%C3%A1rio)
 - [Chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Chat)
+- [Servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Servidor)
 </details>
 
 <details><summary> :open_file_folder: Priorização</summary><br>
