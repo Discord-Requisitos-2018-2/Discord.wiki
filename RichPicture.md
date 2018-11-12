@@ -14,6 +14,7 @@
 |15/10/2018| Igor Aragão |  Adição do Rich Picture do HypeSquad | 0.9.1 |
 |04/11/2018| Igor Veludo |  Adição do Rich Picture do Chat | 0.9.2 |
 |12/11/2018| João Pedro Mota, Igor Veludo, Byron Kamal |  Adição do Rich Picture do Chat | 0.9.3 |
+|12/11/2018| Caio César Beleza |  Adição do Rich Picture de Adicionar Amigos | 0.9.4 |
 
 # Sumário
 1. [Introdução](#1introdução)  
@@ -91,3 +92,7 @@ RichPicture é um artefato usado para entender de forma visual o fluxo e a compl
  <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/rich_picture_monetizacao.jpg"/>
 
 >Autor: Igor Veludo, João Pedro Mota, Byron Kamal
+
+### 2.9.3 Adicionar Amigos
+[[Rich Picture/AdicionarAmigo.png]]
+>Autor: Caio César Beleza
