@@ -11,8 +11,8 @@
 |08/10/2018| Miguel Alves | Adição do RichPicture Servidor e criação do sumário| 0.7 |
 |08/10/2018| João Pedro Mota |  Adição do Rich Picture da utilização diária | 0.8|
 |08/10/2018| William Almeida |  Adição do Rich Picture do sistema de parceria | 0.9|
-|15/10/2018| Igor Aragão |  Adição do Rich Picture do HypeSquad | 1.0 |
-|04/11/2018| Igor Veludo |  Adição do Rich Picture do Chat | 1.1 |
+|15/10/2018| Igor Aragão |  Adição do Rich Picture do HypeSquad | 0.9.1 |
+|04/11/2018| Igor Veludo |  Adição do Rich Picture do Chat | 0.9.2 |
 
 # Sumário
 1. [Introdução](#1introdução)  
