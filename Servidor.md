@@ -9,7 +9,7 @@
 ## Sumário
 1. [Introdução](#1-introdução)
 2. [Técnicas](#2-técnicas)
-3. [Requisitos Elicitados](#3-requisitos-elicitados)
+3. [Requisitos Elicitados no Módulo](#3-requisitos-elicitados)
 
 ## 1. Introdução
 Este documento tem como finalidade a apresentação dos artefatos produzidos através das técnicas de elicitação apresentadas em sala pelos professores. Existem várias técnicas para elicitar requisitos, algumas delas foram selecionadas para trabalhar sobre este módulo de NOME DO MÓDULO e suas definições e artefatos serão aqui apresentados. 
