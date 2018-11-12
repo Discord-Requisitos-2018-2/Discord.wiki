@@ -2,11 +2,25 @@
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
 | 12/11/2018 | Miguel Alves | Criação do documento| 0.1 |
+|12/11/2018| Miguel Alves | Escrita da introdução e Técnicas| 0.2|
 |--|--|--|
 
 
 ## Sumário
-1. [Introdução](#introdução)
-2. []()
+1. [Introdução](#1-introdução)
+2. [Técnicas](#2-técnicas)
 
-# Introdução
+## 1. Introdução
+Este documento tem como finalidade a apresentação dos artefatos produzidos através das técnicas de elicitação apresentadas em sala pelos professores. Existem várias técnicas para elicitar requisitos, algumas delas foram selecionadas para trabalhar sobre este módulo de NOME DO MÓDULO e suas definições e artefatos serão aqui apresentados. 
+## 2. Técnicas
+### 2.1 Storytelling
+É uma técnica na qual utiliza-se histórias contadas, por uma ou mais pessoas, relacionadas aos fatos do cotidiano, cujo conhecimento se quer elicitar.
+
+### 2.2 Observação
+A observação é uma técnica que se baseia em observar os interessados no ambiente em que os o software será usado e, a partir da observação, há o levantamento de requisitos.
+
+### 2.3 Introspecção
+Consiste em entender e pensar em quais funcionalidades ou propriedades um sistema deve possuir para alcançar o sucesso, alcançar a "perfeição".
+
+### 2.4 Análise de Protocolo
+Nesta técnica pede-se à uma pessoa realizar uma tarefa específica e, ao mesmo tempo, explicar em voz alta o processo que está realizando. A ação pode ser registrada de registro manual ou gravação de áudio/vídeo.
