@@ -2,11 +2,44 @@
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
 | 12/11/2018 | Miguel Alves | Criação do documento| 0.1 |
-|--|--|--|
-
+|12/11/2018| Igor Veludo | Adição de vídeo |0.2|
+|12/11/2018| Igor Veludo, William Almeida | Adição da tabela |0.3|
 
 ## Sumário
-1. [Introdução](#introdução)
-2. []()
+1. [Introdução](#1-introdução)
+2. [Técnica](#2-técnica)
 
-# Introdução
+## 1. Introdução
+## 2. Técnica
+
+#### 2.1 Análise de Protocolo
+Nesta técnica pede-se à uma pessoa realizar uma tarefa específica e, ao mesmo tempo, explicar em voz alta o processo que está realizando. A ação pode ser registrada de registro manual ou gravação de áudio/vídeo.
+
+- Neste módulo foi usada a técnica:<br/><strong>Análise de Protocolo</strong> (<a href="https://drive.google.com/file/d/1ptYu50P-fJtfIuXuRDNThhIRSQ8Kp4Wc/view?usp=sharing">clique aqui</a> para ver o vídeo)<br/>
+Abaixo estão os requisitos elicitados: 
+
+| ID | Descrição |
+|--|--|
+|RF31|O sistema deve permitir ao usuário a criação e edição de canais de voz|
+|RF32|O sistema deve permitir ao usuário a criação e edição de canais de texto|
+|RF33|O sistema deve permitir que o usuário seja capaz de adicionar e remover amigos ao chat|
+|RF34|O sistema deve permitir que o usuário se conecte a um canal de voz disponível|
+|RF35|O sistema deve permitir ao usuário enviar as mensagens ao canal de texto|
+|RF36|O sistema deve permitir que o usuário silencie um canal|
+|RF37|O sistema deve permitir que o usuário possa desativar e ativar o microfone nas chamadas por voz|
+|RF38|O sistema deve permitir a geração de convites para os canais|
+|RF39|O sistema deve exibir o nome de usuário de quem manda a mensagem no chat|
+|RF40|O sistema deve permitir a categorização dos canais|
+|RF41|O sistema deve permitir silenciar canais de voz ou categoria|
+|RF42|O sistema deve permitir que o usuário inicie uma chamada por vídeo|
+|RF43|O sistema deve permitir que o usuário compartilhe a tela|
+|RF44|O sistema deve permitir o usuário visualizar as menções em um canal|
+|RF45|O sistema deve permitir que o usuário possa mencionar outros usuários no chat|
+|RF46|O sistema deve permitir que o usuário possa mandar arquivos no chat|
+|RF47|O sistema deve permitir que o usuário visualize a data e hora em que ele enviou a mensagem|
+|RF48|O sistema deve permitir reagir a mensagens com emojis|
+|RF49|O sistema deve permitir o usuário visualizar a lista de mensagens fixadas|
+|RF50|O sistema deve permitir que o usuário envie emojis no chat|
+|RF51|O sistema deve permitir que o usuário fixe mensagens no chat|
+|RF52|O sistema deve permitir que o usuário visualize vídeos por meio de seus links já na aplicação|
+|RF53|O sistema deve exibir a foto de quem manda a mensagem no chat|
