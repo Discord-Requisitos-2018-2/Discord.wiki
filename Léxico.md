@@ -4,6 +4,8 @@
 |08/11/2018| Matheus Rodrigues | Adionando léxicos: Avatar, Compartilhar tela, Chamada de voz, Chamada de texto, Canal de voz, Canal de texto, Bloquear|0.2|
 |08/11/2018| Matheus Rodrigues | Ajustando template do documento|0.3|
 |08/11/2018| Matheus Rodrigues | Adicionando léxicos: Cargo, Mensagem direta|0.4|
+|12/11/2018| Caio César Beleza | Adicionando léxicos: Cadastrar, Logar|0.5|
+
 
 ## Sumário
 1. [Léxicos](#lexicos)
@@ -25,6 +27,8 @@
 * [Tag](#tag)
 * [Usuário](#usuário)
 * [Usuário Nitro](#usuário-nitro)
+* [Cadastrar](#cadastrar)
+* [Logar](#logar)
 
 ## Avatar
 |         |        |
@@ -35,7 +39,7 @@
 |**Noção**| O avatar é a imagem que referência o perfil de um usuário.|
 |**Impacto**|<li>O usuário nitro coloca um avatar animado.</li><li>O usuário muda de avatar.</li><li>O usuário visualiza o avatar de outro usuário.</li><li>O usuário remove seu avatar.</li>|
 
-## Amigo 
+## Amigo
 |         |        |
 | ------- | ------ |
 |**Nome**|**Amigo**|
@@ -169,3 +173,21 @@
 |**Sinônimo**| Usuário Nitro, usuário Premium|
 |**Noção**| Usuário que assina Plano Nitro e possui mais benefícios que usuários comuns|
 |**Impacto**| Usuário Nitro compartilha tela com maior resolução;<br/>Usuário Nitro personaliza avatares<br/>Usuário Nitro escolhe Tag personalizada.|
+
+## Cadastrar
+|         |        |
+| ------- | ------ |
+|**Nome**| **Cadastrar**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| Registrar, criar conta|
+|**Noção**| Criar conta para acesso ao discord|
+|**Impacto**|O usuário que se cadastra, pode acessar sua conta<br/>Usuário passa a ter o estado "cadastrado"<br/>As informações do usuário cadastrado ficam salvas.|
+
+## Logar
+|         |        |
+| ------- | ------ |
+|**Nome**| **Logar**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| Entrar, fazer login, sign in|
+|**Noção**| O usuário entra em sua conta Discord|
+|**Impacto**|O usuário passa a ter o estado "Logado"<br/>O usuário logado utiliza as funcionalidades do Discord sem perder suas informações após encerrar a sessão<br/>
