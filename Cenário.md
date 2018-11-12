@@ -2,9 +2,10 @@
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
 | 04/10/2018 | Byron Kamal | Criação do documento e adição de alguns cenários| 0.1 |
-| 29/10/2018 | Matheus Rodrigues | Adição dos cenários: alterar avatar e alterar idioma| 0.2 |
-| 09/11/2018 | Matheus Rodrigues | Adição dos cenários: Bloquear usuário, excluir conta e excluir mensagem| 0.3|
-| 09/11/2018 | Matheus Rodrigues | Ajustando estrutura do documento| 0.4 |
+| 29/10/2018 | Matheus Rodrigues | Adição dos cenários: alterar avatar e alterar idioma| 0.1.1 |
+| 09/11/2018 | Matheus Rodrigues | Adição dos cenários: Bloquear usuário, excluir conta e excluir mensagem| 0.1.2|
+| 09/11/2018 | Matheus Rodrigues | Ajustando estrutura do documento| 0.2 |
+| 12/11/2018 | Igor Aragão | Adição dos cenários: Criar Categoria, Silenciar Canal, Ir para o Início, Mencionar Usuário, Marcar como Lido | 0.2.1 |
 
 
 ## Sumário
@@ -20,18 +21,22 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Alterar avatar](#alterar-avatar)
 * [Alterar idioma](#alterar-idioma)
 * [Bloquear usuário](#bloquear-usuário)
+* [Criar Categoria](#criar-categoria)
 * [Criar servidor](#criar-servidor)
 * [Excluir conta](#excluir-conta)
 * [Excluir mensagem](#excluir-mensagem)
-* [Interagir com bot](#interagir-com-bot)
 * [Fazer login](#fazer-login)
+* [Interagir com bot](#interagir-com-bot)
+* [Ir para Início](#ir-para-início)
+* [Marcar como lido](#marcar-como-lido)
+* [Mencionar Usuário](#mencionar-usuário)
+* [Silenciar Canal](#silenciar-canal)
 
 **Obs: Cenários estão em ordem Alfabética**
 
 ## Adicionar amigo
 | | |
 | ------| ------|
-|**Título**| Adicionar amigo|
 |**Objetivo**| Convidar outro usuário para ser seu amigo no Discord.|
 |**Contexto**|**Pré-condições**<br/> Ter acesso à internet<br/>Estar logado no Discord<br/><br/>**Pós-condições** <br/>Ter a solicitação de amizade aceita.
 |**Atores**| Usuário<br/>Recursos <br/>Conta no Discord<br/>Internet<br/>
@@ -42,7 +47,6 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Adicionar Bot
 | | |
 | ------| ------|
-|**Título**| Adicionar Bot|
 |**Objetivo**| Adicionar um bot no servidor.|
 |**Contexto**|**Pré-condições** <br/>Ter acesso à internet;<br/>Estar logado no Discord;<br/>Estar em um servidor.<br/><br/>**Pós-condições**<br/>Bot adicionado com sucesso.|
 |**Atores**| Usuário|
@@ -52,10 +56,8 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Exceção**| Perda de conexão por parte do usuário ou do Discord durante o processo.|
 
 ## Alterar Avatar:
-
 | | |
 | ------| ------|
-|**Título**| Alterar Avatar |
 |**Objetivo**| Descrever a ação de alterar o avatar no Discord.|
 |**Contexto**|**Pré-condições:** Estar logado no Discord.<br>**Pós-condições:** O avatar é alterado.|
 |**Atores**| Usuário|
@@ -65,10 +67,8 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Exceção**| <li>A internet parar de funcionar no meio da ação.</li><li>O usuário fechar o aplicativo antes de terminar a ação.</li><li>O usuário não ter arquivo para submeter.</li>|
 
 ## Alterar idioma:
-
 | | |
 | ------| ------|
-|**Título**| Alterar idioma|
 |**Objetivo**| Descrever a ação de alterar o idioma no Discord.|
 |**Contexto**|Desejo de alterar o idioma do Discord.<br>Usuário familiarizado ou deseja se familiarizar com um idioma especifico.|
 |**Atores**| Usuário|
@@ -80,7 +80,6 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Bloquear usuário
 | | |
 | ------| ------|
-|**Título**| Bloquear usuário|
 |**Objetivo**| Descrever a ação de bloquear um usuário no Discord.|
 |**Contexto**| <li>Desejar bloquear um usuário.</li><li>Usuário incomodado com outro usuário.</li> |
 |**Atores**| Usuário.|
@@ -88,10 +87,19 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Episódios**| <li>O usuário deve fazer login.</li><li>O usuário clica com o botão diretito no perfil que deseja bloquear.</li><li>O usuário clica na opção "Bloquear".</li><li>O usuário confirma que deseja bloquear o perfil.</li>|
 |**Exceção**| O usuário fechar o aplicativo antes de confirmar a ação|
 
-## Criar servidor
+## Criar Categoria
 | | |
 | ------| ------|
-|**Título**| Criar servidor|
+|**Objetivo**| Criar Categoria de canais no Servidor.|
+|**Contexto**|**Pré-condições**<br/> Ser membro de um servidor.<br/>Ter a permissão para criar uma categoria.<br/><br/>**Pós-condições**<br/>A categoria é criada no Servidor.|
+|**Atores**| Usuário e Discord|
+|**Recursos**| Servidor, Categoria e Permissão|
+|**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário clica sobre a opção de mostrar o menu do servidor.<br/>O usuário clica na opção “Criar categoria”. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário digita o nome da categoria.<br/>O usuário clica sobre o botão “Criar categoria”.<br/>A categoria é criada. [EXCEÇÃO: A categoria não é criada caso nenhum nome seja digitado pelo usuário.]|
+|**Exceção**| Categoria não é criada.<br/>Categoria sem nome.|
+
+## Criar Servidor
+| | |
+| ------| ------|
 |**Objetivo**| Ter acesso ao chat e chamada de voz com amigos.|
 |**Contexto**|**Pré-condições**<br/> Ter acesso à internet<br/>Conta no Discord<br/><br/>**Pós-condições**<br/>Servidor criado.|
 |**Atores**| Usuário e Discord|
@@ -102,7 +110,6 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Excluir conta
 | | |
 | ------| ------|
-|**Título**| Excluir conta|
 |**Objetivo**| Descrever a ação de excluir conta no Discord.|
 |**Contexto**| Usuário deseja excluir sua conta |
 |**Atores**| Usuário.|
@@ -114,13 +121,23 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Excluir mensagem
 | | |
 | ------| ------|
-|**Título**| Excluir mensagem|
 |**Objetivo**| Descrever a ação de excluir uma mensagem no Discord.|
 |**Contexto**| Usuário deseja excluir uma mensagem |
 |**Atores**| Usuário.|
 |**Recursos**| Dispositivo que possibilite a utilização do Discord e que esteja conectado à internet.|
 |**Episódios**| <li>O usuário entra no chat de text.</li><li>O usuário clica no ícone no canto superior diretiro da mensagem(três pontinhos).</li><li>O usuário clica na opção "Excluir".</li><li>O usuário confirma a exclusão.</li> |
 |**Exceção**| O usuário fechar o aplicativo antes de confirmar a ação|
+
+## Fazer login
+| | |
+| ------| ------|
+|**Objetivo**| Autenticar o usuário e permitir seu acesso ao Discord.|
+|**Contexto**|**Pré-condições**<br/> Possuir cadastro no Discord<br/>Não estar logado<br/>Ter acesso à internet<br/><br/>**Pós-condições** <br/>Acessar com sucesso e ir para a página incial do Discord.|
+|**Atores**| Usuário| 
+|**Recursos**|Discord<br/>Internet<br/>Email<br/>Senha|
+|**Episódios**| Usuário abre a aplicação.<br/>Usuário insere email.<br/>Usuário insere senha.<br/>Usuário clica em "Entrar" para acessar o Discord.|<br/>
+|**Restrição**| Usuário inserir dados corretamente.|
+|**Exceção**| Perda de conexão por parte do usuário ou do Discord.|
 
 ## Interagir com Bot
 | | |
@@ -133,14 +150,41 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Restrição**| Escrever corretamente os comandos do bot.|
 |**Exceção**| Perda de conexão por parte do usuário ou do Discord durante o processo.<br/>Exclusão do bot por parte de outro usuário do servidor.|
 
-## Fazer login
+## Ir para Início
 | | |
 | ------| ------|
-|**Título**| fazer login|
-|**Objetivo**| Autenticar o usuário e permitir seu acesso ao Discord.|
-|**Contexto**|**Pré-condições**<br/> Possuir cadastro no Discord<br/>Não estar logado<br/>Ter acesso à internet<br/><br/>**Pós-condições** <br/>Acessar com sucesso e ir para a página incial do Discord.|
-|**Atores**| Usuário| 
-|**Recursos**|Discord<br/>Internet<br/>Email<br/>Senha|
-|**Episódios**| Usuário abre a aplicação.<br/>Usuário insere email.<br/>Usuário insere senha.<br/>Usuário clica em "Entrar" para acessar o Discord.|<br/>
-|**Restrição**| Usuário inserir dados corretamente.|
-|**Exceção**| Perda de conexão por parte do usuário ou do Discord.|
+|**Objetivo**| Redirecionar o usuário para a aba de Início.|
+|**Contexto**|**Pré-condições**<br/>Estar em outra aba que não seja a aba de Início.<br/><br/>**Pós-condições**<br/>Ser redirecionado para a aba de Início.|
+|**Atores**| Usuário e Discord|
+|**Recursos**| Início, Discord|
+|**Episódios**|O usuário clica na aba Início.<br/>O usuário se encontra na aba Início.|
+
+## Marcar como lido
+| | |
+| ------| ------|
+|**Objetivo**| Marcar todas as mensagens de um determinado canal como lidas.|
+|**Contexto**|**Pré-condições**<br/>Ser membro de um servidor.<br/>Estar em um canal de texto.<br/><br/>**Pós-condições**<br/>Todas as mensagens são marcadas como lidas.|
+|**Atores**| Usuários (que menciona e o mencionado), Discord|
+|**Recursos**| Servidor, Canal de Texto, Discord|
+|**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário clica com o botão direito sobre o canal de texto de sua escolha.<br/>O usuário clica na opção “Marcar como Lido”.[EXCEÇÃO: A opção não é selecionável caso todas as mensagens do canal já foram lidas.]<br/>As mensagens do canal foram marcadas como lidas.|
+|**Exceção**|Todas as mensagens já foram lidas.|
+
+## Mencionar Usuário
+| | |
+| ------| ------|
+|**Objetivo**| Marcar um usuário em uma mensagem do chat, para que o mesmo receba notificação.|
+|**Contexto**|**Pré-condições**<br/>O usuário que menciona e o usuário mencionado devem estar no mesmo chat.<br/><br/>**Pós-condições**<br/>O usuário é mencionado.|
+|**Atores**| Usuários (que menciona e o mencionado), Discord|
+|**Recursos**| Chat, Discord|
+|**Episódios**|O usuário entra no chat de sua escolha.<br/>O usuário clica na caixa de texto.<br/>O usuário digita o caractere ‘@’, o nome de usuário, o caractere ‘#’ e a tag do usuário que ele deseja mencionar.<br/>O usuário foi mencionado. [EXCEÇÃO: O usuário mencionado não existe][EXCEÇÃO: O usuário mencionado não se encontra no mesmo chat.]|
+|**Exceção**|O usuário mencionado não existe.<br/>O usuário mencionado não se encontra no mesmo chat.|
+
+## Silenciar Canal
+| | |
+| ------| ------|
+|**Objetivo**| Não receber notificações a respeito do canal em questão.|
+|**Contexto**|**Pré-condições**<br/>Ser membro de um servidor.<br/><br/>**Pós-condições**<br/>O canal é silenciado.|
+|**Atores**| Usuário e Discord|
+|**Recursos**| Servidor, Canal|
+|**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário seleciona o canal de texto de sua escolha.<br/>O usuário clica na opção “Silenciar canal”.<br/>O canal é silenciado.|
+|**Exceção**| O canal não é silenciado.|
