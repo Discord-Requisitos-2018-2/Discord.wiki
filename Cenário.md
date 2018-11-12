@@ -6,6 +6,7 @@
 | 09/11/2018 | Matheus Rodrigues | Adição dos cenários: Bloquear usuário, excluir conta e excluir mensagem| 0.1.2|
 | 09/11/2018 | Matheus Rodrigues | Ajustando estrutura do documento| 0.2 |
 | 12/11/2018 | Igor Aragão | Adição dos cenários: Criar Categoria, Silenciar Canal, Ir para o Início, Mencionar Usuário, Marcar como Lido | 0.2.1 |
+| 12/11/2018 | Igor Veludo | Adição dos cenários: Enviar Mensagens, Fixar Mensagens, Sair da Chamada Privada, Buscar Amigos, Criar Cargos | 0.2.2 |
 
 
 ## Sumário
@@ -23,6 +24,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Bloquear usuário](#bloquear-usuário)
 * [Criar Categoria](#criar-categoria)
 * [Criar servidor](#criar-servidor)
+* [Enviar mensagens](#enviar-mensagens)
 * [Excluir conta](#excluir-conta)
 * [Excluir mensagem](#excluir-mensagem)
 * [Fazer login](#fazer-login)
@@ -106,6 +108,17 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**| Internet</br>Discord|
 |**Episódios**|Usuário clica em “+” para adicionar um servidor;<br/>Usuário clica em “Criar Servidor” para adicionar as informações do servidor;<br/>Usuário digita um nome para servidor;<br/>Usuário escolhe a região do servidor;<br/>Usuário clica em “Criar”;<br/>Discord cria servidor.|
 |**Exceção**|  Perda de conexão por parte do usuário ou do Discord durante o processo de criação do servidor.|
+
+## Enviar mensagens:
+| | |
+| ------| ------|
+|**Objetivo**| Enviar mensagens de texto para outros usuários.|
+|**Contexto**|Estar utilizando o Discord.<br>Conexão com a internet.<br>A mensagem é enviada.|
+|**Atores**| Usuário |
+|**Recursos**|Internet e Discord.|
+|**Episódios**| <li>O usuário entra na tela inicial do Discord.</li><li>Usuário busca amigo na lista de amigos.</li><li>usuário clica no ícone do amigo e escreve mensagem.</li><li>usuário envia mensagem.</li>|
+|**Restrição**| - |
+|**Exceção**| <li>Queda da internet.</li><li>Usuário bloqueado.</li>|
 
 ## Excluir conta
 | | |
