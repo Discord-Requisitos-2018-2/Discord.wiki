@@ -28,6 +28,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Excluir conta](#excluir-conta)
 * [Excluir mensagem](#excluir-mensagem)
 * [Fazer login](#fazer-login)
+* [Fixar mensagens](#fixar-mensagens)
 * [Interagir com bot](#interagir-com-bot)
 * [Ir para Início](#ir-para-início)
 * [Marcar como lido](#marcar-como-lido)
@@ -151,6 +152,16 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Episódios**| Usuário abre a aplicação.<br/>Usuário insere email.<br/>Usuário insere senha.<br/>Usuário clica em "Entrar" para acessar o Discord.|<br/>
 |**Restrição**| Usuário inserir dados corretamente.|
 |**Exceção**| Perda de conexão por parte do usuário ou do Discord.|
+
+## Fixar Mensagens
+| | |
+| ------| ------|
+|**Objetivo**| Fixar mensagens relevantes.|
+|**Contexto**| Conexão com a internet.<br>Ter enviado ou recebido mensagem de texto no chat do servidor.<br>A mensagem é fixada.|
+|**Atores**| Usuário.|
+|**Recursos**|Internet e Discord.|
+|**Episódios**| <li>Usuário entra na tela inicial do Discord.</li><li>usuário entra em um chat de texto e fixa uma mensagem.</li><li>Usuário busca as mensagens fixadas no ícone de mensagens fixadas.</li><li>Usuário visualiza as mensagens que foram fixadas.</li> |
+|**Exceção**| Queda da internet.<br>Comentário apagado.|
 
 ## Interagir com Bot
 | | |
