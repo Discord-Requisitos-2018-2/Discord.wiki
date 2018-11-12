@@ -11,7 +11,7 @@
 #### Módulo III
 <details><summary> :open_file_folder: Elicitação</summary><br>
 
-- [Elicitação de Requisitos (técnicas por módulos)](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos-(t%C3%A9cnicas-por-m%C3%B3dulos))
+- [:bookmark_tabs: Elicitação de Requisitos (técnicas por módulos)](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos-(t%C3%A9cnicas-por-m%C3%B3dulos))
 - [:gear: Configuração do Aplicativo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Configura%C3%A7%C3%A3o-do-Aplicativo)
 - [:person_frowning: Conta de Usuario](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Conta-de-Usu%C3%A1rio)
 - [:speech_balloon: Chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Chat)
