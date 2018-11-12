@@ -4,7 +4,7 @@
 |08/11/2018| Matheus Rodrigues | Adionando léxicos: Avatar, Compartilhar tela, Chamada de voz, Chamada de texto, Canal de voz, Canal de texto, Bloquear|0.2|
 |08/11/2018| Matheus Rodrigues | Ajustando template do documento|0.3|
 |08/11/2018| Matheus Rodrigues | Adicionando léxicos: Cargo, Mensagem direta|0.4|
-|12/11/2018| Caio César Beleza | Adicionando léxicos: Cadastrar, Logar|0.5|
+|12/11/2018| Caio César Beleza | Adicionando léxicos: Cadastrar, Logar, encerrar sessão, mudar status, ficar disponível, não perturbar, invisível, ausente, sair de um servidor, baixar Discord|0.5|
 
 
 ## Sumário
@@ -29,6 +29,15 @@
 * [Usuário Nitro](#usuário-nitro)
 * [Cadastrar](#cadastrar)
 * [Logar](#logar)
+* [Encerrar sessão](#encerrar-sessão)
+* [Mudar status](#mudar-status)
+* [Ficar disponível](#ficar-disponível)
+* [Não pertubar](#não-perturbar)
+* [Invisível](#invisível)
+* [Ausente](#ausente)
+* [Sair de um servidor](#sair-de-um-servidor)
+* [Baixar Discord](#baixar-discord)
+
 
 ## Avatar
 |         |        |
@@ -190,4 +199,76 @@
 |**Classificação**:| Verbo|
 |**Sinônimo**| Entrar, fazer login, sign in|
 |**Noção**| O usuário entra em sua conta Discord|
-|**Impacto**|O usuário passa a ter o estado "Logado"<br/>O usuário logado utiliza as funcionalidades do Discord sem perder suas informações após encerrar a sessão<br/>
+|**Impacto**|O usuário passa a ter o estado "Logado"<br/>O usuário logado utiliza as funcionalidades do Discord sem perder suas informações após encerrar a sessão|
+
+## Encerrar sessão
+|         |        |
+| ------- | ------ |
+|**Nome**| **Encerrar sessão**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| sair, deslogar, sign out|
+|**Noção**| O usuário sai da sua conta Discord|
+|**Impacto**|O usuário passa a ter o estado "desconectado"<br/>O usuário deslogado não tem acesso a todas as funcionalidades do Discord|
+
+## Mudar status
+|         |        |
+| ------- | ------ |
+|**Nome**| **Mudar status**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| Alterar status, trocar status|
+|**Noção**| O usuário muda seu status atual|
+|**Impacto**|O usuário pode escolher o status disponível<br/>O usuário pode escolher o status ausente<br/>O usuário pode escolher o status invisível<br/>O usuário pode escolher o status não ser perturbado|
+
+## Ficar disponível
+|         |        |
+| ------- | ------ |
+|**Nome**| **Ficar disponível**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| |
+|**Noção**|O usuário escolhe seu status atual como Disponível.|
+|**Impacto**|O usuário é visto como disponível para os outros usuários do Discord.<br/>O usuário disponível recebe notificações normalmente.|
+
+## Não perturbar
+|         |        |
+| ------- | ------ |
+|**Nome**| **Não perturbar**|
+|**Classificação**:| Estado|
+|**Sinônimo**| |
+|**Noção**|O usuário não quer ser perturbado por notificações do Discord.|
+|**Impacto**|O usuário com status não pertubar fica em estado online, mas não responsivo.<br/>O usuário com status não pertubar não receberá notificações do Discord na área de trabalho|
+
+## Invisível
+|         |        |
+| ------- | ------ |
+|**Nome**| **Invisível**|
+|**Classificação**:| Estado|
+|**Sinônimo**| |
+|**Noção**|O usuário não quer aparecer como disponível no Discord|
+|**Impacto**|O usuário passa a ter o estado “invisível”;<br/>O usuário invisível não aparece como disponível, mas tem acesso completo ao Discord;<br/>Outros usuários não saberão se um usuário invisível está online. |
+
+## Ausente
+|         |        |
+| ------- | ------ |
+|**Nome**| **Ausente**|
+|**Classificação**:| Estado|
+|**Sinônimo**| |
+|**Noção**|O usuário ficou inativo por algum tempo.|
+|**Impacto**|O usuário passa a ter o estado ausente;<br/>Outros usuários percebem que esse usuário está com status ausente;<br/>O usuário com status ausente recebe notificações normalmente. |
+
+## Sair de um servidor
+|         |        |
+| ------- | ------ |
+|**Nome**| **Sair de um servidor**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| Quitar do servidor|
+|**Noção**|O usuário sai de um servidor do qual esteja participando.|
+|**Impacto**|O usuário não manda, nem recebe mais mensagens do servidor;<br/>O usuário não está mais nos chats do servidor;<br/>O usuário não recebe notificações desse servidor.|
+
+## Baixar Discord
+|         |        |
+| ------- | ------ |
+|**Nome**| **Baixar Discord**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| download|
+|**Noção**|O usuário baixa o Discord em uma plataforma escolhida;|
+|**Impacto**|O usuário agora tem acesso ao Discord sem precisar abrir o navegador;<br/>O usuário que tem o Discord baixado, pode receber notificações em sua área de trabalho pelo computador.<br/>O usuário que tem o Discord baixado, utiliza em seu celular|
