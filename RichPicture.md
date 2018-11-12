@@ -11,8 +11,9 @@
 |08/10/2018| Miguel Alves | Adição do RichPicture Servidor e criação do sumário| 0.7 |
 |08/10/2018| João Pedro Mota |  Adição do Rich Picture da utilização diária | 0.8|
 |08/10/2018| William Almeida |  Adição do Rich Picture do sistema de parceria | 0.9|
-|15/10/2018| Igor Aragão |  Adição do Rich Picture do HypeSquad | 0.91 |
-|04/11/2018| Igor Veludo |  Adição do Rich Picture do Chat | 0.92 |
+|15/10/2018| Igor Aragão |  Adição do Rich Picture do HypeSquad | 0.9.1 |
+|04/11/2018| Igor Veludo |  Adição do Rich Picture do Chat | 0.9.2 |
+|12/11/2018| João Pedro Mota, Igor Veludo, Byron Kamal |  Adição do Rich Picture do Chat | 0.9.3 |
 
 # Sumário
 1. [Introdução](#1introdução)  
@@ -26,7 +27,8 @@
   2.7 [Utilização diária](#27-utilização-diária)<br>
   2.8 [Sistema de Parceria](#28-sistema-de-parceria)<br>
   2.9 [HypeSquad](#29-hypesquad)<br>
-  3.0 [Chat](#30-chat)<br>
+  2.9.1 [Chat](#291-chat)<br>
+  2.9.2 [Monetização](#292-monetização)<br>
 
 
 ## 1.Introdução
@@ -80,7 +82,12 @@ RichPicture é um artefato usado para entender de forma visual o fluxo e a compl
 
 >Autor: Igor Aragão
 
-### 3.0 Chat
+### 2.9.1 Chat
  <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/Rich-picture-Chat.jpg"/>
 
 >Autor: Igor Veludo
+
+### 2.9.2 Monetização
+ <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/rich_picture_monetizacao.jpg"/>
+
+>Autor: Igor Veludo, João Pedro Mota, Byron Kamal
