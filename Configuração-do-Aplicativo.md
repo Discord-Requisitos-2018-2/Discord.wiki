@@ -2,7 +2,7 @@
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
 | 04/10/2018 | Miguel Alves | Criação do documento | 0.1 |
-| 04/10/2018 | William Almeida | Adicionando requisitos elicitados | 0.1 |
+| 04/10/2018 | William Almeida | Corrigindo estrutura do documento | 0.2 |
 |--|--|--|--|
 
 
@@ -11,6 +11,9 @@
 2. []()
 
 # Introdução
+
+# Técnicas utilizadas
+- Neste módulo foram usadas as técnicas:<br/> <strong>Storytelling;</strong> (<a href="https://drive.google.com/file/d/1hwugLrkK2r-8NQHCnLUPnrL6aLSJy8pY/view">clique aqui</a> para escutar o audio)<br/><strong>Análise de Protocolo;</strong> (<a href="https://drive.google.com/file/d/1nc_fr8fjIHjKCae5Z9FAhq2Ghj4Ancox/view">clique aqui</a> para ver o vídeo)<br/><strong>Observação.</strong> <br/>Abaixo estão os requisitos elicitados: 
 # Requisitos elicitados
 
 | ID | Descrição |
