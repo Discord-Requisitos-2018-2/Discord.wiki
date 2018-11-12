@@ -16,7 +16,7 @@
 - [:person_frowning: Conta de Usuario](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Conta-de-Usu%C3%A1rio)
 - [:speech_balloon: Chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Chat)
 - [:fax: Servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Servidor)
-- [:video_game: Integração com jogos]()
+- [:video_game: Integração com jogos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Integra%C3%A7%C3%A3o-com-Jogos)
 </details><br>
 
 <details><summary> :open_file_folder: Priorização</summary><br>
