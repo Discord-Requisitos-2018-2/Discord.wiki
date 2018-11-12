@@ -29,4 +29,6 @@
 
 #### Módulo V - Análise
 - [:white_check_mark: Inspeção](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspe%C3%A7%C3%A3o)
+
 #### Módulo VI - Pós-Rastreabilidade
+- [:chart_with_upwards_trend: Matrizes de Rastreabilidade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Matrizes-de-Rastreabilidade)
