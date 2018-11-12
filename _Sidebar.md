@@ -23,6 +23,7 @@
 
 - [:pushpin: Priorização MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/MoSCoW)
 - [:exclamation: Conflitos MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Conflitos-MoSCoW)
+- [:calendar: FTF- First Things First](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/First-Things-First---FTF)
 </details>
 
 #### Módulo IV - Modelagem
