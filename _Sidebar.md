@@ -28,5 +28,5 @@
 - [:cloud: NFR Framework](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework)
 
 #### Módulo V - Análise
-
+- [:white_check_mark: Inspeção](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspe%C3%A7%C3%A3o)
 #### Módulo VI - Pós-Rastreabilidade
