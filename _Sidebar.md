@@ -31,6 +31,7 @@
 - [:ledger: Especificação Suplementar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 - [:file_folder: Product Backlog](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Product-Backlog)
 - [:cloud: NFR Framework](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework)
+- [:six_pointed_star: Istar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Istar)
 
 #### Módulo V - Análise
 - [:white_check_mark: Inspeção](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspe%C3%A7%C3%A3o)
