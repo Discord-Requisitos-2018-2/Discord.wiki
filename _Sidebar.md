@@ -12,16 +12,16 @@
 <details><summary> :open_file_folder: Elicitação</summary><br>
 
 - [Elicitação de Requisitos (técnicas por módulos)](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos-(t%C3%A9cnicas-por-m%C3%B3dulos))
-- [Configuração do Aplicativo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Configura%C3%A7%C3%A3o-do-Aplicativo)
-- [Conta de Usuario](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Conta-de-Usu%C3%A1rio)
-- [Chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Chat)
-- [Servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Servidor)
+- [:gear: Configuração do Aplicativo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Configura%C3%A7%C3%A3o-do-Aplicativo)
+- [:person_frowning: Conta de Usuario](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Conta-de-Usu%C3%A1rio)
+- [:speech_balloon: Chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Chat)
+- [:fax: Servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Servidor)
 </details>
 
 <details><summary> :open_file_folder: Priorização</summary><br>
 
-- [Priorização MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/MoSCoW)
-- [Conflitos MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Conflitos-MoSCoW)
+- [:pushpin: Priorização MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/MoSCoW)
+- [:exclamation: Conflitos MoSCoW](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Conflitos-MoSCoW)
 </details>
 
 #### Módulo IV - Modelagem
