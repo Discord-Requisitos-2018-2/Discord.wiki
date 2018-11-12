@@ -1,0 +1,25 @@
+## Histórico de Versão
+| Data | Autor | Descrição | Versão |
+|--|--|--|--|
+| 12/11/2018 | João Pedro Mota | Criação do documento, adição de vídeo e tabelas| 0.1 |
+
+## Sumário
+1. [Introdução](#1-introdução)
+2. [Técnica](#2-técnica)
+
+## 1. Introdução
+## 2. Técnica
+
+#### 2.1 Análise de Protocolo
+Nesta técnica pede-se à uma pessoa realizar uma tarefa específica e, ao mesmo tempo, explicar em voz alta o processo que está realizando. A ação pode ser registrada de registro manual ou gravação de áudio/vídeo.
+
+- Neste módulo foi usada a técnica:<br/><strong>Análise de Protocolo</strong> (<a href="https://drive.google.com/open?id=1hPbdQGdl0LGhcG1fP8GuvOCHsqeuhbTV">clique aqui</a> e <a href="https://drive.google.com/open?id=10j6rLTwAx1g8PWPh4j5RSoEyXHfn0Q7k">aqui</a> para ver os vídeos)<br/>
+Abaixo estão os requisitos elicitados: 
+
+| ID | Descrição |
+|--|--|
+|RF1|O sistema deve permitir a integração com plataformas de jogos|
+|RF11|O sistema deve permitir a visualização da atividade de amigos nos jogos|
+|RF75|O sistema deve permitir ao usuário iniciar um jogo instalado na máquina a partir da própria aplicação|
+|RF76|O sistema deve possuir a opção de ativar a sobreposição em jogos para facilitar a comunicação|
+|RNF3|O sistema deve permitir fácil interação entre o aplicativo e os jogos instalados|
