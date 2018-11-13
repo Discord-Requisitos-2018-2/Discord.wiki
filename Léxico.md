@@ -41,6 +41,7 @@
 * [Informações da conexão](#informações-da-conexão)
 * [Inicializador rápido](#inicializador-rápido)
 * [Jogos integrados](#jogos-integrados)
+* [Membros](#membros)
 * [Mencionar](#mencionar)
 * [Menções](#menções)
 * [Mensagem direta](#mensagem-direta)
@@ -312,6 +313,13 @@
 |**Sinônimo**| jogos, jogo, jogo integrado, jogo sincronizado, jogos sincronizados, jogo vinculado |
 |**Noção**| Qualquer jogo na máquina que seja reconhecido pelo Discord.|
 |**Impacto**|Usuário inicia um jogo integrado pelo Inicializador rápido;<br/>Usuário visualiza atividade dos amigos nos jogos;<br/>Usuário recebe novidades sobre os jogos na aba de atividades.|
+
+## Membros
+|**Nome:**| Membros|
+|**Classificação:**| Estado|
+|**Sinônimo:**| Participante, participantes|
+|**Noção:**| Condição de um usuário que faz parte de um servidor específico; O usuário foi adicionado ou requisitou entrada em um servidor e foi aceito;|
+|**Impacto:**| O usuário membro se conecta ao canal de voz do servidor;<br/>O usuário membro recebe as notificações do servidor;<br/>O usuário membro interage no canal de texto do servidor;<br/>O usuário membro silencia o servidor;|
 
 
 ## Mencionar
