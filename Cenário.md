@@ -9,6 +9,7 @@
 | 12/11/2018 | Igor Veludo | Adição dos cenários: Enviar Mensagens, Fixar Mensagens, Sair da Chamada Privada, Buscar Amigos | 0.2.2 |
 | 12/11/2018 | Caio César Beleza | Adição do cenário: Cadastrar usuário | 0.2.3 |
 | 12/11/2018 | João Pedro Mota | Adição do cenário: Atribuir cargo,  Inicializar jogos, Sincronizar contas,Utilizar o Modo Streamer, Utilizar sobreposição| 0.2.4 |
+| 12/11/2018 | William Almeida | Adição do cenário: Ativar corretor ortográfico | 0.2.5 |
 
 
 ## Sumário
@@ -23,6 +24,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Adicionar bot](#adicionar-bot)
 * [Alterar avatar](#alterar-avatar)
 * [Alterar idioma](#alterar-idioma)
+* [Ativar corretor ortográfico](#ativar-corretor-ortográfico)
 * [Atribuir cargo](#atribuir-cargo)
 * [Buscar amigos](#buscar-amigos)
 * [Bloquear usuário](#bloquear-usuário)
@@ -90,6 +92,17 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Episódios**| <li>O usuário clica na opção "Configuração do usuário".</li><li>O usuário clica na opção “idioma”.</li><li>O usuário seleciona um idioma.</li>|
 |**Restrição**| - |
 |**Exceção**| <li>A internet parar de funcionar no meio da ação.</li><li>O usuário fechar o aplicativo antes de terminar a ação.</li>|
+
+## Ativar corretor ortográfico:
+| | |
+| ------| ------|
+|**Objetivo**| Corrigir ortograficamente as palavras digitadas no campo de texto.|
+|**Contexto**|**Pré-condições** <br/>Ter acesso a um chat de texto dentro do Discord; <br/> **Pós-condições**<br/>Palavras digitadas consideradas incorretas pela ferramenta são sublinhadas;||
+|**Atores**| Usuário|
+|**Recursos**| Discord|
+|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um chat privado ou um chat de servidor;</li><li>No campo de texto ele clica com o botão direito e ativa o corretor ortográfico;</li>|
+|**Exceção**| Falhas na ferramenta que identifica a semântica das frases;<br>Palavra apesar de ser comum não pertence ao acervo da ferramenta;|
+
 
 ## Atribuir cargo:
 | | |
