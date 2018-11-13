@@ -49,6 +49,7 @@
 * [Nota](#Nota)
 * [Offline](#offline)
 * [Ocultar canais silenciados](#ocultar-canais-silenciados)
+* [Pesquisar Mensagem](#pesquisar-mensagem)
 * [Plano Nitro](#plano-nitro)
 * [Pesquisar no Google](#pesquisar-no-google)
 * [Reação](#reação)
@@ -385,6 +386,15 @@
 |**Sinônimo**| tornar invisível, desaparecer canal |
 |**Noção**| O usuário oculta de um servidor todos canais que foram silenciados.|
 |**Impacto**|<li>O usuário oculta canais silenciados.</li><li>Os canais que têm o estado de silenciado ficam invisíveis na listagem de canais.</li>|
+
+## Pesquisar Mensagem
+|||
+|--|--|
+|**Nome:**| Pesquisar Mensagem|
+|**Classificação:**|Verbo|
+|**Sinônimo:**| “Control f”; Search, Buscar mensagem|
+|**Noção:**| O usuário realiza uma pesquisa por mensagens; Possível utilização de filtros;|
+|**Impacto:**| O usuário pesquisa mensagens e recebe uma lista resultado com as mensagens encontradas decorrentes de sua pesquisa;<br/>O usuário adiciona filtros de data para pesquisar por mensagens específicas;<br/>O usuário pesquisa mensagens enviadas por um usuário específico;|
 
 ## Plano Nitro
 |         |        |
