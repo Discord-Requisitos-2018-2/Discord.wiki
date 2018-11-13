@@ -7,6 +7,7 @@
 |12/11/2018| Caio César Beleza | Adicionando léxicos: Cadastrar, Logar, encerrar sessão, mudar status, ficar disponível, não perturbar, invisível, ausente, sair de um servidor, baixar Discord|0.5|
 |12/11/2018| Igor Veludo | Adicionando léxicos: Fixar, Compartilhar arquivos, Mencionar, Buscar amigos, Editar canal, Idioma, Nota, Ícone|0.6|
 |13/11/2018| William Almeida | Adicionando léxicos: Ajuda, Reação, Central de ajuda, Copiar mensagem, Pesquisar no Google, Excluir mensagem, Recolher categoria, Corretor ortográfico, Categoria e Ocultar canais silenciados|0.7|
+|13/11/2018 | João Pedro Mota | Adicionando léxicos: Inicializador rápido,  Jogos integrados, Menções, Informações da conexão, Offline, Desfazer amizade, Modo Steamer, Sobreposição, Contas Sincronizadas | 0.8 |
 
 
 ## Sumário
@@ -28,22 +29,31 @@
 * [Chamada de voz](#camada-de-voz)
 * [Compartilhar arquivos](#compartilhar-arquivos)
 * [Compartilhar tela](#compartilhar-tela)
+* [Contas Sincronizadas](#contas-sincronizadas)
 * [Copiar mensagem](#copiar-mensagem)
 * [Corretor ortográfico](#corretor-ortográfico)
+* [Desfazer amizade](#desfazer-amizade)
 * [Editar canal](#editar-canal)
 * [Excluir mensagem](#excluir-mensagem)
 * [Fixar](#fixar)
 * [Ícone](#icone)
 * [Idioma](#idioma)
+* [Informações da conexão](#informações-da-conexão)
+* [Inicializador rápido](#inicializador-rápido)
+* [Jogos integrados](#jogos-integrados)
 * [Mencionar](#mencionar)
+* [Menções](#menções)
 * [Mensagem direta](#mensagem-direta)
+* [Modo Steamer](#modo-Steamer)
 * [Mutar](#mutar)
 * [Nota](#Nota)
+* [Offline](#offline)
 * [Ocultar canais silenciados](#ocultar-canais-silenciados)
 * [Plano Nitro](#plano-nitro)
 * [Pesquisar no Google](#pesquisar-no-google)
 * [Reação](#reação)
 * [Recolher categoria](#recolher-categoria)
+* [Sobreposição](#sobreposição)
 * [Tag](#tag)
 * [Usuário](#usuário)
 * [Usuário Nitro](#usuário-nitro)
@@ -193,6 +203,16 @@
 |**Noção**| Compartilhando tela, o usuário reflete a visualização da tela do seu dispositivo.|
 |**Impacto**|<li>O usuário compartilha tela na chamada de vídeo.</li><li>O usuário ativa o compartilhamento de tela na conversa em grupo.</li><li>O usuário não compartilha tela em um servidor.</li>|
 
+## Contas Sincronizadas
+|         |        |
+| ------- | ------ |
+|**Nome**|**Contas Sincronizadas**|
+|**Classificação**| Estado |
+|**Sinônimo**| Contas conectadas, contas linkadas|
+|**Noção**| Estado de contas de outros aplicativos conectados ao Discord.|
+|**Impacto**|Usuário sincroniza suas outras contas com o Discord;<br/>Usuário sincroniza a lista de amigos de outras contas.|
+
+
 ## Copiar mensagem
 |         |        |
 | ------- | ------ |
@@ -219,6 +239,15 @@
 |**Sinônimo**| - |
 |**Noção**| O usuário tem a opção de ter as mensagens corrigidas de acordo com o idioma escolhido.|
 |**Impacto**|<li>O usuário ativa o corretor ortográfico no chat.</li><li>As palavras escritas em um formato considerado errado ficarão sublinhadas.</li><li>Com o corretor ortográfico desativado as palavras não são corrigidas.</li>|
+
+## Desfazer amizade
+|         |        |
+| ------- | ------ |
+|**Nome**|**Desfazer amizade**|
+|**Classificação**| Verbo |
+|**Sinônimo**| excluir amigo |
+|**Noção**| Ato do usuário de retirar outro usuário da lista de amigos.|
+|**Impacto**|Usuário desfaz amizade com outro amigo;<br/>Usuário sem amizade não pode visualizar status do outro.|
 
 ## Excluir mensagem
 |         |        |
@@ -256,6 +285,34 @@
 |**Noção**| Usuário modifica o idioma do Discord.|
 |**Impacto**|<li>O idioma do Discord é modificado para o novo idioma escolhido pelo usuário.</li><li>O idioma pode ser alterado a qualquer momento pelo usuário.</li>|
 
+## Informações da conexão
+|         |        |
+| ------- | ------ |
+|**Nome**|**Informações da conexão**|
+|**Classificação**| Objeto |
+|**Sinônimo**| Conexão RTC, ping, latência  |
+|**Noção**| Aba que indica o status da conexão com o servidor.|
+|**Impacto**|Usuário consulta suas informações da conexão.|
+
+## Inicializador rápido
+|         |        |
+| ------- | ------ |
+|**Nome**|**Inicializador rápido**|
+|**Classificação**| Objeto |
+|**Sinônimo**| - |
+|**Noção**| Aba que contém o atalho para os jogos integrados ao Discord.|
+|**Impacto**|Usuário visualiza jogos integrados;<br/>Usuário inicia jogos integrados;|
+
+## Jogos integrados
+|         |        |
+| ------- | ------ |
+|**Nome**|**Jogos integrados**|
+|**Classificação**| Objeto |
+|**Sinônimo**| jogos, jogo, jogo integrado, jogo sincronizado, jogos sincronizados, jogo vinculado |
+|**Noção**| Qualquer jogo na máquina que seja reconhecido pelo Discord.|
+|**Impacto**|Usuário inicia um jogo integrado pelo Inicializador rápido;<br/>Usuário visualiza atividade dos amigos nos jogos;<br/>Usuário recebe novidades sobre os jogos na aba de atividades.|
+
+
 ## Mencionar
 |         |        |
 | ------- | ------ |
@@ -265,6 +322,16 @@
 |**Noção**| Usuário menciona outro usuário no chat de texto.|
 |**Impacto**|<li>Usuário mencionado pode visualizar onde foi mencionado no chat de texto.</li><li>Usuário pode mencionar outro usuário pelo seu cargo no servidor</li>|
 
+## Menções
+|         |        |
+| ------- | ------ |
+|**Nome**|**Menções**|
+|**Classificação**| Objeto |
+|**Sinônimo**| Aba de menções, menção |
+|**Noção**| Lista contendo todas as menções do usuário.|
+|**Impacto**|Usuário visualiza todas as menções a partir da mais recente;<br/>Usuário pode visualizar menções em servidores específicos;<br/>Usuário vai até onde foi mencionado no chat.|
+
+
 ## Mensagem direta
 |         |        |
 | ------- | ------ |
@@ -273,6 +340,15 @@
 |**Sinônimo**| Mensagem privada, direct, chat privado, conversa privada |
 |**Noção**| <li>O usuário tem uma conversa privada com outro usuário.</li><li>O usuário tem uma conversa privada em grupo</li>|
 |**Impacto**|<li>O usuário inicia um direct por voz.</li><li>O usuário inicia um direct por vídeo.</li><li>O usuário envia um arquivo pelo chat privado.</li><li>O usuário envia emoji no chat privado</li>|
+
+## Modo Steamer
+|         |        |
+| ------- | ------ |
+|**Nome**|**Modo Steamer**|
+|**Classificação**| Estado |
+|**Sinônimo**| |
+|**Noção**| Estado do Usuário onde informações privadas são ocultadas para que outros que estão visualizando a tela não possam ter acesso.|
+|**Impacto**|Usuário ativa Modo Streamer;<br/>Usuário escolhe quais informações quer ocultar.|
 
 ## Mutar
 |         |        |
@@ -291,6 +367,15 @@
 |**Sinônimo**| - |
 |**Noção**| Usuário adiciona uma nota a um amigo.|
 |**Impacto**|<li>Usuário atribui nota a um usuário.</li><li>O usuário edita nota atribuída.</li><li>Apenas uma nota é atribuída a um usuário.</li>|
+
+## Offline
+|         |        |
+| ------- | ------ |
+|**Nome**|**Offline**|
+|**Classificação**| Estado |
+|**Sinônimo**|desconectado  
+|**Noção**| Estado do Usuário onde ele não está conectado ao Discord.|
+|**Impacto**|Usuário offline não pode se comunicar com outros usuários.;<br/>Usuário offline não pode visualizar o estado dos outros usuários.|
 
 ## Ocultar canais silenciados
 |         |        |
@@ -336,6 +421,15 @@
 |**Sinônimo**| encurtar, esconder |
 |**Noção**|O usuário encurta uma categoria de canais do Discord.|
 |**Impacto**| O usuário escolhe recolher uma categoria;<br/> Apenas os canais ativos ficam com nomes visíveis;<br/>Os demais canais são escondidos enquanto a categoria permanecer recolhida;|
+
+## Sobreposição
+|         |        |
+| ------- | ------ |
+|**Nome**|**Sobreposição**|
+|**Classificação**| Estado |
+|**Sinônimo**| |
+|**Noção**| Estado do Discord em que os membros no canal de voz ficam sobrepostos a algum jogo integrado durante o jogo.|
+|**Impacto**|Usuário ativa a sobreposição;<br/>Canal de voz fica sobreposto aos jogos integrados.|
 
 ## Tag
 |         |        |
