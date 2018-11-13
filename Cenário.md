@@ -37,6 +37,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Deixar servidor](#deixar-servidor)
 * [Enviar mensagens](#enviar-mensagens)
 * [Enviar solicitação (Suporte)](#enviar-solicitação-suporte)
+* [Excluir canal de texto](#excluir-canal-de-texto)
 * [Excluir conta](#excluir-conta)
 * [Excluir mensagem](#excluir-mensagem)
 * [Fazer login](#fazer-login)
@@ -240,6 +241,18 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**| Discord, Email|
 |**Episódios**|**Se o usuário está no site principal:** <br/> O usuário pressiona o botão de assistência; <br/> O usuário seleciona a opção “Ajuda e Assistência”; <br/> O usuário pressiona o botão “Enviar uma solicitação”; <br/> O usuário seleciona o motivo do contato com a equipe do Discord; <br/> O usuário preenche os campos necessários e envia a solicitação; <br/> **Se o usuário está na aplicação:** <br/> O usuário pressiona “Ajuda”; <br/> Na tela que é exibida o usuário pressiona o botão “Enviar uma solicitação”; <br/> Uma aba no browser padrão é aberta na parte de suporte do Discord; <br/> O usuário seleciona o motivo do contato com a equipe do Discord; <br/> O usuário preenche os campos necessários e envia a solicitação;|
 |**Exceção**| Solicitação considerada inválida pela equipe do Discord;<br> Algum dos campos da solicitação é inválido;|
+
+## Excluir canal de texto
+|||
+|--|--|
+|**Objetivo:**| Excluir um canal de texto de um servidor|
+|**Contexto:**|**Pré condições:**<br/>Ser membro de um servidor;<br/>Ter a permissão para excluir canal de voz;<br/>Existir ao menos um canal de voz no servidor;<br/>**Pós condições:**<br/>O canal de texto é excluído;|
+|**Atores:**| Usuário e Discord;|
+|**Recursos:**| Servidor, Canal de Texto e Permissão;|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica com o botão direito sobre o canal de texto que quer excluir.<br/>O usuário seleciona “excluir canal” entre as opções. [EXCEÇÃO: A opção é mostrada ao usuário que não possui a devida permissão concedida].<br/>O usuário seleciona o botão ”excluir canal” na tela de confirmação aberta.<br/>O canal de texto é excluído.|
+|**Exceção:**|Canal de texto não excluído;|
+|**Restrição:**|-|
+
 
 ## Excluir conta
 | | |
