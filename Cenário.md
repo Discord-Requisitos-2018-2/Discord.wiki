@@ -194,8 +194,8 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto:**| **Pré condições:**<br/>Ser membro de um servidor;<br/>Ter a permissão para criar um canal de voz;<br/>**Pós condições:**<br/>Um novo canal de voz é criado;|	
 |**Atores:**| Usuário, Discord;|
 |**Recursos:**| Servidor, Canal de voz e Permissão;|
-|**Exceção:**| Canal de voz não é criado; Criar canal de voz sem nome;|
 |**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à categoria a qual deseja que o canal criado seja parte. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do canal de voz.<br/>O usuário clica sobre o botão “Criar canal”.<br/>O canal de voz é criado.|
+|**Exceção:**| Canal de voz não é criado; Criar canal de voz sem nome;|
 |**Restrição:**|-|
 
 ## Criar Servidor
