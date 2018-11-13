@@ -11,6 +11,7 @@
 | 12/11/2018 | João Pedro Mota | Adição do cenário: Atribuir cargo,  Inicializar jogos, Sincronizar contas,Utilizar o Modo Streamer, Utilizar sobreposição| 0.2.4 |
 | 12/11/2018 | William Almeida | Adição dos cenários: Ativar corretor ortográfico, Enviar Solicitação (Suporte), Pesquisar no Google, Recolher categoria e Adicionar reação| 0.2.5 |
 |13/11/2018| Miguel Alves | Adição dos cenários: Criar canal de texto, criar canal de voz, Deixar servidor, Excluir canal de texto, Silenciar Usuário| 0.2.6
+|13/11/2018| Caio Oliveira | Adição dos cenários: Adicionar método de pagamento, Alterar tema, Convidar para servidor, Enviar arquivo, Iniciar chamada  | 0.2.7
 
 
 ## Sumário
@@ -23,19 +24,23 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 ## Cenários
 * [Adicionar amigo](#adicionar-amigo)
 * [Adicionar bot](#adicionar-bot)
+* [Adicionar método de pagamento](#adicionar-método-de-pagamento)
 * [Adicionar reação](#adicionar-reação)
 * [Alterar avatar](#alterar-avatar)
 * [Alterar idioma](#alterar-idioma)
+* [Alterar tema](#alterar-tema)
 * [Ativar corretor ortográfico](#ativar-corretor-ortográfico)
 * [Atribuir cargo](#atribuir-cargo)
 * [Buscar amigos](#buscar-amigos)
 * [Bloquear usuário](#bloquear-usuário)
 * [Cadastrar Usuário](#cadastrar-usuário)
+* [Convidar para servidor](#convidar-para-servidor)
 * [Criar Categoria](#criar-categoria)
 * [Criar Canal de Texto](#criar-canal-de-texto)
 * [Criar Canal de Voz](#criar-canal-de-voz)
 * [Criar servidor](#criar-servidor)
 * [Deixar servidor](#deixar-servidor)
+* [Enviar arquivo](#enviar-arquivo)
 * [Enviar mensagens](#enviar-mensagens)
 * [Enviar solicitação (Suporte)](#enviar-solicitação-suporte)
 * [Excluir canal de texto](#excluir-canal-de-texto)
@@ -43,6 +48,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Excluir mensagem](#excluir-mensagem)
 * [Fazer login](#fazer-login)
 * [Fixar mensagens](#fixar-mensagens)
+* [Iniciar chamada](#iniciar-chamada)
 * [Inicializar jogos](#inicializar-jogos)
 * [Interagir com bot](#interagir-com-bot)
 * [Ir para Início](#ir-para-início)
@@ -81,6 +87,16 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Restrição**| - |
 |**Exceção**| Perda de conexão por parte do usuário ou do Discord durante o processo.|
 
+## Adicionar método de pagamento
+| | |
+| ------| ------|
+|**Objetivo**| Deixar salvo método de pagamento salvo no discord |
+|**Contexto**| **Pré-condições:** <ul><li>Estar logado no Discord</li><li>Possuir método de pagamento válido</ul>**Pós-condições:** <ul><li></li> |
+|**Atores**| <ul><li>Usuário<li>Discord</ul> |
+|**Episódios**|<ol><li>Usuário entre no discord<li>Usuário entra nas configurações<li>Usuário entra na secção de pagamentos<li>Usuário entra em adicionar pagamentos<li>Adiciona informações referentes ao pagamento<li>Usuário põe endereço referentes a endereço de cobrança</ol>|
+|**Restrição**|- |
+|**Exceção**|<ul><li>Informações de pagamento inválidas</ul>|
+
 ## Adicionar reação:
 | | |
 | ------| ------|
@@ -112,6 +128,16 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Episódios**| <li>O usuário clica na opção "Configuração do usuário".</li><li>O usuário clica na opção “idioma”.</li><li>O usuário seleciona um idioma.</li>|
 |**Restrição**| - |
 |**Exceção**| <li>A internet parar de funcionar no meio da ação.</li><li>O usuário fechar o aplicativo antes de terminar a ação.</li>|
+
+## Alterar tema
+| | |
+| ------| ------|
+|**Objetivo**| Trocar aparência do Discord |
+|**Contexto**| **Pré-condições:** <ul><li>Estar logado no Discord</li></ul>**Pós-condições:** <ul><li>Aparência do Discord trocada</li> |
+|**Atores**| <ul><li>Usuário<li>Discord</ul> |
+|**Episódios**|<ol><li>Usuário entra nas configurações de usuários<li>Usuário seleciona aparência<li>Seleciona tema que deseja usar</ol>|
+|**Restrição**|- |
+|**Exceção**|-|
 
 ## Ativar corretor ortográfico:
 | | |
@@ -168,6 +194,16 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Restrição**| Digitar corretamente os dados de cadastro.
 |**Exceção**| <ul><li>Perda de conexão por parte do usuário ou do Discord.</li><li>O usuário digita algum dado inválido.</li></ul>|
 
+## Convidar para servidor
+| | |
+| ------| ------|
+|**Objetivo**| Convidar um usuário para o servidor |
+|**Contexto**| **Pré-condições:** <ul><li>Estar no servidor</li><li>Possuir permissão no servidor</li></ul>**Pós-condições:** <ul><li>Usuário convidado pode entrar no servidor</li> |
+|**Atores**| Usuário |
+|**Episódios**|<ol><li>Usuário está no servidor</li><li>Usuário pressiona "convidar pessoas"</li><li>Discord gera link para convite<li>Usuário envia convite para quem deseja convidar</ol>|
+|**Restrição**|- |
+|**Exceção**|<ul><li>Usuário sem conexão a internet<li>Usuário sem permissão de enviar convites</ul>|
+
 ## Criar Categoria
 | | |
 | ------| ------|
@@ -177,7 +213,6 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**| Servidor, Categoria e Permissão|
 |**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário clica sobre a opção de mostrar o menu do servidor.<br/>O usuário clica na opção “Criar categoria”. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário digita o nome da categoria.<br/>O usuário clica sobre o botão “Criar categoria”.<br/>A categoria é criada. [EXCEÇÃO: A categoria não é criada caso nenhum nome seja digitado pelo usuário.]|
 |**Exceção**| Categoria não é criada.<br/>Categoria sem nome.|
-
 
 ## Criar canal de texto
 |||
@@ -222,6 +257,16 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica com o botão direito sobre o ícone do servidor. [EXCEÇÃO: A opção não é exibida ao membro que não é o único administrador]<br/>O usuário seleciona a opção “Sair do servidor”. <br/>O usuário seleciona o botão “Sair do servidor” na tela de confirmação aberta.<br>O usuário deixa o servidor.|
 |**Exceção:**| Não ser possível deixar o servidor;|
 |**Restrição:**|-|
+
+## Enviar arquivo
+| | |
+| ------| ------|
+|**Objetivo**| Fazer envio de arquivo para outro usuário  |
+|**Contexto**| **Pré-condições:** <ul><li>Estár conectado no discord</li><li>Ter conexão a internet <li>Possuir o arquivo para envio</ul>**Pós-condições:** <ul><li>O arquivo fica disponível para download</li> |
+|**Atores**| Usuário |
+|**Episódios**|<ol><li>Usuário abre Discord<li>Usuário entra em conversa<li>Usuário abre opção de enviar arquivo<li>Usuário seleciona arquivo para envio</ol>|
+|**Restrição**|- |
+|**Exceção**|<ul><li>Limite de tamanho do arquivo excedido</ul>|
 
 ## Enviar mensagens:
 | | |
@@ -297,6 +342,16 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**|Internet e Discord.|
 |**Episódios**| <li>Usuário entra na tela inicial do Discord.</li><li>usuário entra em um chat de texto e fixa uma mensagem.</li><li>Usuário busca as mensagens fixadas no ícone de mensagens fixadas.</li><li>Usuário visualiza as mensagens que foram fixadas.</li> |
 |**Exceção**| Queda da internet.<br>Comentário apagado.|
+
+## Inciar chamada
+| | |
+| ------| ------|
+|**Objetivo**| Começar uma chamada com outro usuário |
+|**Contexto**| **Pré-condições:** <ul><li>Estar conectado no discord</li></ul>**Pós-condições:** <ul><li>Usuários iniciam uma chamada</li> |
+|**Atores**| Usuários |
+|**Episódios**|<ol><li>Usuário entra no discord<li>Usuário identifica com quem ele quer fazer a chamada<li>Usuário entra na chamada</ol>|
+|**Restrição**|- |
+|**Exceção**|<ul><li>Usuário sem conexão a internet</ul>|
 
 ##  Inicializar jogos 
 | | |
