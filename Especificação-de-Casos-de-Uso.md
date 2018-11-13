@@ -5,6 +5,7 @@
 | 03/10/2018 | Byron Kamal e Igor Veludo| Adição UC01 até UC05 | 0.2 |
 | 03/10/2018 | Caio Oliveira | Adição UC06 até UC09 | 0.3 |
 | 13/11/2018 | João Pedro Mota | Adição UC10 até UC14 | 0.4 |
+| 13/11/2018 | William Almeida | Adição UC15 | 0.5 |
 
 # Especificação dos Casos de Uso
 
@@ -273,3 +274,14 @@ Senha|De 6 até 218 caracteres|Sim|
 | **Fluxo Alternativo** | |
 | **Fluxo de Exceção** | Usuário não possui permissão para atribuir cargo (A opção não aparece)<br/> Usuário perdeu a permissão para atribuir cargo durante a realização do ato.|
 | **Pós-condições** | Membros com cargos devidamente atribuídos |
+
+## UC15 - Consultar suporte
+|   |   |
+|---|---|
+|**Descrição:**| Encontrar ajuda em questões relacionadas ao Discord|
+|**Ator(es):**|<li> Usuário<li> Atendende do Discord|
+| **Pré-Requisitos:** | Acesso à plataforma discord.gg |
+| **Fluxo Principal**| **[FP01]**<ol><li>O usuário acessa a plataforma discord.gg<li>O usuário acessa a aba de assistência.<li>O usuário seleciona a categoria “Ajuda e assistência”<li>O usuário escolhe o tema no qual ele procura ajuda<li>O usuário seleciona algum tópico dentro do tema <li>O Discord lista solução para o tópico **[FA01]** </li></ol> |
+|**Fluxo Alternativo** | **[FA01]** - O usuário não encontra solução nos problemas recorrents<ol><li>Os tópicos não atendem o usuário<li>O usuário acessa a opção “Enviar solicitação”<li>O usuário seleciona o motivo do contato.<li>O Discord dispõe os campos de email, descrição do problema, assunto e campo para anexos.<li>O usuário seleciona a plataforma em que teve o problema.<li>O usuário preenche o captcha.<li>O usuário seleciona o botão de enviar.<li>O Discord envia um email informando o recebimento do pedido.</li></ol>
+|**Fluxo de Exceção**|**[FE01]** - Dado obrigatório não inserido.<ol><li>O Discord disponibiliza os campos da solicitação.<li>O Discord destaca os itens obrigatórios.<li>O usuário deixa de preencher um dos campos obrigatórios.<li> O usuário envia a solicitação.<li>O Discord identifica os campos vazios.<li> O Discord retorna para a etapa 4 do **[FA01]**</li></ol>**[FE02]** - Email inválido <ol><li>O Discord disponibiliza os campos da solicitação.<li>O usuário preenche os campos.<li>O usuário preenche o email com o formato incorreto.<li>O usuário envia a solicitação.<li>O Discord identifica que a formatação do email é inválida.<li>O Discord retorna para a etapa 4 do **[FA01]**</li></ol>|
+|**Pós-condições:**| O usuário é esclarecido sobre seu problema.
