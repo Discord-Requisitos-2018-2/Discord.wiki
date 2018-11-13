@@ -8,6 +8,7 @@
 |12/11/2018| Igor Veludo | Adicionando léxicos: Fixar, Compartilhar arquivos, Mencionar, Buscar amigos, Editar canal, Idioma, Nota, Ícone|0.6|
 |13/11/2018| William Almeida | Adicionando léxicos: Ajuda, Reação, Central de ajuda, Copiar mensagem, Pesquisar no Google, Excluir mensagem, Recolher categoria, Corretor ortográfico, Categoria e Ocultar canais silenciados|0.7|
 |13/11/2018 | João Pedro Mota | Adicionando léxicos: Inicializador rápido,  Jogos integrados, Menções, Informações da conexão, Offline, Desfazer amizade, Modo Steamer, Sobreposição, Contas Sincronizadas | 0.8 |
+|13/11/2018 | Miguel Alves | Adição dos léxicos: Apelido, Auditoria, Bot, Chat, Lista de membros, Membros, Notificação, Permissão, Pesquisar mensagem, Servidor| 0.9|
 
 
 ## Sumário
