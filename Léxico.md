@@ -24,6 +24,7 @@
 * [Compartilhar arquivos](#compartilhar-arquivos)
 * [Compartilhar tela](#compartilhar-tela)
 * [Fixar](#fixar)
+* [Mencionar](#mencionar)
 * [Mensagem direta](#mensagem-direta)
 * [Mutar](#mutar)
 * [Plano Nitro](#plano-nitro)
@@ -149,6 +150,15 @@
 |**Sinônimo**| - |
 |**Noção**| Usuário fixa as mensagens desejada.|
 |**Impacto**|<li>O usuário pode visualizar as mensagens fixadas no chat privado.</li><li>O usuário pode visualizar as mensagens fixadas no servidor.</li><li>O usuário pode remover mensagens fixadas.</li>|
+
+## Mencionar
+|         |        |
+| ------- | ------ |
+|**Nome**| **Mencionar**|
+|**Classificação**| Verbo |
+|**Sinônimo**| - |
+|**Noção**| Usuário menciona outro usuário no chat de texto.|
+|**Impacto**|<li>Usuário mencionado pode visualizar onde foi mencionado no chat de texto.</li><li>Usuário pode mencionar outro usuário pelo seu cargo no servidor</li>|
 
 ## Mensagem direta
 |         |        |
