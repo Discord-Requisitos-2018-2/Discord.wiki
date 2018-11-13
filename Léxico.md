@@ -6,12 +6,14 @@
 |08/11/2018| Matheus Rodrigues | Adicionando léxicos: Cargo, Mensagem direta|0.4|
 |12/11/2018| Caio César Beleza | Adicionando léxicos: Cadastrar, Logar, encerrar sessão, mudar status, ficar disponível, não perturbar, invisível, ausente, sair de um servidor, baixar Discord|0.5|
 |12/11/2018| Igor Veludo | Adicionando léxicos: Fixar, Compartilhar arquivos, Mencionar, Buscar amigos, Editar canal, Idioma, Nota, Ícone|0.6|
+|13/11/2018| William Almeida | Adicionando léxicos: Ajuda, Reação, Central de ajuda, Copiar mensagem, Pesquisar no Google, Excluir mensagem, Recolher categoria, Corretor ortográfico, Categoria e Ocultar canais silenciados|0.7|
 
 
 ## Sumário
 1. [Léxicos](#lexicos)
 
 ## Léxicos
+* [Ajuda](#ajuda)
 * [Avatar](#avatar)
 * [Amigo](#amigo)
 * [Bloquear](#bloquear)
@@ -20,11 +22,16 @@
 * [Canal de voz](#canal-de-voz)
 * [Canal Mutado](#canal-mutado)
 * [Cargo](#cargo)
+* [Categoria](#categoria)
+* [Central de ajuda](#central-de-ajuda)
 * [Chamada de vídeo](#camada-de-video)
 * [Chamada de voz](#camada-de-voz)
 * [Compartilhar arquivos](#compartilhar-arquivos)
 * [Compartilhar tela](#compartilhar-tela)
+* [Copiar mensagem](#copiar-mensagem)
+* [Corretor ortográfico](#corretor-ortográfico)
 * [Editar canal](#editar-canal)
+* [Excluir mensagem](#excluir-mensagem)
 * [Fixar](#fixar)
 * [Ícone](#icone)
 * [Idioma](#idioma)
@@ -32,7 +39,11 @@
 * [Mensagem direta](#mensagem-direta)
 * [Mutar](#mutar)
 * [Nota](#Nota)
+* [Ocultar canais silenciados](#ocultar-canais-silenciados)
 * [Plano Nitro](#plano-nitro)
+* [Pesquisar no Google](#pesquisar-no-google)
+* [Reação](#reação)
+* [Recolher categoria](#recolher-categoria)
 * [Tag](#tag)
 * [Usuário](#usuário)
 * [Usuário Nitro](#usuário-nitro)
@@ -47,6 +58,14 @@
 * [Sair de um servidor](#sair-de-um-servidor)
 * [Baixar Discord](#baixar-discord)
 
+## Ajuda
+|         |        |
+| ------- | ------ |
+|**Nome**| **Ajuda**|
+|**Classificação**| Objeto |
+|**Sinônimo**| Suporte, Contato |
+|**Noção**| Lista com tópicos recorrentes de ajuda sobre o Discord.|
+|**Impacto**|<li>O usuário visualiza os problemas mais comuns;</li><li>O usuário é redirecionado até o tópico da Central de Ajuda do Discord;</li><li>O usuário envia uma solicitação de ajuda para o Discord.</li>|
 
 ## Avatar
 |         |        |
@@ -120,6 +139,24 @@
 |**Noção**| Cargo é o nível de permissão de um determinado usuário no servidor.|
 |**Impacto**|<li>Dependendo do nível do cargo, o usuário remove outro usuário do servidor.</li><li>Dependendo do nível do cargo, o usuário pode silenciar um usuário para o servidor</li><li>Um usuário administrador altera o nome ou região do servidor.</li><li>Dependendo do nível do cargo, o usuário cria canais de voz</li><li>Dependendo do nível do cargo, o usuário exclui canais de texto</li><li>Dependendo do nível do cargo, o usuário atribui cargo a um membro do servidor</li><li>Dependendo do nível do cargo, o usuário expulsa participante do servidor</li>|
 
+## Canal Mutado
+|         |        |
+| ------- | ------ |
+|**Nome**|**Canal Mutado**|
+|**Classificação**| Estado|
+|**Sinônimo**| Canal mudo, canal em silêncio, canal silenciado|
+|**Noção**| O canal permanece em silêncio.<br/>Usuário silenciou o canal de texto.|
+|**Impacto**| Usuário silencia canal e este torna-se um “canal mutado”;<br/>Canal mutado não emite notificações de mensagem;<br/>Canal mutado não emite som.|
+
+## Categoria
+|         |        |
+| ------- | ------ |
+|**Nome**|**Categoria**|
+|**Classificação**| Objeto |
+|**Sinônimo**| seção, divisão, separação de canais |
+|**Noção**| Área onde os canais de texto e voz são divididos e listados. |
+|**Impacto**| O usuário visualiza a lista de categorias de um servidor;<br/>Em uma categoria os canais pertencentes a ela são listados abaixo da mesma;<br/>O usuário pode editar as categorias.<br/>O usuário pode escolher as permissões das categorias.|
+
 ## Chamada de vídeo
 |         |        |
 | ------- | ------ |
@@ -156,14 +193,41 @@
 |**Noção**| Compartilhando tela, o usuário reflete a visualização da tela do seu dispositivo.|
 |**Impacto**|<li>O usuário compartilha tela na chamada de vídeo.</li><li>O usuário ativa o compartilhamento de tela na conversa em grupo.</li><li>O usuário não compartilha tela em um servidor.</li>|
 
-## Editar canal
+## Copiar mensagem
 |         |        |
 | ------- | ------ |
-|**Nome**| **Editar canal**|
+|**Nome**| **Copiar mensagem**|
+|**Classificação**| verbo|
+|**Sinônimo**| "Control C" |
+|**Noção**| O usuário copia a mensagem selecionada.|
+|**Impacto**|<li>O usuário copia a mensagem que selecionar.</li><li>O usuário deixa a mensagem disponível para ser “colada” em outro ambiente e/ou em outra área do Discord.</li>|
+
+## Copiar mensagem
+|         |        |
+| ------- | ------ |
+|**Nome**| **Copiar mensagem**|
+|**Classificação**| verbo|
+|**Sinônimo**| "Control C" |
+|**Noção**| O usuário copia a mensagem selecionada.|
+|**Impacto**|<li>O usuário copia a mensagem que selecionar.</li><li>O usuário deixa a mensagem disponível para ser “colada” em outro ambiente e/ou em outra área do Discord.</li>|
+
+## Corretor ortográfico
+|         |        |
+| ------- | ------ |
+|**Nome**| **Corretor ortográfico**|
 |**Classificação**| Objeto |
 |**Sinônimo**| - |
-|**Noção**| Usuário pode editar canais de texto e/ou voz.|
-|**Impacto**|<li>Usuário pode mudar o nome do canal de texto e voz.</li><li>Usuário pode alterar o tópico do canal de texto e voz.</li><li>Usuário pode selecionar a opção de conteúdo adulto no canal.</li>|
+|**Noção**| O usuário tem a opção de ter as mensagens corrigidas de acordo com o idioma escolhido.|
+|**Impacto**|<li>O usuário ativa o corretor ortográfico no chat.</li><li>As palavras escritas em um formato considerado errado ficarão sublinhadas.</li><li>Com o corretor ortográfico desativado as palavras não são corrigidas.</li>|
+
+## Excluir mensagem
+|         |        |
+| ------- | ------ |
+|**Nome**| **Excluir mensagem**|
+|**Classificação**| Verbo|
+|**Sinônimo**| apagar, deletar, remover |
+|**Noção**| O usuário apaga a mensagem desejada.|
+|**Impacto**|<li>O usuário exclui a mensagem desejada.</li><li>A mensagem excluída passa a não ser vista por usuários.</li>|
 
 ## Fixar
 |         |        |
@@ -228,6 +292,15 @@
 |**Noção**| Usuário adiciona uma nota a um amigo.|
 |**Impacto**|<li>Usuário atribui nota a um usuário.</li><li>O usuário edita nota atribuída.</li><li>Apenas uma nota é atribuída a um usuário.</li>|
 
+## Ocultar canais silenciados
+|         |        |
+| ------- | ------ |
+|**Nome**| **Ocultar canais silenciados**|
+|**Classificação**| Verbo |
+|**Sinônimo**| tornar invisível, desaparecer canal |
+|**Noção**| O usuário oculta de um servidor todos canais que foram silenciados.|
+|**Impacto**|<li>O usuário oculta canais silenciados.</li><li>Os canais que têm o estado de silenciado ficam invisíveis na listagem de canais.</li>|
+
 ## Plano Nitro
 |         |        |
 | ------- | ------ |
@@ -236,6 +309,33 @@
 |**Sinônimo**| Nitro, Plano Premium, Premium|
 |**Noção**|Plano pago mensalmente, no qual o usuário adquire mais benefícios que usuários comuns.|
 |**Impacto**| Usuário adquire plano Nitro;<br/>Plano Nitro libera benefícios ao usuário;|
+
+## Pesquisar no Google
+|         |        |
+| ------- | ------ |
+|**Nome**|**Pesquisar no Google**|
+|**Classificação**| verbo|
+|**Sinônimo**| procurar, buscar, “googlar” |
+|**Noção**| O usuário pesquisa no google trechos de mensagens selecionados.|
+|**Impacto**|O usuário seleciona um trecho de mensagem.<br/> O usuário é redirecionado ao google com uma pesquisa contendo os trechos selecionados.|
+
+## Reação
+|         |        |
+| ------- | ------ |
+|**Nome**| **Reação**|
+|**Classificação**| **Objeto**|
+|**Sinônimo**| adicionar emoji|
+|**Noção**|Emojis que são anexados a uma mensagem.|
+|**Impacto**| O usuário adiciona uma reação à uma mensagem;<br/>O usuário visualiza reações de uma mensagem;|
+
+## Recolher categoria
+|         |        |
+| ------- | ------ |
+|**Nome**| **Recolher categoria**|
+|**Classificação**| **Verbo**|
+|**Sinônimo**| encurtar, esconder |
+|**Noção**|O usuário encurta uma categoria de canais do Discord.|
+|**Impacto**| O usuário escolhe recolher uma categoria;<br/> Apenas os canais ativos ficam com nomes visíveis;<br/>Os demais canais são escondidos enquanto a categoria permanecer recolhida;|
 
 ## Tag
 |         |        |
