@@ -53,6 +53,7 @@
 * [Nota](#Nota)
 * [Offline](#offline)
 * [Ocultar canais silenciados](#ocultar-canais-silenciados)
+* [Permissão](#permissão)
 * [Pesquisar Mensagem](#pesquisar-mensagem)
 * [Plano Nitro](#plano-nitro)
 * [Pesquisar no Google](#pesquisar-no-google)
@@ -426,6 +427,15 @@
 |**Sinônimo**| tornar invisível, desaparecer canal |
 |**Noção**| O usuário oculta de um servidor todos canais que foram silenciados.|
 |**Impacto**|<li>O usuário oculta canais silenciados.</li><li>Os canais que têm o estado de silenciado ficam invisíveis na listagem de canais.</li>|
+
+## Permissão
+|||
+|--|--|
+|**Nome:**| Permissão|
+|**Classificação:**| Verbo|
+|**Sinônimo:**|Permission|
+|**Noção:**| Série de ações específicas que podem ser realizadas pelos usuários conforme concedidas à eles;|
+|**Impacto:**|Permissão para gerenciar servidor;<br/>Permissão para atribuir cargo a um membro do servidor;<br/>Permissão para mover membro de canal;<br/>Permissão para gerar convite;<br/>Permissão para convidar participante;<br/>Permissão para expulsar participante;<br/>Permissão para silenciar membro para o canal;|
 
 ## Pesquisar Mensagem
 |||
