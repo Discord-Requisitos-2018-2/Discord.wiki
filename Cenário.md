@@ -22,6 +22,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Adicionar bot](#adicionar-bot)
 * [Alterar avatar](#alterar-avatar)
 * [Alterar idioma](#alterar-idioma)
+* [Buscar amigos](#buscar-amigos)
 * [Bloquear usuário](#bloquear-usuário)
 * [Criar Categoria](#criar-categoria)
 * [Criar servidor](#criar-servidor)
@@ -82,6 +83,17 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Episódios**| <li>O usuário clica na opção "Configuração do usuário".</li><li>O usuário clica na opção “idioma”.</li><li>O usuário seleciona um idioma.</li>|
 |**Restrição**| - |
 |**Exceção**| <li>A internet parar de funcionar no meio da ação.</li><li>O usuário fechar o aplicativo antes de terminar a ação.</li>|
+
+## Buscar amigos:
+| | |
+| ------| ------|
+|**Objetivo**| Buscar amigos na lista de amigos.|
+|**Contexto**|Possuir amigos adicionados ao Discord.|
+|**Atores**| Usuário |
+|**Recursos**|Internet e Discord.|
+|**Episódios**| <li>Usuário entra no Discord.</li><li>Usuário clica no campo de pesquisar amigo.</li><li>Usuário acha o amigo procurado.</li>|
+|**Restrição**| - |
+|**Exceção**| Amigo deletou a conta.<br>Amigo o excluiu da sua lista de amigos.<br>Amigo bloqueado.<br>Queda da internet.|
 
 ## Bloquear usuário
 | | |
