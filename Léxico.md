@@ -61,6 +61,7 @@
 * [Pesquisar no Google](#pesquisar-no-google)
 * [Reação](#reação)
 * [Recolher categoria](#recolher-categoria)
+* [Servidor](#servidor)
 * [Sobreposição](#sobreposição)
 * [Tag](#tag)
 * [Usuário](#usuário)
@@ -501,6 +502,16 @@
 |**Sinônimo**| encurtar, esconder |
 |**Noção**|O usuário encurta uma categoria de canais do Discord.|
 |**Impacto**| O usuário escolhe recolher uma categoria;<br/> Apenas os canais ativos ficam com nomes visíveis;<br/>Os demais canais são escondidos enquanto a categoria permanecer recolhida;|
+
+## Servidor
+|||
+|--|--|
+|**Nome:**| Servidor|
+|**Classificação:**| Objeto|
+|**Sinônimo:**| Server;|
+|**Noção:**| É o local destinado à interação em grupo e construção da comunidade; Elemento maior de comunicação do Discord; Possui canal(is) de texto e canal(is) de voz;|
+|**Impacto:**|O usuário envia mensagem em um canal de texto pertencente ao servidor;<br/>O usuário convida amigos para um servidor;<br/>O usuário pode adicionar bots ao servidor;<br/>O usuário pode interagir com os bots dentro do servidor;<br/>O administrador do servidor pode definir cargos e permissões;|
+
 
 ## Sobreposição
 |         |        |
