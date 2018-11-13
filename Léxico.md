@@ -46,7 +46,7 @@
 * [Inicializador rápido](#inicializador-rápido)
 * [Jogos integrados](#jogos-integrados)
 * [Lista de membros](#lista-de-membros)
-* [Membros](#membros)
+* [Membro](#membro)
 * [Mencionar](#mencionar)
 * [Menções](#menções)
 * [Mensagem direta](#mensagem-direta)
