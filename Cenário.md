@@ -9,7 +9,7 @@
 | 12/11/2018 | Igor Veludo | Adição dos cenários: Enviar Mensagens, Fixar Mensagens, Sair da Chamada Privada, Buscar Amigos | 0.2.2 |
 | 12/11/2018 | Caio César Beleza | Adição do cenário: Cadastrar usuário | 0.2.3 |
 | 12/11/2018 | João Pedro Mota | Adição do cenário: Atribuir cargo,  Inicializar jogos, Sincronizar contas,Utilizar o Modo Streamer, Utilizar sobreposição| 0.2.4 |
-| 12/11/2018 | William Almeida | Adição dos cenários: Ativar corretor ortográfico e Adicionar reação| 0.2.5 |
+| 12/11/2018 | William Almeida | Adição dos cenários: Ativar corretor ortográfico, Pesquisar no Google e Adicionar reação| 0.2.5 |
 
 
 ## Sumário
@@ -42,6 +42,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Ir para Início](#ir-para-início)
 * [Marcar como lido](#marcar-como-lido)
 * [Mencionar Usuário](#mencionar-usuário)
+* [Pesquisar no Google](#pesquisar-no-google)
 * [Sair de Chamada Privada](#sair-de-chamada-privada)
 * [Silenciar Canal](#silenciar-canal)
 * [Sincronizar contas](#sincronizar-contas)
@@ -282,6 +283,16 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**| Chat, Discord|
 |**Episódios**|O usuário entra no chat de sua escolha.<br/>O usuário clica na caixa de texto.<br/>O usuário digita o caractere ‘@’, o nome de usuário, o caractere ‘#’ e a tag do usuário que ele deseja mencionar.<br/>O usuário foi mencionado. [EXCEÇÃO: O usuário mencionado não existe][EXCEÇÃO: O usuário mencionado não se encontra no mesmo chat.]|
 |**Exceção**|O usuário mencionado não existe.<br/>O usuário mencionado não se encontra no mesmo chat.|
+
+## Pesquisar no Google:
+| | |
+| ------| ------|
+|**Objetivo**| Esclarecimento sobre algum termo por meio de uma busca na plataforma Google;|
+|**Contexto**|**Pré-condições** <br/>Possuir ao menos uma mensagem em algum dos chats; <br/> Possuir conexão com o google; <br/> Selecionar um trecho de uma mensagem; <br/> **Pós-condições**<br/>O browser definido como padrão é aberto em uma página do google com o termo selecionado;||
+|**Atores**| Usuário|
+|**Recursos**| Discord, Google|
+|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um chat privado ou um chat de servidor;</li><li>O usuário seleciona um trecho em alguma mensagem;</li><li>Com o cursor em cima da mensagem selecionada o usuário clica com o botão direito e clica em “Pesquisa no Google”;</li><li>Uma aba é aberta no browser padrão contendo o trecho selecionado em uma pesquisa no Google;</li>|
+|**Exceção**| O usuário não possui conexão com o Google;<br>  O trecho selecionado não possui texto;|
 
 ## Sair de Chamada Privada:
 | | |
