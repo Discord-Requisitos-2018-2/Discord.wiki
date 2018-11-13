@@ -15,6 +15,7 @@
 * [Avatar](#avatar)
 * [Amigo](#amigo)
 * [Bloquear](#bloquear)
+* [Buscar amigos](#buscar-amigos)
 * [Canal de texto](#canal-de-texto)
 * [Canal de voz](#canal-de-voz)
 * [Canal Mutado](#canal-mutado)
@@ -69,6 +70,15 @@
 |**Sinônimo**| Bloqueado, bloqueados |
 |**Noção**| Bloquear impedi a comunicação direta com o usuário bloqueado.|
 |**Impacto**|<li>O usuário bloqueado não tem acesso às atividades do usuário executor da ação.</li><li>O usuário bloqueado não consegue enviar mensagens diretas ao usuário executor da ação.</li><li>O usuário bloqueado não consegue visualizar o perfil do usuário executor da ação.</li>|
+
+## Buscar amigos
+|         |        |
+| ------- | ------ |
+|**Nome**| **Buscar amigos**|
+|**Classificação**| Verbo |
+|**Sinônimo**| - |
+|**Noção**| Usuário pode pesquisar um amigo na sua lista de amigos.|
+|**Impacto**|<li>Usuário pode pesquisar amigo pela sua tag.</li><li>Usuário pode pesquisar amigo pelo seu nome.</li>|
 
 ## Canal de texto
 |         |        |
