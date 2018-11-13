@@ -30,6 +30,7 @@
 * [Mencionar](#mencionar)
 * [Mensagem direta](#mensagem-direta)
 * [Mutar](#mutar)
+* [Nota](#Nota)
 * [Plano Nitro](#plano-nitro)
 * [Tag](#tag)
 * [Usuário](#usuário)
@@ -207,6 +208,15 @@
 |**Sinônimo**| Silenciar|
 |**Noção**| Silenciar canal de voz ou texto.<br/>O usuário silencia um canal voz ou texto escolhendo a opção de mutar o canal.|
 |**Impacto**|O canal passa a ser um canal “mutado”.|
+
+## Nota
+|         |        |
+| ------- | ------ |
+|**Nome**| **Nota**|
+|**Classificação**| Objeto |
+|**Sinônimo**| - |
+|**Noção**| Usuário adiciona uma nota a um amigo.|
+|**Impacto**|<li>Usuário atribui nota a um usuário.</li><li>O usuário edita nota atribuída.</li><li>Apenas uma nota é atribuída a um usuário.</li>|
 
 ## Plano Nitro
 |         |        |
