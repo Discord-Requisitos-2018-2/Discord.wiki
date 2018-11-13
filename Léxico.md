@@ -473,9 +473,9 @@
 |--|--|
 |**Nome:**| Pesquisar Mensagem|
 |**Classificação:**|Verbo|
-|**Sinônimo:**| “Control f”; Search, Buscar mensagem|
+|**Sinônimo:**| Pesquisar mensagens, “Control f”, Search, Buscar mensagem|
 |**Noção:**| O usuário realiza uma pesquisa por mensagens; Possível utilização de filtros;|
-|**Impacto:**| O usuário pesquisa mensagens e recebe uma lista resultado com as mensagens encontradas decorrentes de sua pesquisa;<br/>O usuário adiciona filtros de data para pesquisar por mensagens específicas;<br/>O usuário pesquisa mensagens enviadas por um usuário específico;|
+|**Impacto:**| O usuário pode pesquisar mensagens e receber uma lista resultado com as mensagens encontradas decorrentes de sua pesquisa;<br/>O usuário adiciona filtros de data para pesquisar mensagens específicas;<br/>O usuário pode pesquisar mensagens enviadas por um usuário específico;|
 
 ## Plano Nitro
 |         |        |
