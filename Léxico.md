@@ -5,6 +5,7 @@
 |08/11/2018| Matheus Rodrigues | Ajustando template do documento|0.3|
 |08/11/2018| Matheus Rodrigues | Adicionando léxicos: Cargo, Mensagem direta|0.4|
 |12/11/2018| Caio César Beleza | Adicionando léxicos: Cadastrar, Logar, encerrar sessão, mudar status, ficar disponível, não perturbar, invisível, ausente, sair de um servidor, baixar Discord|0.5|
+|12/11/2018| Igor Veludo | Adicionando léxicos: Fixar, Compartilhar arquivos, Mencionar, Buscar amigos, Editar canal, Idioma, Nota, Ícone|0.6|
 
 
 ## Sumário
