@@ -4,6 +4,7 @@
 |:--------:|:--------:|:----------------------:|:---------------------------:|
 |10/09/2018|   Igor Aragão    |  Criação do documento |  0.1  |
 |28/09/2018|   Byron Kamal, Caio César, Caio Oliveira, Igor Aragão, Igor Guimarães, João Pedro, Matheus Rodrigues,	Miguel Alves e William Almeida    | Requisitos RF1 até RF73 | 0.2 |
+|13/11/2018|   João Pedro Mota    |  Adição da categoria Integração com Jogos ( com RF75 e RF76) |  0.3  |
 
 
 
@@ -102,6 +103,12 @@
 |RF71|O sistema deve permitir silenciar servidor|SHOULD|
 |RF72|O sistema deve guardar um log com o histórico de alterações do servidor|SHOULD|
 |RF73|O sistema deve permitir que o usuário tranque ou restrinja os usuários do canal ou categoria|COULD|
+
+#### Integração com Jogos
+| ID | Descrição | Prioridade |
+|--|--|--|
+|RF75|O sistema deve permitir ao usuário iniciar um jogo instalado na máquina a partir da própria aplicação|COULD|
+|RF76|O sistema deve possuir a opção de ativar a sobreposição em jogos para facilitar a comunicação|COULD|
 
 ## Requisitos Não-Funcionais:
 | ID | Descrição | Prioridade |
