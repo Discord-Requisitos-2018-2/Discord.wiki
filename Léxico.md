@@ -28,6 +28,7 @@
 * [Central de ajuda](#central-de-ajuda)
 * [Chamada de vídeo](#camada-de-video)
 * [Chamada de voz](#camada-de-voz)
+* [Chat](#chat)
 * [Compartilhar arquivos](#compartilhar-arquivos)
 * [Compartilhar tela](#compartilhar-tela)
 * [Contas Sincronizadas](#contas-sincronizadas)
@@ -197,6 +198,15 @@
 |**Sinônimo**| Voice chat. |
 |**Noção**| Diálogo privado no Discord entre um ou mais usuários.|
 |**Impacto**|<li>O usuário tem um diálogo privado com outro usuário na chamada de voz.</li><li>O usuário tem um diálogo privado com um grupo de usuários na chamda de voz.</li><li>O usuário não pode iniciar uma chamada de voz com um usuário bloqueado.</li><li>O usuário pode mutar o microfone em uma chamada de voz.</li>|
+
+## Chat
+|||
+|--|--|
+|**Nome:**| Chat|
+|**Classificação:**| Objeto|
+|**Sinônimo:**| Conversa |
+|**Noção:**| Objeto maior de comunicação do Discord; Engloba as diferentes formas de se comunicar dentro do Discord; Se ramifica em suas especificações;
+|**Impacto:**|O usuário se comunica com outros pelo chat;<br/>O usuário escolhe como deseja se comunica pelas opções de chat;<br/>O usuário recebe mensagem de texto, uma das formas do chat;<br/>	O usuário envia arquivos pelo chat por meio do canal de texto;|
 
 ## Compartilhar arquivos
 |         |        |
