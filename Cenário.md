@@ -24,6 +24,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Alterar idioma](#alterar-idioma)
 * [Buscar amigos](#buscar-amigos)
 * [Bloquear usuário](#bloquear-usuário)
+* [Cadastrar Usuário](#cadastrar-usuário)
 * [Criar Categoria](#criar-categoria)
 * [Criar servidor](#criar-servidor)
 * [Enviar mensagens](#enviar-mensagens)
@@ -37,7 +38,6 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Mencionar Usuário](#mencionar-usuário)
 * [Sair de Chamada Privada](#sair-de-chamada-privada)
 * [Silenciar Canal](#silenciar-canal)
-* [Cadastrar Usuário](#cadastrar-usuário)
 
 **Obs: Cenários estão em ordem Alfabética**
 
