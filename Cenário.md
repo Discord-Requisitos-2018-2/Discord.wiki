@@ -9,7 +9,7 @@
 | 12/11/2018 | Igor Veludo | Adição dos cenários: Enviar Mensagens, Fixar Mensagens, Sair da Chamada Privada, Buscar Amigos | 0.2.2 |
 | 12/11/2018 | Caio César Beleza | Adição do cenário: Cadastrar usuário | 0.2.3 |
 | 12/11/2018 | João Pedro Mota | Adição do cenário: Atribuir cargo,  Inicializar jogos, Sincronizar contas,Utilizar o Modo Streamer, Utilizar sobreposição| 0.2.4 |
-| 12/11/2018 | William Almeida | Adição dos cenários: Ativar corretor ortográfico, Pesquisar no Google e Adicionar reação| 0.2.5 |
+| 12/11/2018 | William Almeida | Adição dos cenários: Ativar corretor ortográfico, Enviar Solicitação (Suporte), Pesquisar no Google, Recolher categoria e Adicionar reação| 0.2.5 |
 
 
 ## Sumário
@@ -33,6 +33,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Criar Categoria](#criar-categoria)
 * [Criar servidor](#criar-servidor)
 * [Enviar mensagens](#enviar-mensagens)
+* [Enviar solicitação (Suporte)](#enviar-solicitação-suporte)
 * [Excluir conta](#excluir-conta)
 * [Excluir mensagem](#excluir-mensagem)
 * [Fazer login](#fazer-login)
@@ -43,6 +44,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Marcar como lido](#marcar-como-lido)
 * [Mencionar Usuário](#mencionar-usuário)
 * [Pesquisar no Google](#pesquisar-no-google)
+* [Recolher categoria](#recolher-categoria)
 * [Sair de Chamada Privada](#sair-de-chamada-privada)
 * [Silenciar Canal](#silenciar-canal)
 * [Sincronizar contas](#sincronizar-contas)
@@ -191,6 +193,16 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Restrição**| - |
 |**Exceção**| <li>Queda da internet.</li><li>Usuário bloqueado.</li>|
 
+## Enviar solicitação (Suporte):
+| | |
+| ------| ------|
+|**Objetivo**| Entrar em contato com o suporte do Discord por meio de uma mensagem; <br/> Buscar ajuda com algum problema relativo ao Discord;|
+|**Contexto**|**Pré-condições** <br/>Possuir um email válido; <br/> Preencher campos obrigatórios; <br/> **Pós-condições**<br/>Mensagem é enviada à equipe de suporte do Discord; <br/> Um mensagem é enviado ao email indicado; <br/> A equipe de suporte responde o email com o feedback da solicitação; ||
+|**Atores**| Usuário|
+|**Recursos**| Discord, Email|
+|**Episódios**|**Se o usuário está no site principal:** <br/> O usuário pressiona o botão de assistência; <br/> O usuário seleciona a opção “Ajuda e Assistência”; <br/> O usuário pressiona o botão “Enviar uma solicitação”; <br/> O usuário seleciona o motivo do contato com a equipe do Discord; <br/> O usuário preenche os campos necessários e envia a solicitação; <br/> **Se o usuário está na aplicação:** <br/> O usuário pressiona “Ajuda”; <br/> Na tela que é exibida o usuário pressiona o botão “Enviar uma solicitação”; <br/> Uma aba no browser padrão é aberta na parte de suporte do Discord; <br/> O usuário seleciona o motivo do contato com a equipe do Discord; <br/> O usuário preenche os campos necessários e envia a solicitação;|
+|**Exceção**| Solicitação considerada inválida pela equipe do Discord;<br> Algum dos campos da solicitação é inválido;|
+
 ## Excluir conta
 | | |
 | ------| ------|
@@ -293,6 +305,16 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**| Discord, Google|
 |**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um chat privado ou um chat de servidor;</li><li>O usuário seleciona um trecho em alguma mensagem;</li><li>Com o cursor em cima da mensagem selecionada o usuário clica com o botão direito e clica em “Pesquisa no Google”;</li><li>Uma aba é aberta no browser padrão contendo o trecho selecionado em uma pesquisa no Google;</li>|
 |**Exceção**| O usuário não possui conexão com o Google;<br>  O trecho selecionado não possui texto;|
+
+## Recolher categoria:
+| | |
+| ------| ------|
+|**Objetivo**| Tornar listagem de canais de uma categoria mais simples;|
+|**Contexto**|**Pré-condições** <br/>Ser membro de um servidor; <br/> Existir ao menos uma categoria; <br/> **Pós-condições**<br/>Canais de texto da categoria não ativos se tornam invisíveis; <br/> O nome dos canais de voz que o ator da ação são ocultados; <br/> Canais de voz que possuem usuários ativos são listados sem nome mas com os avatares dos usuários alinhados;||
+|**Atores**| Usuário|
+|**Recursos**| Discord|
+|**Episódios**| <li>O usuário faz login na aplicação;</li><li> O usuário escolhe algum servidor que seja membro; </li><li> O usuário pressiona a seta ao lado do nome de uma categoria;</li><li> Os canais não ativos se tornam invisíveis;</li>|
+|**Exceção**| Categoria sem canais;<br>  Usuário não pertence a nenhum servidor;|
 
 ## Sair de Chamada Privada:
 | | |
