@@ -52,6 +52,7 @@
 * [Modo Steamer](#modo-Steamer)
 * [Mutar](#mutar)
 * [Nota](#Nota)
+* [Notificação](#notificação)
 * [Offline](#offline)
 * [Ocultar canais silenciados](#ocultar-canais-silenciados)
 * [Permissão](#permissão)
@@ -419,6 +420,15 @@
 |**Sinônimo**| - |
 |**Noção**| Usuário adiciona uma nota a um amigo.|
 |**Impacto**|<li>Usuário atribui nota a um usuário.</li><li>O usuário edita nota atribuída.</li><li>Apenas uma nota é atribuída a um usuário.</li>|
+
+## Notificação
+|||
+|--|--|
+|**Nome:**| Notificação|
+|**Classificação:**| Objeto|
+|**Sinônimo:**| Aviso|
+|**Noção:**| Alerta sobre atualizações nos canais de texto do servidor, categoria ou acontecimentos específicos.|
+|**Impacto:**|O Discord avisa quando novas mensagens de texto são enviadas ao canal;<br/>O Discord notifica quando um usuário entra no canal de voz;<br/>O Discord notifica quando um usuário sai do canal de voz;<br/>O Discord avisa quando desliga o áudio;<br/>O Discord notifica chamada recebida;|
 
 ## Offline
 |         |        |
