@@ -1,7 +1,7 @@
 |   Data   | Autor(es) | Descrição | Versão |
 |--|--|--|--|
-|28/09/2018| Byron Kamal | Criação de documento e adição de alguns léxicos|0.1|
-|08/11/2018| Matheus Rodrigues | Adionando léxicos: Avatar, Compartilhar tela, Chamada de voz, Chamada de texto, Canal de voz, Canal de texto, Bloquear|0.2|
+|28/09/2018| Byron Kamal | Criação de documento e adição dos léxicos: Amigo, Canal Mutado, Mutar, Plano Nitro, Tag, Usuario e Usuario Nitro|0.1|
+|08/11/2018| Matheus Rodrigues | Adicionando léxicos: Avatar, Compartilhar tela, Chamada de voz, Chamada de texto, Canal de voz, Canal de texto, Bloquear|0.2|
 |08/11/2018| Matheus Rodrigues | Ajustando template do documento|0.3|
 |08/11/2018| Matheus Rodrigues | Adicionando léxicos: Cargo, Mensagem direta|0.4|
 |12/11/2018| Caio César Beleza | Adicionando léxicos: Cadastrar, Logar, encerrar sessão, mudar status, ficar disponível, não perturbar, invisível, ausente, sair de um servidor, baixar Discord|0.5|
