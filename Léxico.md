@@ -20,6 +20,7 @@
 * [Avatar](#avatar)
 * [Amigo](#amigo)
 * [Bloquear](#bloquear)
+* [Bot](#bot)
 * [Buscar amigos](#buscar-amigos)
 * [Canal de texto](#canal-de-texto)
 * [Canal de voz](#canal-de-voz)
@@ -130,6 +131,15 @@
 |**Sinônimo**| Bloqueado, bloqueados |
 |**Noção**| Bloquear impedi a comunicação direta com o usuário bloqueado.|
 |**Impacto**|<li>O usuário bloqueado não tem acesso às atividades do usuário executor da ação.</li><li>O usuário bloqueado não consegue enviar mensagens diretas ao usuário executor da ação.</li><li>O usuário bloqueado não consegue visualizar o perfil do usuário executor da ação.</li>|
+
+## Bot
+|||
+|--|--|
+|**Nome:**| Bot|
+|**Classificação:**| Objeto|
+|**Sinônimo:**| Bots||
+|**Noção:**| Software externo com comportamento específico no Discord; Elemento de criação da comunidade para incrementar a experiência no Discord;|
+|**Impacto:**| O Bot realiza as tarefas, para as quais foi programado, dentro do servidor (Toca músicas; Toca áudios específicos; Realiza pesquisas);<br/>O Bot envia seus comandos por mensagem privada conforme solicitação;<br/>O Bot envia sua documentação por mensagem privada conforme solicitação;|
 
 ## Buscar amigos
 |         |        |
