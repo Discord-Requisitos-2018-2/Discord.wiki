@@ -4,8 +4,9 @@
 | 04/10/2018 | Miguel Alves | Criação do documento | 0.1 |
 | 04/10/2018 | William Almeida | Corrigindo estrutura do documento | 0.2 |
 | 13/11/2018 | Caio Oliveira | Adicionando requisitos | 0.3 |
-| 13/11/2018 | Caio Oliveira | Adicionando story telling | 0.4 |
-|--|--|--|--|
+| 13/11/2018 | Caio Oliveira | Adicionando storytelling | 0.4 |
+| 13/11/2018 | Matheus Rodrigues | Adicionando observação e introspecção | 0.5 |
+| 13/11/2018 | Matheus Rodrigues | Adicionando requisitos | 0.6 |
 
 
 ## Sumário
@@ -15,6 +16,7 @@
 # Introdução
 
 # Técnicas utilizadas
+
 ## Storytelling
 ### Storytelling de controle ruído.
 ![Processamento de ruído](https://uploaddeimagens.com.br/images/001/724/321/original/storytelling.png?1542106417)
@@ -25,26 +27,42 @@
 ### Storytelling de controle de eco
 ![Processamento de eco](https://uploaddeimagens.com.br/images/001/724/328/full/storytelling-eco.png?1542106728)
 
-<br/><strong>Análise de Protocolo;</strong> (<a href="https://drive.google.com/file/d/1nc_fr8fjIHjKCae5Z9FAhq2Ghj4Ancox/view">clique aqui</a> para ver o vídeo)<br/><strong>Observação.</strong> <br/>Abaixo estão os requisitos elicitados: 
+## Observação participativa
+
+O observador se insere no ambiente e observa suas atividades naturais. Com isso em mente, os integrantes responsáveis pelo módulo de configuração de usuário passaram a utilizar o Discord para conhecer suas funcionalidades e ter a experiência de um usuário. Assim, puderam ter uma ideia de como as pessoas se comportam quando utilizam o ambiente de configuração do Discord.
+
+## Introspecção
+
+Os responsáveis pelo módulo se colocaram no lugar de um usuário no ambiente de configuração. Essa etapa foi realizada sem o uso do Discord, apenas com o que os integrantes se lembravam e conheciam do mesmo. Foi importante para os responsáveis entender os requisitos funcionais do sistema e pensar no que gostariam que fosse diferente.
+
+## Análise de protocolo
+
+## Protótipo
+
+
 # Requisitos elicitados
 
-| ID | Descrição |
-|--|--|
-|RF01|O sistema deve permitir a integração com plataformas de jogos|
-|RF02|O sistema deve permitir que o usuário possa desativar e ativar o microfone nas chamadas por voz|
-|RF03|O sistema deve permitir ao usuário escolher se permite receber ou enviar mensagens de usuários não adicionados|
-|RF04|O sistema permite ao usuário escolher o dispositivo de entrada|
-|RF05|O sistema permite ao usuário escolher o dispositivo de saída|
-|RF06|O sistema deve fazer o processamento de voz, inibindo eco e ruído.|
-|RF07|O sistema deve permitir que o usuário escolha o idioma da aplicação|
-|RF08|O sistema deve permitir que o usuário selecione a forma como quer utilizar o microfone (sempre ligado ou pressionando para falar)|
-|RF09|O sistema permite ao usuário escolher o dispositivo de entrada de vídeo|
-|RF10|O sistema deve permitir que o usuário configure suas notificações|
-|RF11|O sistema deve permitir a visualização da atividade de amigos nos jogos|
-|RF12|O sistema deve permitir que o usuário edite ou exclua mensagens|
-|RF13|O sistema deve permitir que o usuário alterne para o modo daltônico|
-|RF14|O sistema deve permitir que o usuário crie atalhos de teclado|
-|RF15|O sistema deve permitir que o usuário escolha o tamanho das fontes de texto|
-|RF16|O sistema deve permitir que o usuário customize da cor do aplicativo (claro ou escuro)|
-|RF17|O sistema deve permitir escolha o zoom da interface|
-|RF18|O sistema deve permitir que o usuário escolha que o Discord seja iniciado junto com o sistema operacional|
+| ID | Descrição | Técnica |
+|--|--|--|
+|RF01|O sistema deve permitir a integração com plataformas de jogos|Introspecção|
+|RF02|O sistema deve permitir que o usuário possa desativar o microfone nas chamadas por voz|Storytelling|
+|RF03|O sistema deve permitir que o usuário possa ativar o microfone nas chamadas por voz|Storytelling|
+|RF04|O sistema deve permitir ao usuário escolher se permite receber  mensagens de usuários não adicionados|Observação participativa|
+|RF05|O sistema deve permitir ao usuário escolher se permite enviar mensagens de usuários não adicionados|Observação participativa|
+|RF06|O sistema permite ao usuário escolher o dispositivo de entrada|Análise de protocolo|
+|RF07|O sistema permite ao usuário escolher o dispositivo de saída|Análise de protocolo|
+|RF08|O sistema deve fazer o processamento de voz, inibindo eco e ruído.|Storytelling|
+|RF09|O sistema deve permitir que o usuário escolha o idioma da aplicação|Análise de protocolo|
+|RF10|O sistema deve permitir que o usuário selecione a forma como quer utilizar o microfone (sempre ligado ou pressionando para falar)|Analise de protocolo|
+|RF11|O sistema permite ao usuário escolher o dispositivo de entrada de vídeo|Analise de protocolo|
+|RF12|O sistema deve permitir que o usuário configure suas notificações|Análise de protocolo|
+|RF13|O sistema deve permitir a visualização da atividade de amigos nos jogos|Instrospecção|
+|RF14|O sistema deve permitir que o usuário alterne para o modo daltônico|Observação participativa|
+|RF15|O sistema deve permitir que o usuário crie atalhos de teclado|Observação participativa|
+|RF16|O sistema deve permitir que o usuário escolha o tamanho das fontes de texto|Observação participativa|
+|RF17|O sistema deve permitir que o usuário customize da cor do aplicativo (claro ou escuro)|Observação participativa|
+|RF18|O sistema deve permitir escolha o zoom da interface|Observação participativa|
+|RF19|O sistema deve permitir que o usuário escolha que o Discord seja iniciado junto com o sistema operacional|Observação participativa|
+|RF20|O sistema deve permitir ao usuário escolher se permite receber ou enviar mensagens de usuários não adicionados.|Observação participativa|
+|RF21|O sistema deve permitir ao usuário escolher pré-visualizar links|Observação participativa|
+|RF22|O sistema deve permitir ao usuário escolher converter automaticamente emoticons para emoji, nas mensagens|Observação participativa|
