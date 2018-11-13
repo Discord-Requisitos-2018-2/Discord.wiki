@@ -315,6 +315,8 @@
 |**Impacto**|Usuário inicia um jogo integrado pelo Inicializador rápido;<br/>Usuário visualiza atividade dos amigos nos jogos;<br/>Usuário recebe novidades sobre os jogos na aba de atividades.|
 
 ## Membros
+|||
+|--|--|
 |**Nome:**| Membros|
 |**Classificação:**| Estado|
 |**Sinônimo:**| Participante, participantes|
