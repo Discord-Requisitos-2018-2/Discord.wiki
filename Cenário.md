@@ -1,7 +1,7 @@
 ## Histórico de Versão
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
-| 04/10/2018 | Byron Kamal | Criação do documento e adição de alguns cenários| 0.1 |
+| 04/10/2018 | Byron Kamal | Criação do documento e adição dos cenários: Adicionar amigo, Adicionar Bot, Criar Servidor, Interagir com Bot e Fazer Login| 0.1 |
 | 29/10/2018 | Matheus Rodrigues | Adição dos cenários: alterar avatar e alterar idioma| 0.1.1 |
 | 09/11/2018 | Matheus Rodrigues | Adição dos cenários: Bloquear usuário, excluir conta e excluir mensagem| 0.1.2|
 | 09/11/2018 | Matheus Rodrigues | Ajustando estrutura do documento| 0.2 |
