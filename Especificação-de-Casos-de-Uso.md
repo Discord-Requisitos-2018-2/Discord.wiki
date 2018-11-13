@@ -6,6 +6,7 @@
 | 03/10/2018 | Caio Oliveira | Adição UC06 até UC09 | 0.3 |
 | 13/11/2018 | João Pedro Mota | Adição UC10 até UC14 | 0.4 |
 | 13/11/2018 | William Almeida | Adição UC15 | 0.5 |
+| 13/11/2018 | Matheus Rodrigues | Adição UC16 e UC17 | 0.6 |
 
 # Especificação dos Casos de Uso
 
@@ -285,3 +286,26 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Fluxo Alternativo** | **[FA01]** - O usuário não encontra solução nos problemas recorrents<ol><li>Os tópicos não atendem o usuário<li>O usuário acessa a opção “Enviar solicitação”<li>O usuário seleciona o motivo do contato.<li>O Discord dispõe os campos de email, descrição do problema, assunto e campo para anexos.<li>O usuário seleciona a plataforma em que teve o problema.<li>O usuário preenche o captcha.<li>O usuário seleciona o botão de enviar.<li>O Discord envia um email informando o recebimento do pedido.</li></ol>
 |**Fluxo de Exceção**|**[FE01]** - Dado obrigatório não inserido.<ol><li>O Discord disponibiliza os campos da solicitação.<li>O Discord destaca os itens obrigatórios.<li>O usuário deixa de preencher um dos campos obrigatórios.<li> O usuário envia a solicitação.<li>O Discord identifica os campos vazios.<li> O Discord retorna para a etapa 4 do **[FA01]**</li></ol>**[FE02]** - Email inválido <ol><li>O Discord disponibiliza os campos da solicitação.<li>O usuário preenche os campos.<li>O usuário preenche o email com o formato incorreto.<li>O usuário envia a solicitação.<li>O Discord identifica que a formatação do email é inválida.<li>O Discord retorna para a etapa 4 do **[FA01]**</li></ol>|
 |**Pós-condições:**| O usuário é esclarecido sobre seu problema.
+
+## UC16 - Bloquear usuário
+
+| | |
+| ------| ------|
+|**Descrição**| Este caso de uso permite ao usuário bloquear outro usuário no Discord. |
+|**Ator(es)**| Usuário.|
+|**Pré-condições**|Estar logado no Discord, ter o usuário que será bloqueado, como amigo ou estar no mesmo servidor.|
+|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja bloquear um outro usuário: <ol><li> O usuário clica em um servidor.</li><li>O Usuário clica com o botão direito no perfil que deseja bloquear.</li><li> O Usuário clicar na opção “Bloquear”.</li><li> O Usuário confirma que deseja bloquear o perfil.</li></ol>|
+|**Fluxo alternativo**| **[FA01]** Bloquear pelo Direct <ol><li> O usuário abre as mensagens diretas.</li><li> O Usuário clica com o botão direito no perfil que deseja bloquear.</li><li> O Usuário clicar na opção “Bloquear”.</li><li> O Usuário confirma que deseja bloquear o perfil.</li></ol>|
+|**Fluxo de Exceção**| **[FE01]** Verificação de conexão à internet <br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário bloqueie outro usuário|
+|**Pós-condições**|O usuário bloqueado não pode enviar mensagens diretas e nem convidar para servidores, o usuário que executou a ação.|
+
+## UC17 - Alterar avatar
+
+| | |
+| ------| ------|
+|**Descrição**| Este caso de uso permite ao usuário alterar seu avatar no Discord. |
+|**Ator(es)**| Usuário.|
+|**Pré-condições**|Estar logado no Discord.|
+|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja alterar o seu avatar: <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica com o botão direito no perfil que deseja bloquear.</li><li> O Usuário clicar na opção “Bloquear”.</li><li> O Usuário confirma que deseja bloquear o perfil.</li></ol>|
+|**Fluxo de Exceção**| **[FE01]** Usuário não tem arquivo para submeter. <ol><li> O Usuário clica na opção "Configuração do usuário". </li><li> O Usuário clica na opção “Editar”, que está na área "Minha conta".</li><li> O Usuário clica na opção "Mudar avatar".</li><li> O usuário não tem arquivo para submeter, então retorna para o passo 1 do **[FP01]**.</li></ol>|
+|**Pós-condições**|O avatar é alterado.|
