@@ -439,7 +439,7 @@
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Aviso|
 |**Noção:**| Alerta sobre atualizações nos canais de texto do servidor, categoria ou acontecimentos específicos.|
-|**Impacto:**|O Discord avisa quando novas mensagens de texto são enviadas ao canal;<br/>O Discord notifica quando um usuário entra no canal de voz;<br/>O Discord notifica quando um usuário sai do canal de voz;<br/>O Discord avisa quando desliga o áudio;<br/>O Discord notifica chamada recebida;|
+|**Impacto:**|O Discord avisa com notificação quando novas mensagens de texto são enviadas ao canal;<br/>O Discord envia uma notificação quando um usuário entra no canal de voz;<br/>O Discord envia uma notificação quando um usuário sai do canal de voz;<br/>O Discord manda notificação quando desliga-se o áudio;<br/>O Discord envia notificação de chamada recebida;|
 
 ## Offline
 |         |        |
