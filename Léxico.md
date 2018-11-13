@@ -26,6 +26,7 @@
 * [Compartilhar tela](#compartilhar-tela)
 * [Editar canal](#editar-canal)
 * [Fixar](#fixar)
+* [Idioma](#idioma)
 * [Mencionar](#mencionar)
 * [Mensagem direta](#mensagem-direta)
 * [Mutar](#mutar)
@@ -170,6 +171,15 @@
 |**Sinônimo**| - |
 |**Noção**| Usuário fixa as mensagens desejada.|
 |**Impacto**|<li>O usuário pode visualizar as mensagens fixadas no chat privado.</li><li>O usuário pode visualizar as mensagens fixadas no servidor.</li><li>O usuário pode remover mensagens fixadas.</li>|
+
+## Idioma
+|         |        |
+| ------- | ------ |
+|**Nome**| **Idioma**|
+|**Classificação**| Estado |
+|**Sinônimo**| - |
+|**Noção**| Usuário modifica o idioma do Discord.|
+|**Impacto**|<li>O idioma do Discord é modificado para o novo idioma escolhido pelo usuário.</li><li>O idioma pode ser alterado a qualquer momento pelo usuário.</li>|
 
 ## Mencionar
 |         |        |
