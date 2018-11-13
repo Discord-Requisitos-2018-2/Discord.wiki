@@ -15,6 +15,7 @@
 
 ## Léxicos
 * [Ajuda](#ajuda)
+* [Apelido](#apelido)
 * [Auditoria](#auditoria)
 * [Avatar](#avatar)
 * [Amigo](#amigo)
@@ -82,6 +83,15 @@
 |**Sinônimo**| Suporte, Contato |
 |**Noção**| Lista com tópicos recorrentes de ajuda sobre o Discord.|
 |**Impacto**|<li>O usuário visualiza os problemas mais comuns;</li><li>O usuário é redirecionado até o tópico da Central de Ajuda do Discord;</li><li>O usuário envia uma solicitação de ajuda para o Discord.</li>|
+
+## Apelido
+|||
+|--|--|
+|**Nome:**| Apelido|
+|**Classificação:**|Objeto| 
+|**Sinônimo:**| Nick|
+|**Noção:**| Apelido ou nome personalizado atribuído a um usuário por outro; Apelido é pessoal e é referido da relação de 2 usuários específicos;|
+|**Impacto:**| O usuário atribui um apelido personalizado para outro usuário;<br/>O usuário apelidado passa a ser referido pelo apelido;<br/>O apelido escolhido aparece somente para o usuário que executa a ação;|
 
 ## Auditoria
 |||
