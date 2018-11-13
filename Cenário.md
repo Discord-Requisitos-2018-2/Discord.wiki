@@ -6,7 +6,7 @@
 | 09/11/2018 | Matheus Rodrigues | Adição dos cenários: Bloquear usuário, excluir conta e excluir mensagem| 0.1.2|
 | 09/11/2018 | Matheus Rodrigues | Ajustando estrutura do documento| 0.2 |
 | 12/11/2018 | Igor Aragão | Adição dos cenários: Criar Categoria, Silenciar Canal, Ir para o Início, Mencionar Usuário, Marcar como Lido | 0.2.1 |
-| 12/11/2018 | Igor Veludo | Adição dos cenários: Enviar Mensagens, Fixar Mensagens, Sair da Chamada Privada, Buscar Amigos, Criar Cargos | 0.2.2 |
+| 12/11/2018 | Igor Veludo | Adição dos cenários: Enviar Mensagens, Fixar Mensagens, Sair da Chamada Privada, Buscar Amigos | 0.2.2 |
 | 12/11/2018 | Caio César Beleza | Adição do cenário: Cadastrar usuário | 0.2.3 |
 
 
