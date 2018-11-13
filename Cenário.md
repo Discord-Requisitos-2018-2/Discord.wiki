@@ -32,6 +32,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Cadastrar Usuário](#cadastrar-usuário)
 * [Criar Categoria](#criar-categoria)
 * [Criar Canal de Texto](#criar-canal-de-texto)
+* [Criar Canal de Voz](#criar-canal-de-voz)
 * [Criar servidor](#criar-servidor)
 * [Enviar mensagens](#enviar-mensagens)
 * [Enviar solicitação (Suporte)](#enviar-solicitação-suporte)
@@ -172,6 +173,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**| Servidor, Categoria e Permissão|
 |**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário clica sobre a opção de mostrar o menu do servidor.<br/>O usuário clica na opção “Criar categoria”. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário digita o nome da categoria.<br/>O usuário clica sobre o botão “Criar categoria”.<br/>A categoria é criada. [EXCEÇÃO: A categoria não é criada caso nenhum nome seja digitado pelo usuário.]|
 |**Exceção**| Categoria não é criada.<br/>Categoria sem nome.|
+|**Restrição:**| -|
 
 ## Criar canal de texto
 |||
@@ -180,8 +182,20 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto:**|**Pré condições:**<br/> Ser membro de um servidor;<br/>Ter a permissão para criar um canal de texto;<br/>**Pós condições:**<br/> Um novo canal de texto é criado;|
 |**Atores:**| Usuário, Discord;|
 |**Recursos:**| Servidor, Canal de texto e Permissão;|
-|**Exceção:**| Canal de texto não é criado;<br/> Canal de texto é criado sem nome;|
 |**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à categoria a qual deseja que o canal criado seja parte.[EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do canal de texto.<br/>O usuário clica sobre o botão “Criar canal”.<br/>O canal de texto é criado.|
+|**Exceção:**| Canal de texto não é criado;<br/> Canal de texto é criado sem nome;|
+|**Restrição:**| -|
+
+
+## Criar canal de voz
+|||
+|--|--|
+|**Objetivo:**| Criar um canal de voz dentro de um servidor.|
+|**Contexto:**| **Pré condições:**<br/>Ser membro de um servidor;<br/>Ter a permissão para criar um canal de voz;<br/>**Pós condições:**<br/>Um novo canal de voz é criado;|	
+|**Atores:**| Usuário, Discord;|
+|**Recursos:**| Servidor, Canal de voz e Permissão;|
+|**Exceção:**| Canal de voz não é criado; Criar canal de voz sem nome;|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à categoria a qual deseja que o canal criado seja parte. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do canal de voz.<br/>O usuário clica sobre o botão “Criar canal”.<br/>O canal de voz é criado.|
 
 
 ## Criar Servidor
