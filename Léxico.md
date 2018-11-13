@@ -15,6 +15,7 @@
 
 ## Léxicos
 * [Ajuda](#ajuda)
+* [Auditoria](#auditoria)
 * [Avatar](#avatar)
 * [Amigo](#amigo)
 * [Bloquear](#bloquear)
@@ -79,6 +80,15 @@
 |**Sinônimo**| Suporte, Contato |
 |**Noção**| Lista com tópicos recorrentes de ajuda sobre o Discord.|
 |**Impacto**|<li>O usuário visualiza os problemas mais comuns;</li><li>O usuário é redirecionado até o tópico da Central de Ajuda do Discord;</li><li>O usuário envia uma solicitação de ajuda para o Discord.</li>|
+
+## Auditoria
+|||
+|--|--|
+|**Nome:**| Auditoria|
+|**Classificação:**| Objeto|
+|**Sinônimo:**| Log; Registro de Auditoria, Histórico de alteração do servidor|
+|**Noção:** |Registro de alterações importantes referentes ao servidor; Guarda-se um histórico das interações relacionadas ao servidor;|
+|**Impacto:**|O Discord registra na auditoria quem excluiu mensagens de outro usuário, qual usuário, em qual canal e a hora.<br/>O Discord registra na auditoria a geração de convites, autor e o rastro do convite específico;<br/>O Discord guarda registro de auditoria da criação, exclusão e edição de canais;|
 
 ## Avatar
 |         |        |
