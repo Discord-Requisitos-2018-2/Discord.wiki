@@ -34,6 +34,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Criar Canal de Texto](#criar-canal-de-texto)
 * [Criar Canal de Voz](#criar-canal-de-voz)
 * [Criar servidor](#criar-servidor)
+* [Deixar servidor](#deixar-servidor)
 * [Enviar mensagens](#enviar-mensagens)
 * [Enviar solicitação (Suporte)](#enviar-solicitação-suporte)
 * [Excluir conta](#excluir-conta)
@@ -207,6 +208,17 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**| Internet</br>Discord|
 |**Episódios**|Usuário clica em “+” para adicionar um servidor;<br/>Usuário clica em “Criar Servidor” para adicionar as informações do servidor;<br/>Usuário digita um nome para servidor;<br/>Usuário escolhe a região do servidor;<br/>Usuário clica em “Criar”;<br/>Discord cria servidor.|
 |**Exceção**|  Perda de conexão por parte do usuário ou do Discord durante o processo de criação do servidor.|
+
+## Deixar Servidor
+|||
+|--|--|
+|**Objetivo:**| Sair de um servidor que se tornou irrelevante|
+|**Contexto:**|**Pré condições:**<br/>Ser membro de um servidor;<br/>**Pós condições:**<br/>O usuário já não é mais membro do servidor;|
+|**Atores:**| Usuário;|
+|**Recursos:**| Servidor|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica com o botão direito sobre o ícone do servidor. [EXCEÇÃO: A opção não é exibida ao membro que não é o único administrador]<br/>O usuário seleciona a opção “Sair do servidor”. <br/>O usuário seleciona o botão “Sair do servidor” na tela de confirmação aberta.<br>O usuário deixa o servidor.|
+|**Exceção:**| Não ser possível deixar o servidor;|
+|**Restrição:**|-|
 
 ## Enviar mensagens:
 | | |
