@@ -3,6 +3,7 @@
 |--|--|--|--|
 | 04/10/2018 | Miguel Alves | Criação do documento | 0.1 |
 | 04/10/2018 | William Almeida | Corrigindo estrutura do documento | 0.2 |
+| 13/11/2018 | João Pedro Mota | Adicionando requisitos | 0.3 |
 |--|--|--|--|
 
 
@@ -30,3 +31,5 @@
 |RF28|O sistema deve permitir ao usuário bloquear usuários indesejados|
 |RF29|O sistema deve permitir que o usuário vincule contas de outras plataformas à sua conta no Discord|
 |RF30|O sistema deve permitir que o usuário crie notas de outros usuários|
+|RF77|O sistema deve permitir que o usuário ouça as notificações ( conversão de texto em áudio)|
+|RF78|O sistema deve permitir que o usuário entre no Modo Streamer (oculta dados pessoais)|
