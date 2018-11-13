@@ -18,11 +18,14 @@
 * [Ajuda](#ajuda)
 * [Apelido](#apelido)
 * [Auditoria](#auditoria)
+* [Ausente](#ausente)
 * [Avatar](#avatar)
 * [Amigo](#amigo)
+* [Baixar Discord](#baixar-discord)
 * [Bloquear](#bloquear)
 * [Bot](#bot)
 * [Buscar amigos](#buscar-amigos)
+* [Cadastrar](#cadastrar)
 * [Canal de texto](#canal-de-texto)
 * [Canal de voz](#canal-de-voz)
 * [Canal Mutado](#canal-mutado)
@@ -39,20 +42,26 @@
 * [Corretor ortográfico](#corretor-ortográfico)
 * [Desfazer amizade](#desfazer-amizade)
 * [Editar canal](#editar-canal)
+* [Encerrar sessão](#encerrar-sessão)
 * [Excluir mensagem](#excluir-mensagem)
+* [Ficar disponível](#ficar-disponível)
 * [Fixar](#fixar)
 * [Ícone](#icone)
 * [Idioma](#idioma)
 * [Informações da conexão](#informações-da-conexão)
 * [Inicializador rápido](#inicializador-rápido)
+* [Invisível](#invisível)
 * [Jogos integrados](#jogos-integrados)
 * [Lista de membros](#lista-de-membros)
+* [Logar](#logar)
 * [Membro](#membro)
 * [Mencionar](#mencionar)
 * [Menções](#menções)
 * [Mensagem direta](#mensagem-direta)
 * [Modo Steamer](#modo-Steamer)
+* [Mudar status](#mudar-status)
 * [Mutar](#mutar)
+* [Não pertubar](#não-perturbar)
 * [Nota](#Nota)
 * [Notificação](#notificação)
 * [Offline](#offline)
@@ -63,21 +72,12 @@
 * [Pesquisar no Google](#pesquisar-no-google)
 * [Reação](#reação)
 * [Recolher categoria](#recolher-categoria)
+* [Sair de um servidor](#sair-de-um-servidor)
 * [Servidor](#servidor)
 * [Sobreposição](#sobreposição)
 * [Tag](#tag)
 * [Usuário](#usuário)
 * [Usuário Nitro](#usuário-nitro)
-* [Cadastrar](#cadastrar)
-* [Logar](#logar)
-* [Encerrar sessão](#encerrar-sessão)
-* [Mudar status](#mudar-status)
-* [Ficar disponível](#ficar-disponível)
-* [Não pertubar](#não-perturbar)
-* [Invisível](#invisível)
-* [Ausente](#ausente)
-* [Sair de um servidor](#sair-de-um-servidor)
-* [Baixar Discord](#baixar-discord)
 
 ## Ajuda
 |         |        |
@@ -92,7 +92,7 @@
 |||
 |--|--|
 |**Nome:**| Apelido|
-|**Classificação:**|Objeto| 
+|**Classificação:**|Objeto|
 |**Sinônimo:**| Nick|
 |**Noção:**| Apelido ou nome personalizado atribuído a um usuário por outro; Apelido é pessoal e é referido da relação de 2 usuários específicos;|
 |**Impacto:**| O usuário atribui um apelido personalizado para outro usuário;<br/>O usuário apelidado passa a ser referido pelo apelido;<br/>O apelido escolhido aparece somente para o usuário que executa a ação;|
@@ -105,6 +105,15 @@
 |**Sinônimo:**| Log; Registro de Auditoria, Histórico de alteração do servidor|
 |**Noção:** |Registro de alterações importantes referentes ao servidor; Guarda-se um histórico das interações relacionadas ao servidor;|
 |**Impacto:**|O Discord registra na auditoria quem excluiu mensagens de outro usuário, qual usuário, em qual canal e a hora.<br/>O Discord registra na auditoria a geração de convites, autor e o rastro do convite específico;<br/>O Discord guarda registro de auditoria da criação, exclusão e edição de canais;|
+
+## Ausente
+|         |        |
+| ------- | ------ |
+|**Nome**| **Ausente**|
+|**Classificação**:| Estado|
+|**Sinônimo**| |
+|**Noção**|O usuário ficou inativo por algum tempo.|
+|**Impacto**|O usuário passa a ter o estado ausente;<br/>Outros usuários percebem que esse usuário está com status ausente;<br/>O usuário com status ausente recebe notificações normalmente. |
 
 ## Avatar
 |         |        |
@@ -123,6 +132,15 @@
 |**Sinônimo**| Amigos|
 |**Noção**| Usuário que pode ser adicionado por outro usuário.|
 |**Impacto**|Usuário adiciona amigo;<br/>Usuário conversa com amigo por mensagem de texto;<br/>Usuário<br/>conversa com amigo por chamada de voz;<br/>Usuário faz chamado de vídeo com amigo;<br/>Usuário adiciona amigo ao servidor;<br/>Usuário bloqueia ou exclui amigo;<br/>Usuário ver perfil de amigo;<br/>Usuário pode escrever nota sobre amigo.|
+
+## Baixar Discord
+|         |        |
+| ------- | ------ |
+|**Nome**| **Baixar Discord**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| download|
+|**Noção**|O usuário baixa o Discord em uma plataforma escolhida;|
+|**Impacto**|O usuário agora tem acesso ao Discord sem precisar abrir o navegador;<br/>O usuário que tem o Discord baixado, pode receber notificações em sua área de trabalho pelo computador.<br/>O usuário que tem o Discord baixado, utiliza em seu celular|
 
 ## Bloquear
 |         |        |
@@ -150,6 +168,15 @@
 |**Sinônimo**| - |
 |**Noção**| Usuário pode pesquisar um amigo na sua lista de amigos.|
 |**Impacto**|<li>Usuário pode pesquisar amigo pela sua tag.</li><li>Usuário pode pesquisar amigo pelo seu nome.</li>|
+
+## Cadastrar
+|         |        |
+| ------- | ------ |
+|**Nome**| **Cadastrar**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| Registrar, criar conta|
+|**Noção**| Criar conta para acesso ao discord|
+|**Impacto**|O usuário que se cadastra, pode acessar sua conta<br/>Usuário passa a ter o estado "cadastrado"<br/>As informações do usuário cadastrado ficam salvas.|
 
 ## Canal de texto
 |         |        |
@@ -259,7 +286,6 @@
 |**Noção**| Estado de contas de outros aplicativos conectados ao Discord.|
 |**Impacto**|Usuário sincroniza suas outras contas com o Discord;<br/>Usuário sincroniza a lista de amigos de outras contas.|
 
-
 ## Copiar mensagem
 |         |        |
 | ------- | ------ |
@@ -296,6 +322,15 @@
 |**Noção**| Ato do usuário de retirar outro usuário da lista de amigos.|
 |**Impacto**|Usuário desfaz amizade com outro amigo;<br/>Usuário sem amizade não pode visualizar status do outro.|
 
+## Encerrar sessão
+|         |        |
+| ------- | ------ |
+|**Nome**| **Encerrar sessão**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| sair, deslogar, sign out|
+|**Noção**| O usuário sai da sua conta Discord|
+|**Impacto**|O usuário passa a ter o estado "desconectado"<br/>O usuário deslogado não tem acesso a todas as funcionalidades do Discord|
+
 ## Excluir mensagem
 |         |        |
 | ------- | ------ |
@@ -304,6 +339,15 @@
 |**Sinônimo**| apagar, deletar, remover |
 |**Noção**| O usuário apaga a mensagem desejada.|
 |**Impacto**|<li>O usuário exclui a mensagem desejada.</li><li>A mensagem excluída passa a não ser vista por usuários.</li>|
+
+## Ficar disponível
+|         |        |
+| ------- | ------ |
+|**Nome**| **Ficar disponível**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| |
+|**Noção**|O usuário escolhe seu status atual como Disponível.|
+|**Impacto**|O usuário é visto como disponível para os outros usuários do Discord.<br/>O usuário disponível recebe notificações normalmente.|
 
 ## Fixar
 |         |        |
@@ -350,6 +394,15 @@
 |**Noção**| Aba que contém o atalho para os jogos integrados ao Discord.|
 |**Impacto**|Usuário visualiza jogos integrados;<br/>Usuário inicia jogos integrados;|
 
+## Invisível
+|         |        |
+| ------- | ------ |
+|**Nome**| **Invisível**|
+|**Classificação**:| Estado|
+|**Sinônimo**| |
+|**Noção**|O usuário não quer aparecer como disponível no Discord|
+|**Impacto**|O usuário passa a ter o estado “invisível”;<br/>O usuário invisível não aparece como disponível, mas tem acesso completo ao Discord;<br/>Outros usuários não saberão se um usuário invisível está online. |
+
 ## Jogos integrados
 |         |        |
 | ------- | ------ |
@@ -368,6 +421,15 @@
 |**Noção:**| Relação de usuários e bots adicionados ao servidor; Mostra-se o status dos usuários participantes do servidor;|
 |**Impacto:**|O usuário menciona outro usuário pela lista de membros;<br/>O usuário adiciona outro usuário pela lista de membros;<br/>O usuário silencia outro usuário pela lista de membros;<br/>O usuário vê o status dos participantes do servidor pela lista de membros;<br/>O usuário apelida outro pela lista de membros;|
 
+## Logar
+|         |        |
+| ------- | ------ |
+|**Nome**| **Logar**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| Entrar, fazer login, sign in|
+|**Noção**| O usuário entra em sua conta Discord|
+|**Impacto**|O usuário passa a ter o estado "Logado"<br/>O usuário logado utiliza as funcionalidades do Discord sem perder suas informações após encerrar a sessão|
+
 ## Membro
 |||
 |--|--|
@@ -376,7 +438,6 @@
 |**Sinônimo:**| Membros, Participante, participantes|
 |**Noção:**| Condição de um usuário que faz parte de um servidor específico; O usuário foi adicionado ou requisitou entrada em um servidor e foi aceito;|
 |**Impacto:**| O usuário membro se conecta ao canal de voz do servidor;<br/>O usuário membro recebe as notificações do servidor;<br/>O usuário membro interage no canal de texto do servidor;<br/>O usuário membro silencia o servidor;|
-
 
 ## Mencionar
 |         |        |
@@ -396,7 +457,6 @@
 |**Noção**| Lista contendo todas as menções do usuário.|
 |**Impacto**|Usuário visualiza todas as menções a partir da mais recente;<br/>Usuário pode visualizar menções em servidores específicos;<br/>Usuário vai até onde foi mencionado no chat.|
 
-
 ## Mensagem direta
 |         |        |
 | ------- | ------ |
@@ -415,6 +475,15 @@
 |**Noção**| Estado do Usuário onde informações privadas são ocultadas para que outros que estão visualizando a tela não possam ter acesso.|
 |**Impacto**|Usuário ativa Modo Streamer;<br/>Usuário escolhe quais informações quer ocultar.|
 
+## Mudar status
+|         |        |
+| ------- | ------ |
+|**Nome**| **Mudar status**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| Alterar status, trocar status|
+|**Noção**| O usuário muda seu status atual|
+|**Impacto**|O usuário pode escolher o status disponível<br/>O usuário pode escolher o status ausente<br/>O usuário pode escolher o status invisível<br/>O usuário pode escolher o status não ser perturbado|
+
 ## Mutar
 |         |        |
 | ------- | ------ |
@@ -423,6 +492,15 @@
 |**Sinônimo**| Silenciar|
 |**Noção**| Silenciar canal de voz ou texto.<br/>O usuário silencia um canal voz ou texto escolhendo a opção de mutar o canal.|
 |**Impacto**|O canal passa a ser um canal “mutado”.|
+
+## Não perturbar
+|         |        |
+| ------- | ------ |
+|**Nome**| **Não perturbar**|
+|**Classificação**:| Estado|
+|**Sinônimo**| |
+|**Noção**|O usuário não quer ser perturbado por notificações do Discord.|
+|**Impacto**|O usuário com status não pertubar fica em estado online, mas não responsivo.<br/>O usuário com status não pertubar não receberá notificações do Discord na área de trabalho|
 
 ## Nota
 |         |        |
@@ -514,6 +592,15 @@
 |**Noção**|O usuário encurta uma categoria de canais do Discord.|
 |**Impacto**| O usuário escolhe recolher uma categoria;<br/> Apenas os canais ativos ficam com nomes visíveis;<br/>Os demais canais são escondidos enquanto a categoria permanecer recolhida;|
 
+## Sair de um servidor
+|         |        |
+| ------- | ------ |
+|**Nome**| **Sair de um servidor**|
+|**Classificação**:| Verbo|
+|**Sinônimo**| Quitar do servidor|
+|**Noção**|O usuário sai de um servidor do qual esteja participando.|
+|**Impacto**|O usuário não manda, nem recebe mais mensagens do servidor;<br/>O usuário não está mais nos chats do servidor;<br/>O usuário não recebe notificações desse servidor.|
+
 ## Servidor
 |||
 |--|--|
@@ -522,7 +609,6 @@
 |**Sinônimo:**| Server;|
 |**Noção:**| É o local destinado à interação em grupo e construção da comunidade; Elemento maior de comunicação do Discord; Possui canal(is) de texto e canal(is) de voz;|
 |**Impacto:**|O usuário envia mensagem em um canal de texto pertencente ao servidor;<br/>O usuário convida amigos para um servidor;<br/>O usuário pode adicionar bots ao servidor;<br/>O usuário pode interagir com os bots dentro do servidor;<br/>O administrador do servidor pode definir cargos e permissões;|
-
 
 ## Sobreposição
 |         |        |
@@ -559,93 +645,3 @@
 |**Sinônimo**| Usuário Nitro, usuário Premium|
 |**Noção**| Usuário que assina Plano Nitro e possui mais benefícios que usuários comuns|
 |**Impacto**| Usuário Nitro compartilha tela com maior resolução;<br/>Usuário Nitro personaliza avatares<br/>Usuário Nitro escolhe Tag personalizada.|
-
-## Cadastrar
-|         |        |
-| ------- | ------ |
-|**Nome**| **Cadastrar**|
-|**Classificação**:| Verbo|
-|**Sinônimo**| Registrar, criar conta|
-|**Noção**| Criar conta para acesso ao discord|
-|**Impacto**|O usuário que se cadastra, pode acessar sua conta<br/>Usuário passa a ter o estado "cadastrado"<br/>As informações do usuário cadastrado ficam salvas.|
-
-## Logar
-|         |        |
-| ------- | ------ |
-|**Nome**| **Logar**|
-|**Classificação**:| Verbo|
-|**Sinônimo**| Entrar, fazer login, sign in|
-|**Noção**| O usuário entra em sua conta Discord|
-|**Impacto**|O usuário passa a ter o estado "Logado"<br/>O usuário logado utiliza as funcionalidades do Discord sem perder suas informações após encerrar a sessão|
-
-## Encerrar sessão
-|         |        |
-| ------- | ------ |
-|**Nome**| **Encerrar sessão**|
-|**Classificação**:| Verbo|
-|**Sinônimo**| sair, deslogar, sign out|
-|**Noção**| O usuário sai da sua conta Discord|
-|**Impacto**|O usuário passa a ter o estado "desconectado"<br/>O usuário deslogado não tem acesso a todas as funcionalidades do Discord|
-
-## Mudar status
-|         |        |
-| ------- | ------ |
-|**Nome**| **Mudar status**|
-|**Classificação**:| Verbo|
-|**Sinônimo**| Alterar status, trocar status|
-|**Noção**| O usuário muda seu status atual|
-|**Impacto**|O usuário pode escolher o status disponível<br/>O usuário pode escolher o status ausente<br/>O usuário pode escolher o status invisível<br/>O usuário pode escolher o status não ser perturbado|
-
-## Ficar disponível
-|         |        |
-| ------- | ------ |
-|**Nome**| **Ficar disponível**|
-|**Classificação**:| Verbo|
-|**Sinônimo**| |
-|**Noção**|O usuário escolhe seu status atual como Disponível.|
-|**Impacto**|O usuário é visto como disponível para os outros usuários do Discord.<br/>O usuário disponível recebe notificações normalmente.|
-
-## Não perturbar
-|         |        |
-| ------- | ------ |
-|**Nome**| **Não perturbar**|
-|**Classificação**:| Estado|
-|**Sinônimo**| |
-|**Noção**|O usuário não quer ser perturbado por notificações do Discord.|
-|**Impacto**|O usuário com status não pertubar fica em estado online, mas não responsivo.<br/>O usuário com status não pertubar não receberá notificações do Discord na área de trabalho|
-
-## Invisível
-|         |        |
-| ------- | ------ |
-|**Nome**| **Invisível**|
-|**Classificação**:| Estado|
-|**Sinônimo**| |
-|**Noção**|O usuário não quer aparecer como disponível no Discord|
-|**Impacto**|O usuário passa a ter o estado “invisível”;<br/>O usuário invisível não aparece como disponível, mas tem acesso completo ao Discord;<br/>Outros usuários não saberão se um usuário invisível está online. |
-
-## Ausente
-|         |        |
-| ------- | ------ |
-|**Nome**| **Ausente**|
-|**Classificação**:| Estado|
-|**Sinônimo**| |
-|**Noção**|O usuário ficou inativo por algum tempo.|
-|**Impacto**|O usuário passa a ter o estado ausente;<br/>Outros usuários percebem que esse usuário está com status ausente;<br/>O usuário com status ausente recebe notificações normalmente. |
-
-## Sair de um servidor
-|         |        |
-| ------- | ------ |
-|**Nome**| **Sair de um servidor**|
-|**Classificação**:| Verbo|
-|**Sinônimo**| Quitar do servidor|
-|**Noção**|O usuário sai de um servidor do qual esteja participando.|
-|**Impacto**|O usuário não manda, nem recebe mais mensagens do servidor;<br/>O usuário não está mais nos chats do servidor;<br/>O usuário não recebe notificações desse servidor.|
-
-## Baixar Discord
-|         |        |
-| ------- | ------ |
-|**Nome**| **Baixar Discord**|
-|**Classificação**:| Verbo|
-|**Sinônimo**| download|
-|**Noção**|O usuário baixa o Discord em uma plataforma escolhida;|
-|**Impacto**|O usuário agora tem acesso ao Discord sem precisar abrir o navegador;<br/>O usuário que tem o Discord baixado, pode receber notificações em sua área de trabalho pelo computador.<br/>O usuário que tem o Discord baixado, utiliza em seu celular|
