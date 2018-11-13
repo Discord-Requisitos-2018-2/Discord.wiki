@@ -8,6 +8,7 @@
 | 12/11/2018 | Igor Aragão | Adição dos cenários: Criar Categoria, Silenciar Canal, Ir para o Início, Mencionar Usuário, Marcar como Lido | 0.2.1 |
 | 12/11/2018 | Igor Veludo | Adição dos cenários: Enviar Mensagens, Fixar Mensagens, Sair da Chamada Privada, Buscar Amigos | 0.2.2 |
 | 12/11/2018 | Caio César Beleza | Adição do cenário: Cadastrar usuário | 0.2.3 |
+| 12/11/2018 | João Pedro Mota | Adição do cenário: Atribuir cargo,  Inicializar jogos, Sincronizar contas,Utilizar o Modo Streamer, Utilizar sobreposição| 0.2.4 |
 
 
 ## Sumário
@@ -22,6 +23,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Adicionar bot](#adicionar-bot)
 * [Alterar avatar](#alterar-avatar)
 * [Alterar idioma](#alterar-idioma)
+* [Atribuir cargo](#atribuir-cargo)
 * [Buscar amigos](#buscar-amigos)
 * [Bloquear usuário](#bloquear-usuário)
 * [Cadastrar Usuário](#cadastrar-usuário)
@@ -32,12 +34,17 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Excluir mensagem](#excluir-mensagem)
 * [Fazer login](#fazer-login)
 * [Fixar mensagens](#fixar-mensagens)
+* [Inicializar jogos](#inicializar-jogos)
 * [Interagir com bot](#interagir-com-bot)
 * [Ir para Início](#ir-para-início)
 * [Marcar como lido](#marcar-como-lido)
 * [Mencionar Usuário](#mencionar-usuário)
 * [Sair de Chamada Privada](#sair-de-chamada-privada)
 * [Silenciar Canal](#silenciar-canal)
+* [Sincronizar contas](#sincronizar-contas)
+* [Utilizar o Modo Streamer](#utilizar-o-modo-streamer)
+* [Utilizar sobreposição](#utilizar-sobreposição)
+
 
 **Obs: Cenários estão em ordem Alfabética**
 
@@ -83,6 +90,17 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Episódios**| <li>O usuário clica na opção "Configuração do usuário".</li><li>O usuário clica na opção “idioma”.</li><li>O usuário seleciona um idioma.</li>|
 |**Restrição**| - |
 |**Exceção**| <li>A internet parar de funcionar no meio da ação.</li><li>O usuário fechar o aplicativo antes de terminar a ação.</li>|
+
+## Atribuir cargo:
+| | |
+| ------| ------|
+|**Objetivo**| Atribuir permissões e restrições a um conjunto de membros de um servidor.|
+|**Contexto**| **Pré-condições** <br/>Estar logado no Discord;<br/>Possuir permissão de atribuir cargos em um servidor;<br/>  Possuir cargos criados no servidor;<br/>Possuir membros no servidor;<br/><br/>**Pós-condições**<br/>Membros com cargos devidamente atribuídos.|
+|**Atores**| Usuário e Discord.|
+|**Recursos**|Conexão com internet e servidor.|
+|**Episódios**| <li>Usuário abre o Discord</li><li> Usuário seleciona o servidor desejado no qual possui permissão de atribuir cargos.</li><li>Usuário seleciona um membro do servidor na lista de membros.</li><li>Usuário seleciona os cargos que o membro terá</li><li>Discord atribui o cargo ao membro dentro do servidor</li>|
+|**Restrição**| Usuário não possuir um servidor<br/>Usuário não possuir permissões de delegação de cargos.|
+|**Exceção**| Usuário ter privilégios revogados por um membro de cargo superior.<br>Membro deixar o servidor.|
 
 ## Buscar amigos:
 | | |
@@ -190,6 +208,17 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Episódios**| <li>Usuário entra na tela inicial do Discord.</li><li>usuário entra em um chat de texto e fixa uma mensagem.</li><li>Usuário busca as mensagens fixadas no ícone de mensagens fixadas.</li><li>Usuário visualiza as mensagens que foram fixadas.</li> |
 |**Exceção**| Queda da internet.<br>Comentário apagado.|
 
+##  Inicializar jogos 
+| | |
+| ------| ------|
+|**Objetivo**| Inicializar um jogo pelo Discord.|
+|**Contexto**| **Pré-condições** <br/>Possuir o Discord instalado na máquina;<br/>Possuir jogos integrados ao Discord na máquina;<br/>Estar conectado ao Discord;<br/><br/>**Pós-condições**<br/>Jogo integrado iniciado pelo Discord.|
+|**Atores**| Usuário e Discord.|
+|**Recursos**|Internet e jogo integrado.|
+|**Episódios**| <li>Usuário clica em Início</li><li> Usuário entra em atividade.</li><li>Usuário clica em Jogar ao lado do ícone do jogo escolhido.</li>|
+|**Restrição**| Usuário não possuir conexão com a internet<br/>Usuário não possuir jogos instalados na máquina.|
+|**Exceção**| Queda de conexão.<br>Arquivos do jogo corrompidos.<br> Jogo ter sido desinstalado|
+
 ## Interagir com Bot
 | | |
 | ------| ------|
@@ -250,3 +279,37 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**| Servidor, Canal|
 |**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário seleciona o canal de texto de sua escolha.<br/>O usuário clica na opção “Silenciar canal”.<br/>O canal é silenciado.|
 |**Exceção**| O canal não é silenciado.|
+
+##  Sincronizar contas
+| | |
+| ------| ------|
+|**Objetivo**| Usuário sincronizar suas contas de outros aplicativos.|
+|**Contexto**| **Pré-condições** <br/>Usuário possuir conta no discord;<br/>Usuário possuir contas de outros aplicativos que podem ser vinculados;<br/><br/>**Pós-condições**<br/>As contas do Discord e dos outros aplicativos estarem vinculadas.|
+|**Atores**| Usuário e Discord.|
+|**Recursos**|Conta do Discord, Conta de outros aplicativos e conexão com a internet.|
+|**Episódios**| <li>Usuário entra no Discord</li><li> Usuário abre as configurações do usuário.</li><li>Usuário vai em conexões.</li><li>Usuário seleciona o aplicativo no qual possui uma conta que deseja vincular </li><li>Usuário escolhe se quer sincronizar amigos ou mostrar a conta no perfil </li>|
+|**Restrição**| Usuário não possuir outras contas.|
+|**Exceção**| Usuário esquecer o login e senha das outras contas para vincular.|
+
+##  Utilizar o Modo Streamer
+| | |
+| ------| ------|
+|**Objetivo**|esconder os dados privados do usuário enquanto compartilha sua tela.|
+|**Contexto**| **Pré-condições** <br/>Usuário estar logado ao discord;<br/>**Pós-condições**<br/>Modo Streamer estar ativado.|
+|**Atores**| Usuário e Discord.|
+|**Recursos**|Conexão com a internet.|
+|**Episódios**| <li> Usuário entra no Discord</li><li>Usuário abre as configurações do usuário.</li><li>Usuário vai em Modo Streamer.</li><li>Usuário clica em ativar modo Streamer.</li><li>Usuário escolhe quais dados quer ocultar.</li>|
+|**Restrição**|Usuário não estar conectado ao Discord pelo computador.|
+|**Exceção**| Queda de conexão.<br> apagão|
+
+##  Utilizar sobreposição 
+| | |
+| ------| ------|
+|**Objetivo**| ativar sobreposição para facilitar comunicação nos jogos.|
+|**Contexto**| **Pré-condições** <br/>Estar conectado ao discord;<br/>estar jogando algum jogo vinculado;<br/><br/>**Pós-condições**<br/>Sobreposição ativa sob o jogo durante o jogo.|
+|**Atores**| Usuário e Discord.|
+|**Recursos**|conexão com internet,  jogo vinculado|
+|**Episódios**| <li>Usuário entra no Discord;</li><li> Usuário abre as configurações do usuário.</li><li>Usuário vai em sobreposição.</li><li>Usuário inicia um jogo vinculado.</li><li> Discord se sobrepõe ao jogo.</li>|
+|**Restrição**| Usuário não possuir conexão com a internet<br/>Usuário não estar conectado ao Discord pelo computador<br/>Usuário não possuir jogos instalados na máquina<br/>|
+|**Exceção**| Jogo não abrir ou fechar.<br>Jogo não ser vinculado ao Discord.|
+
