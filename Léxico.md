@@ -24,6 +24,7 @@
 * [Chamada de voz](#camada-de-voz)
 * [Compartilhar arquivos](#compartilhar-arquivos)
 * [Compartilhar tela](#compartilhar-tela)
+* [Editar canal](#editar-canal)
 * [Fixar](#fixar)
 * [Mencionar](#mencionar)
 * [Mensagem direta](#mensagem-direta)
@@ -151,6 +152,15 @@
 |**Sinônimo**| Compartilhamento de tela, compartilha tela |
 |**Noção**| Compartilhando tela, o usuário reflete a visualização da tela do seu dispositivo.|
 |**Impacto**|<li>O usuário compartilha tela na chamada de vídeo.</li><li>O usuário ativa o compartilhamento de tela na conversa em grupo.</li><li>O usuário não compartilha tela em um servidor.</li>|
+
+## Editar canal
+|         |        |
+| ------- | ------ |
+|**Nome**| **Editar canal**|
+|**Classificação**| Objeto |
+|**Sinônimo**| - |
+|**Noção**| Usuário pode editar canais de texto e/ou voz.|
+|**Impacto**|<li>Usuário pode mudar o nome do canal de texto e voz.</li><li>Usuário pode alterar o tópico do canal de texto e voz.</li><li>Usuário pode selecionar a opção de conteúdo adulto no canal.</li>|
 
 ## Fixar
 |         |        |
