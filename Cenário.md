@@ -10,6 +10,7 @@
 | 12/11/2018 | Caio César Beleza | Adição do cenário: Cadastrar usuário | 0.2.3 |
 | 12/11/2018 | João Pedro Mota | Adição do cenário: Atribuir cargo,  Inicializar jogos, Sincronizar contas,Utilizar o Modo Streamer, Utilizar sobreposição| 0.2.4 |
 | 12/11/2018 | William Almeida | Adição dos cenários: Ativar corretor ortográfico, Enviar Solicitação (Suporte), Pesquisar no Google, Recolher categoria e Adicionar reação| 0.2.5 |
+|13/11/2018| Miguel Alves | Adição dos cenários: Criar canal de texto, criar canal de voz, Deixar servidor, Excluir canal de texto, Silenciar Usuário| 0.2.6
 
 
 ## Sumário
@@ -51,6 +52,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 * [Recolher categoria](#recolher-categoria)
 * [Sair de Chamada Privada](#sair-de-chamada-privada)
 * [Silenciar Canal](#silenciar-canal)
+* [Silenciar Usuário](#silenciar-usuário)
 * [Sincronizar contas](#sincronizar-contas)
 * [Utilizar o Modo Streamer](#utilizar-o-modo-streamer)
 * [Utilizar sobreposição](#utilizar-sobreposição)
@@ -387,6 +389,17 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**| Servidor, Canal|
 |**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário seleciona o canal de texto de sua escolha.<br/>O usuário clica na opção “Silenciar canal”.<br/>O canal é silenciado.|
 |**Exceção**| O canal não é silenciado.|
+
+## Silenciar usuário
+|||
+|--|--|
+|**Objetivo:**| Silenciar o microfone de um usuário em um servidor;|
+|**Contexto:**|**Pré condições:**<br/>Ser membro de um servidor em comum com outros usuários;<br/>**Pós condições:**<br/>O usuário alvo é silenciado para o ator dentro do servidor;|
+|**Atores:**| Usuários (ator e alvo);|
+|**Recursos:**| Servidor;|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica com o botão direito sobre o membro do servidor que deseja silenciar; [EXCEÇÃO: A opção não é mostrada ao usuário]<br/>O usuário seleciona a opção “Silenciar”.<br/>O membro do servidor está silenciado para o usuário no servidor.|
+|**Exceção:**| Usuário alvo não é silenciado; |
+|**Restrição:**| - |
 
 ##  Sincronizar contas
 | | |
