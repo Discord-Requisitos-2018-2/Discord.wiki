@@ -26,6 +26,7 @@
 * [Compartilhar tela](#compartilhar-tela)
 * [Editar canal](#editar-canal)
 * [Fixar](#fixar)
+* [Ícone](#icone)
 * [Idioma](#idioma)
 * [Mencionar](#mencionar)
 * [Mensagem direta](#mensagem-direta)
@@ -172,6 +173,15 @@
 |**Sinônimo**| - |
 |**Noção**| Usuário fixa as mensagens desejada.|
 |**Impacto**|<li>O usuário pode visualizar as mensagens fixadas no chat privado.</li><li>O usuário pode visualizar as mensagens fixadas no servidor.</li><li>O usuário pode remover mensagens fixadas.</li>|
+
+## Ícone
+|         |        |
+| ------- | ------ |
+|**Nome**| **Ícone**|
+|**Classificação**| Objeto |
+|**Sinônimo**| - |
+|**Noção**| Imagem representante do servidor.<br>Capa do servidor.|
+|**Impacto**|<li>Usuário muda ícone.</li><li>usuário define ícone.</li><li>Usuário exclui ícone.</li>|
 
 ## Idioma
 |         |        |
