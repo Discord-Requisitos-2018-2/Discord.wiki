@@ -9,7 +9,7 @@
 | 12/11/2018 | Igor Veludo | Adição dos cenários: Enviar Mensagens, Fixar Mensagens, Sair da Chamada Privada, Buscar Amigos | 0.2.2 |
 | 12/11/2018 | Caio César Beleza | Adição do cenário: Cadastrar usuário | 0.2.3 |
 | 12/11/2018 | João Pedro Mota | Adição do cenário: Atribuir cargo,  Inicializar jogos, Sincronizar contas,Utilizar o Modo Streamer, Utilizar sobreposição| 0.2.4 |
-| 12/11/2018 | William Almeida | Adição do cenário: Ativar corretor ortográfico | 0.2.5 |
+| 12/11/2018 | William Almeida | Adição dos cenários: Ativar corretor ortográfico e Adicionar reação| 0.2.5 |
 
 
 ## Sumário
@@ -22,6 +22,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 ## Cenários
 * [Adicionar amigo](#adicionar-amigo)
 * [Adicionar bot](#adicionar-bot)
+* [Adicionar reação](#adicionar-reação)
 * [Alterar avatar](#alterar-avatar)
 * [Alterar idioma](#alterar-idioma)
 * [Ativar corretor ortográfico](#ativar-corretor-ortográfico)
@@ -70,6 +71,16 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Episódios**| Usuário acessa lista de bots;<br/>Usuário procura por bot (por nome ou categoria);<br/>Usuário clica no bot;<br/>Usuário convida bot para servidor;<br/>Usuário escolhe em qual servidor adicionará o bot.|
 |**Restrição**| - |
 |**Exceção**| Perda de conexão por parte do usuário ou do Discord durante o processo.|
+
+## Adicionar reação:
+| | |
+| ------| ------|
+|**Objetivo**| Expressar reação a uma mensagem por meio de um emoji.|
+|**Contexto**|**Pré-condições** <br/>Estar adicionado a um chat de texto ou servidor; <br/> Possuir ao menos uma mensagem em algum dos chats; <br/> Estar logado; <br/> No caso do chat do servidor possuir a permissão para adicionar reação; <br/> **Pós-condições**<br/>Mensagem ficar com emojis anexados;||
+|**Atores**| Usuário|
+|**Recursos**| Discord|
+|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um chat privado ou um chat de servidor;</li><li>O usuário escolhe alguma mensagem;</li><li>O usuário clica no botão de adicionar reação;</li><li>O usuário seleciona um emoji na lista que é exibida na tela;</li><li>O emoji fica visível embaixo da mensagem selecionada;</li>|
+|**Exceção**| Mensagem excluída anteriormente;<br> Reações desabilitadas em um canal; <br> Emoji indisponível no servidor ou canal;|
 
 ## Alterar Avatar:
 | | |
