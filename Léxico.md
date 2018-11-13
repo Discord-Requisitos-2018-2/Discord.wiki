@@ -367,12 +367,12 @@
 |**Noção:**| Relação de usuários e bots adicionados ao servidor; Mostra-se o status dos usuários participantes do servidor;|
 |**Impacto:**|O usuário menciona outro usuário pela lista de membros;<br/>O usuário adiciona outro usuário pela lista de membros;<br/>O usuário silencia outro usuário pela lista de membros;<br/>O usuário vê o status dos participantes do servidor pela lista de membros;<br/>O usuário apelida outro pela lista de membros;|
 
-## Membros
+## Membro
 |||
 |--|--|
-|**Nome:**| Membros|
+|**Nome:**| Membro|
 |**Classificação:**| Estado|
-|**Sinônimo:**| Participante, participantes|
+|**Sinônimo:**| Membros, Participante, participantes|
 |**Noção:**| Condição de um usuário que faz parte de um servidor específico; O usuário foi adicionado ou requisitou entrada em um servidor e foi aceito;|
 |**Impacto:**| O usuário membro se conecta ao canal de voz do servidor;<br/>O usuário membro recebe as notificações do servidor;<br/>O usuário membro interage no canal de texto do servidor;<br/>O usuário membro silencia o servidor;|
 
