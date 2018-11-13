@@ -4,6 +4,7 @@
 | 03/10/2018 | Caio Oliveira | Criação do documento | 0.1 |
 | 03/10/2018 | Byron Kamal e Igor Veludo| Adição UC01 até UC05 | 0.2 |
 | 03/10/2018 | Caio Oliveira | Adição UC06 até UC09 | 0.3 |
+| 13/11/2018 | João Pedro Mota | Adição UC10 até UC14 | 0.4 |
 
 # Especificação dos Casos de Uso
 
@@ -210,6 +211,65 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Fluxo Principal**  | <ol><li>Usuário abre lista de amigos</li><li>Usuário abre conversa com amigo que deseja inciar uma chamada</li><li>Usuário escolhe entre chamada de vídeo/áudio</li><li>Clica no botão  para iniciar o tipo de chamada escolhido</li></ol> |
 |**Fluxo Alternativo**  | **FA01** <ol><li>Usuário abre lista de amigo</li><li>Usuário clica com botão direito no amigo em que deseja inciar chamada</li><li>Usuário clica na opção iniciar chamada</li></ol> |
 |**Fluxo de Exceção**  | **FE01 - Usuário bloqueado** <ol><li>Usuário tenta iniciar chamada com amigo</li><li>Discord abre um mensagem de erro</li><li>Usuário volta à lista de amigos</li></ol>|
-|**Pós-condições**  | Usuário está dentro da chamada com amigo que iniciou a chamda |
+|**Pós-condições**  | Usuário está dentro da chamada com amigo que iniciou a chamada |
+
+### UC10 - Inicializar jogos
+
+|  |  |
+|--|--|
+| **Descrição** | Inicializar um jogo desejado através do Discord |
+| **Ator(es)**  |  Usuário e Discord  |
+| **Pré-Requisitos** |Possuir o Discord instalado na máquina, possuir jogos integrados ao Discord na máquina e estar conectado ao Discord |
+| **Fluxo Principal** |Usuário clica em Início<br/>Usuário entra em atividade<br/>Usuário clica em Jogar ao lado do ícone do jogo escolhido no inicializador rápido<br/>O Discord abre o jogo |
+| **Fluxo Alternativo** |Usuário clica em Início<br/>Usuário clica em atividade<br/>Usuário visualiza atividade dos amigos ou notícia relacionada<br/>Usuário inicia o jogo pela foto na atividade ou notícia<br/>O discord abre o jogo<br/> |
+| **Fluxo de Exceção** | **FE01:** <br/>Usuário não possui o jogo instalado<br/>Usuário clica em Início<br/>Usuário clica em atividade<br/>Usuário visualiza atividade dos amigos ou notícia relacionada<br/>Usuário tenta clicar para jogar<br/>O Discord mostra a mensagem que o jogo não foi detectado<br/> |
+| **Pós-condições** | O jogo escolhido é inicializado |
+
+### UC11 - Utilizar o Modo Streamer
 
 
+|  |  |
+|--|--|
+| **Descrição** | Ativação do modo Streamer para ocultação de dados pessoais do usuário |
+| **Ator(es)**  | Usuário |
+| **Pré-Requisitos** | Usuário estar logado ao discord |
+| **Fluxo Principal** |Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em Modo Streamer<br/>Usuário clica em ativar modo Streamer<br/>Usuário escolhe quais dados quer ocultar<br/>|
+| **Fluxo Alternativo** | |
+| **Fluxo de Exceção** | |
+| **Pós-condições** |Modo Streamer estar ativo|
+
+### UC12 - Sincronizar contas
+
+|  |  |
+|--|--|
+| **Descrição** | Usuário sincronizar suas contas de outros aplicativos, obtendo sugestões de amizade baseados nisso|
+| **Ator(es)**  | Usuário |
+| **Pré-Requisitos** |Possuir conta do Discord e conta de outros aplicativos|
+| **Fluxo Principal** |Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em conexões<br/>Usuário deixa a opção de detectar automaticamente contas de outras plataformas no computador.<br/>Discord adiciona automaticamente as contas abertas em jogos enquanto o Discord estava ativo <br/>Usuário escolhe se quer sincronizar amigos ou mostrar a conta no perfil<br/> |
+| **Fluxo Alternativo** | Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em conexões<br/>Usuário seleciona o aplicativo no qual possui uma conta que deseja vincular<br/>Usuário loga na conta que deseja vincular<br/>Usuário escolhe se quer sincronizar amigos ou mostrar a conta no perfil<br/>  |
+| **Fluxo de Exceção** | **FE01:** <br/>Discord não consegue detectar os jogos automaticamente<br/>Discord não consegue sincronizar as contas automaticamente<br/>**FE02:** <br/>Usuário esquece Login e/ou senha da conta desejada  |
+| **Pós-condições** | Contas estarem sincronizadas|
+
+### UC13 - Utilizar sobreposição
+
+|  |  |
+|--|--|
+| **Descrição** | ativar sobreposição do chat do discord em relação aos jogos para facilitar na comunicação |
+| **Ator(es)**  | Usuário |
+| **Pré-Requisitos** |Estar conectado ao discord, estar em um chat de voz e estar jogando algum jogo vinculado |
+| **Fluxo Principal** | Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em sobreposição<br/>Usuário seleciona ativa sobreposição<br/>Usuário entra em um chat de voz com amigos<br/>Usuário inicia um jogo vinculado<br/>Discord se sobrepõe ao jogo<br/> |
+| **Fluxo Alternativo** | |
+| **Fluxo de Exceção** | Discord não detecta o jogo como um vinculado<br/>Discord não realiza a sobreposição |
+| **Pós-condições** | Sobreposição ativa sob o jogo durante a jogatina |
+
+### UC14 - Atribuir cargo
+
+|  |  |
+|--|--|
+| **Descrição** |  Atribuir um cargo contendo permissões e restrições a um conjunto de membros de um servidor |
+| **Ator(es)**  | Usuário, Discord |
+| **Pré-Requisitos** |Possuir permissão de atribuir cargos em um servidor, possuir cargos criados no servidor e possuir membros no servidor |
+| **Fluxo Principal** |Usuário abre o Discord<br/>Usuário seleciona o servidor desejado no qual possui permissão de atribuir cargos<br/>Usuário seleciona um membro do servidor na lista de membros<br/>Usuário seleciona os cargos que o membro terá<br/>Discord atribui o cargo ao membro dentro do servidor <br/>|
+| **Fluxo Alternativo** | |
+| **Fluxo de Exceção** | Usuário não possui permissão para atribuir cargo (A opção não aparece)<br/> Usuário perdeu a permissão para atribuir cargo durante a realização do ato.|
+| **Pós-condições** | Membros com cargos devidamente atribuídos |
