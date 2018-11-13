@@ -21,6 +21,7 @@
 * [Cargo](#cargo)
 * [Chamada de vídeo](#camada-de-video)
 * [Chamada de voz](#camada-de-voz)
+* [Compartilhar arquivos](#compartilhar-arquivos)
 * [Compartilhar tela](#compartilhar-tela)
 * [Fixar](#fixar)
 * [Mensagem direta](#mensagem-direta)
@@ -121,6 +122,15 @@
 |**Sinônimo**| Voice chat. |
 |**Noção**| Diálogo privado no Discord entre um ou mais usuários.|
 |**Impacto**|<li>O usuário tem um diálogo privado com outro usuário na chamada de voz.</li><li>O usuário tem um diálogo privado com um grupo de usuários na chamda de voz.</li><li>O usuário não pode iniciar uma chamada de voz com um usuário bloqueado.</li><li>O usuário pode mutar o microfone em uma chamada de voz.</li>|
+
+## Compartilhar arquivos
+|         |        |
+| ------- | ------ |
+|**Nome**| **Compartilhar arquivos**|
+|**Classificação**| verbo |
+|**Sinônimo**| - |
+|**Noção**| Usuário compartilhar arquivos com outros usuários.|
+|**Impacto**|<li>Usuário pode fazer upload de arquivos no chat privado.</li><li>O usuário pode fazer upload de arquivos no servidor.</li><li>O usuário pode excluir o arquivo enviado.</li><li>O usuário pode adicionar um comentário ao arquivo.</li><li>O usuário pode adicionar um emoji ao arquivo</li>|
 
 ## Compartilhar tela
 |         |        |
