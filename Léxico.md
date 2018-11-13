@@ -22,6 +22,7 @@
 * [Chamada de vídeo](#camada-de-video)
 * [Chamada de voz](#camada-de-voz)
 * [Compartilhar tela](#compartilhar-tela)
+* [Fixar](#fixar)
 * [Mensagem direta](#mensagem-direta)
 * [Mutar](#mutar)
 * [Plano Nitro](#plano-nitro)
@@ -129,6 +130,15 @@
 |**Sinônimo**| Compartilhamento de tela, compartilha tela |
 |**Noção**| Compartilhando tela, o usuário reflete a visualização da tela do seu dispositivo.|
 |**Impacto**|<li>O usuário compartilha tela na chamada de vídeo.</li><li>O usuário ativa o compartilhamento de tela na conversa em grupo.</li><li>O usuário não compartilha tela em um servidor.</li>|
+
+## Fixar
+|         |        |
+| ------- | ------ |
+|**Nome**| **Fixar**|
+|**Classificação**| Verbo |
+|**Sinônimo**| - |
+|**Noção**| Usuário fixa as mensagens desejada.|
+|**Impacto**|<li>O usuário pode visualizar as mensagens fixadas no chat privado.</li><li>O usuário pode visualizar as mensagens fixadas no servidor.</li><li>O usuário pode remover mensagens fixadas.</li>|
 
 ## Mensagem direta
 |         |        |
