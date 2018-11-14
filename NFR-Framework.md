@@ -12,7 +12,7 @@ Este documento tem como objetivo apresentar o NFR Framework, dividido em metas g
 ## 2. NFR
 ### 2.1 Segurança
 [[NFR/NFRSeguranca.jpg]]
-
+>Autor: Miguel Alves
 ## 2.2 Suporte
 ![Suportabilidade](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/Suportabilidade-NFR-10.png)
 >Autores: William Almeida e Igor Aragão
