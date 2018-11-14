@@ -9,6 +9,7 @@
 |13/11/2018| William Almeida | Adicionando léxicos: Ajuda, Reação, Central de ajuda, Copiar mensagem, Pesquisar no Google, Excluir mensagem, Recolher categoria, Corretor ortográfico, Categoria e Ocultar canais silenciados|0.7|
 |13/11/2018 | João Pedro Mota | Adicionando léxicos: Inicializador rápido,  Jogos integrados, Menções, Informações da conexão, Offline, Desfazer amizade, Modo Steamer, Sobreposição, Contas Sincronizadas | 0.8 |
 |13/11/2018 | Miguel Alves | Adição dos léxicos: Apelido, Auditoria, Bot, Chat, Lista de membros, Membros, Notificação, Permissão, Pesquisar mensagem, Servidor| 0.9|
+|13/11/2018 | Caio Oliveira | Adição dos léxicos: Atividade, Convidar pessoas, Desativar áudio, Desativar conta, Desativar microfone, Desbloquear, Editar perfil, Excluir conta, Lista de amigos, Registro de operações  | 0.9.1|
 
 
 ## Sumário
@@ -17,6 +18,7 @@
 ## Léxicos
 * [Ajuda](#ajuda)
 * [Apelido](#apelido)
+* [Atividade](#atividade)
 * [Auditoria](#auditoria)
 * [Ausente](#ausente)
 * [Avatar](#avatar)
@@ -38,10 +40,17 @@
 * [Compartilhar arquivos](#compartilhar-arquivos)
 * [Compartilhar tela](#compartilhar-tela)
 * [Contas Sincronizadas](#contas-sincronizadas)
+* [Convidar](#convidar)
+* [Convidar-pessoas](#convidar-pessoas)
 * [Copiar mensagem](#copiar-mensagem)
 * [Corretor ortográfico](#corretor-ortográfico)
+* [Desativar áudio](#desfazer-amizade)
+* [Desativar conta](#desfazer-conta)
+* [Desativar microfone](#desfazer-microfone)
+* [Desbloquear](#desbloquear)
 * [Desfazer amizade](#desfazer-amizade)
 * [Editar canal](#editar-canal)
+* [Editar perfil](#editar-perfil)
 * [Encerrar sessão](#encerrar-sessão)
 * [Excluir mensagem](#excluir-mensagem)
 * [Ficar disponível](#ficar-disponível)
@@ -52,6 +61,7 @@
 * [Inicializador rápido](#inicializador-rápido)
 * [Invisível](#invisível)
 * [Jogos integrados](#jogos-integrados)
+* [Lista de amigos](#lista-de-amigos)
 * [Lista de membros](#lista-de-membros)
 * [Logar](#logar)
 * [Membro](#membro)
@@ -72,6 +82,7 @@
 * [Pesquisar no Google](#pesquisar-no-google)
 * [Reação](#reação)
 * [Recolher categoria](#recolher-categoria)
+* [Registro de operações](#registro-de-operações)
 * [Sair de um servidor](#sair-de-um-servidor)
 * [Servidor](#servidor)
 * [Sobreposição](#sobreposição)
@@ -96,6 +107,15 @@
 |**Sinônimo:**| Nick|
 |**Noção:**| Apelido ou nome personalizado atribuído a um usuário por outro; Apelido é pessoal e é referido da relação de 2 usuários específicos;|
 |**Impacto:**| O usuário atribui um apelido personalizado para outro usuário;<br/>O usuário apelidado passa a ser referido pelo apelido;<br/>O apelido escolhido aparece somente para o usuário que executa a ação;|
+
+## Atividade
+| | |
+| ------| ------|
+|**Nome**| **Atividade** |
+|**Classificação**| Objeto |
+|**Sinônimo**| <ul><li>Feed<li>Atividades recentes |
+|**Noção**| Usuário vê notícias e atividades dos amigos| 
+|**Impacto**| <ul><li>Usuário pode acompanhar notícias dos jogos</ul>|
 
 ## Auditoria
 |||
@@ -286,6 +306,15 @@
 |**Noção**| Estado de contas de outros aplicativos conectados ao Discord.|
 |**Impacto**|Usuário sincroniza suas outras contas com o Discord;<br/>Usuário sincroniza a lista de amigos de outras contas.|
 
+## Convidar Pessoas
+| | |
+| ------| ------|
+|**Nome**| **Convidar Pessoas** |
+|**Classificação**| Verbo |
+|**Sinônimo**| Chamar pessoa para servidor |
+|**Noção**| Usuário é chamado para participar do servidor |
+|**Impacto**| <ul><li>Usuário pode participar dos canais de texto<li>Usuário pode participar dos canais de voz</ul>|
+
 ## Copiar mensagem
 |         |        |
 | ------- | ------ |
@@ -313,6 +342,15 @@
 |**Noção**| O usuário tem a opção de ter as mensagens corrigidas de acordo com o idioma escolhido.|
 |**Impacto**|<li>O usuário ativa o corretor ortográfico no chat.</li><li>As palavras escritas em um formato considerado errado ficarão sublinhadas.</li><li>Com o corretor ortográfico desativado as palavras não são corrigidas.</li>|
 
+## Desativar áudio
+| | |
+| ------| ------|
+|**Nome**| **Desativar áudio** |
+|**Classificação**| Verbo |
+|**Sinônimo**| Silenciar áudios do discord |
+|**Noção**| Áudio das conversas ficam silenciados |
+|**Impacto**| <ul><li>Usuário não escuta áudio da conversa privada<li>Usuário não escuta áudio do canal de voz</ul>|
+
 ## Desfazer amizade
 |         |        |
 | ------- | ------ |
@@ -321,6 +359,43 @@
 |**Sinônimo**| excluir amigo |
 |**Noção**| Ato do usuário de retirar outro usuário da lista de amigos.|
 |**Impacto**|Usuário desfaz amizade com outro amigo;<br/>Usuário sem amizade não pode visualizar status do outro.|
+
+
+## Desativar conta
+| | |
+| ------| ------|
+|**Nome**| **Desativar conta** |
+|**Classificação**| Verbo |
+|**Sinônimo**| Inativar conta |
+|**Noção**| Usuário pode desativar conta temporariamente |
+|**Impacto**| <ul><li>Amigos não podem interagir com usuário</ul>|
+
+## Desativar microfone 
+| | |
+| ------| ------|
+|**Nome**| **Desativar microfone** |
+|**Classificação**| Verbo |
+|**Sinônimo**| Silenciar microfone |
+|**Noção**| Microfone do usuário fica silenciado |
+|**Impacto**| <ul><li>Microfone não transmite áudio </ul>|
+
+## Desbloquear
+| | |
+| ------| ------|
+|**Nome**| **Desbloquear** |
+|**Classificação**| Verbo |
+|**Sinônimo**| Liberar comunicação |
+|**Noção**| Restaura comunicação com usuário bloqueado |
+|**Impacto**| <ul><li>Usuários podem voltar se comunicar no Discord<li>Usuário desbloqueado pode voltar a ver atividades de quem o bloqueou</ul>|
+
+## Editar perfil
+| | |
+| ------| ------|
+|**Nome**| **Editar perfil** |
+|**Classificação**| Verbo |
+|**Sinônimo**| Redefinir perfil |
+|**Noção**| Pode mudar informações do perfil do usuário |
+|**Impacto**| <ul><li>Usuário pode editar avatar<li>Usuário pode editar nome<li>Usuário pode editar email<li>Usuário pode editar senha</ul>|
 
 ## Encerrar sessão
 |         |        |
@@ -411,6 +486,15 @@
 |**Sinônimo**| jogos, jogo, jogo integrado, jogo sincronizado, jogos sincronizados, jogo vinculado |
 |**Noção**| Qualquer jogo na máquina que seja reconhecido pelo Discord.|
 |**Impacto**|Usuário inicia um jogo integrado pelo Inicializador rápido;<br/>Usuário visualiza atividade dos amigos nos jogos;<br/>Usuário recebe novidades sobre os jogos na aba de atividades.|
+
+## Lista de amigos 	
+| | |
+| ------| ------|
+|**Nome**| **Lista de amigos** |
+|**Classificação**| Objeto |
+|**Sinônimo**| Liberar comunicação |
+|**Noção**| Pode mudar informações no perfil do usuário |
+|**Impacto**| <ul><li>Usuário pode ver amigos online<li>Usuário pode ver servidores  em comum com amigos<li>Usuário pode iniciar chamada de voz com amigo<li>Iniciar chamada de vídeo com amigo<li>Usuário pode desfazer amizade com usuários</ul>|
 
 ## Lista de Membros
 |||
@@ -591,6 +675,15 @@
 |**Sinônimo**| encurtar, esconder |
 |**Noção**|O usuário encurta uma categoria de canais do Discord.|
 |**Impacto**| O usuário escolhe recolher uma categoria;<br/> Apenas os canais ativos ficam com nomes visíveis;<br/>Os demais canais são escondidos enquanto a categoria permanecer recolhida;|
+
+## Registro de operações
+| | |
+| ------| ------|
+|**Nome**| **Registro de operações* |
+|**Classificação**| Objeto |
+|**Sinônimo**| Log de alterações |
+|**Noção**| Registro das operações feitas pelos desenvolvedores |
+|**Impacto**| <ul><li>Usuário pode ver as últimas features implementadas<li>Usuário pode ver últimas atualizações das features</ul>|
 
 ## Sair de um servidor
 |         |        |
