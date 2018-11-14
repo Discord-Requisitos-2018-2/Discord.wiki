@@ -1,8 +1,9 @@
 ## Histórico de Versão
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
-| 04/10/2018 | Byron Kamal, João Pedro e Caio Cesar  | Criação do documento e adição do tópico 2 | 0.1 |
+| 04/10/2018 | Byron Kamal, João Pedro e Caio Cesar  | Criação do documento e adição do tópico| 0.1 |
 |08/10/2018| Miguel Alves | Refatoração do documento | 0.2 |
+|13/11/2018| Byron Kamal | Refatoração do documento e adição tópico 3|
 
 
 # Sumário
