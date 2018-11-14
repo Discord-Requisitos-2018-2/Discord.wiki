@@ -4,6 +4,7 @@
 | 12/11/2018 | Miguel Alves | Criação do documento| 0.1 |
 |13/11/2018 | Miguel Alves | Adição dos SDs Servidor e Manter servidor | 0.2|
 |13/11/2018 | Miguel Alves | Adição dos SRs Servidor Usuário e Discord | 0.2.1|
+|13/11/2018 | Igor Veludo, João Mota | Adição dos SR Usuário Nitro | 0.2.2|
 |--|--|--|
 
 
@@ -14,3 +15,4 @@
 ## 1. Introdução
 ## 2. iStar 
 * [Servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Servidor)
+* [Conta](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Conta)
