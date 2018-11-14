@@ -3,7 +3,7 @@
 |--|--|--|--|
 | 13/11/2018 | William Almeida | Criação do documento | 0.1 |
 | 13/11/2018 | William Almeida | Adição do Diagrama de Suporte | 0.2 |
-| 13/11/2018 | Igor Veludo | Adição do Diagrama de Conversar com Amigo | 0.2 |
+| 13/11/2018 | Igor Veludo | Adição do Diagrama de Conversar com Amigo | 0.3 |
 
 # Sumário
 1. [Introdução](#1introdução)  
