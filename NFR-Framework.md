@@ -24,3 +24,4 @@ Este documento tem como objetivo apresentar o NFR Framework, dividido em metas g
 
 ## 2.4 Usabilidade Geral
 ![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/Usabilidade_Geral-NFR.jpg)
+>Autor: Byron Kamal e Igor Guimarães
