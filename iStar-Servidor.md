@@ -4,7 +4,7 @@
 >Autor: Miguel Alves
 
 ### Servidor seja gerenciado
-[[iStar/6 - ServidorSD (2).png]]
+[[iStar/ServidorSD2.png]]
 >Autor: Miguel Alves
 
 ## SR Servidor
