@@ -66,13 +66,13 @@
 
 **Fluxo principal**
 
-O usuário acessa o Discord
-2. O Discord disponibiliza uma tela com os campos que precisam ser inseridos.
-3. O usuário preenche os campos com as informações necessárias. 
-4. O usuário clica em “Continuar”.
-5. O usuário é direcionado para a tela inicial do Discord.
-6. O usuário recebe um email com um link de confirmação de cadastro.
-7. O usuário clica no link e é redirecionado para a uma tela de confirmação.
+O usuário acessa o Discord<br/>
+2. O Discord disponibiliza uma tela com os campos que precisam ser inseridos.<br/>
+3. O usuário preenche os campos com as informações necessárias. <br/>
+4. O usuário clica em “Continuar”.<br/>
+5. O usuário é direcionado para a tela inicial do Discord.<br/>
+6. O usuário recebe um email com um link de confirmação de cadastro.<br/>
+7. O usuário clica no link e é redirecionado para a uma tela de confirmação.<br/>
 
 **Fluxo de exceção** 
 **FE01:** Dados inválidos 
