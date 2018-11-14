@@ -5,6 +5,7 @@
 |13/11/2018 | Miguel Alves | Adição dos SDs Servidor e Manter servidor | 0.2|
 |13/11/2018 | Miguel Alves | Adição dos SRs Servidor Usuário e Discord | 0.2.1|
 |13/11/2018 | Igor Veludo, João Mota | Adição dos SR Usuário Nitro | 0.2.2|
+|14/11/2018 | William Almeida e Igor Aragão | Adição do SR Suporte | 0.2.3|
 |--|--|--|
 
 
