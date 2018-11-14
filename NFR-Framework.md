@@ -2,6 +2,7 @@
 |--|--|--|--|
 | 30/10/2018 | Byron Kamal | Criação do documento e tópico 1| 0.1 |
 |13/11/2018| Miguel Alves | Adição do NFR de Segurança | 0.2|
+|13/11/2018| William Almeida e Igor Aragão | Adição do NFR de Suportabilidade | 0.2|
 
 ## 1. Introdução
 O NFR Framework, também chamado de Softgoal Interdependency Graph(SIG), é utilizado na Engenharia de Requisitos para modelagem de requisitos não funcionais onde estes são representados como metas a serem obtidas.
@@ -12,5 +13,8 @@ Este documento tem como objetivo apresentar o NFR Framework, dividido em metas g
 ### 2.1 Segurança
 [[NFR/NFRSeguranca.jpg]]
 
+## 2.2 Suporte
+![Suportabilidade](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/Suportabilidade-NFR-10.png)
+>Autores: William Almeida e Igor Aragão
 
 
