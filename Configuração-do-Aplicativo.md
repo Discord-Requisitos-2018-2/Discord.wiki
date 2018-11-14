@@ -67,5 +67,5 @@ Os responsáveis pelo módulo se colocaram no lugar de um usuário no ambiente d
 |RF20|O sistema deve permitir ao usuário escolher se permite receber ou enviar mensagens de usuários não adicionados.|Observação participativa|
 |RF21|O sistema deve permitir ao usuário escolher pré-visualizar links|Observação participativa|
 |RF22|O sistema deve permitir ao usuário escolher converter automaticamente emoticons para emoji, nas mensagens|Observação participativa|
-|RF74|O sistema deve permitir ao usuário entrar em contato com a assistência do Discord|-|
-|RF75|O sistema deve permitir que o usuário tenha acesso às dúvidas recorrentes do aplicativo|-|
+|RF74|O sistema deve permitir ao usuário entrar em contato com a assistência do Discord|Instrospecção|
+|RF75|O sistema deve permitir que o usuário tenha acesso às dúvidas recorrentes do aplicativo|Introspecção|
