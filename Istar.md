@@ -16,3 +16,4 @@
 ## 2. iStar 
 * [Servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Servidor)
 * [Conta](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Conta)
+* [Suporte](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar---Suporte)
