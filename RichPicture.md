@@ -30,7 +30,7 @@
   2.9 [HypeSquad](#29-hypesquad)<br>
   2.9.1 [Chat](#291-chat)<br>
   2.9.2 [Monetização](#292-monetização)<br>
-  2.9.3 [Adicionar Amigos](#293-adicionar-amigo)<br>
+  2.9.3 [Adicionar Amigos](#293-adicionar-amigos)<br>
 
 
 ## 1.Introdução
@@ -96,4 +96,5 @@ RichPicture é um artefato usado para entender de forma visual o fluxo e a compl
 
 ### 2.9.3 Adicionar Amigos
 [[Rich Picture/AdicionarAmigo.png]]
+
 >Autor: Caio César Beleza
