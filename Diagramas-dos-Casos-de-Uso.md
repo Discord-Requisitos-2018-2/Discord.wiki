@@ -12,6 +12,7 @@
   2.1 [Suporte](#21-suporte)<br>
   2.2 [Conversar com Amigo](#22-conversar-com-amigo)<br>
   2.3 [Inicializar Jogos](#23-inicializar-jogos)<br>
+  2.4 [Atribuir Cargos](#24-atribuir-cargos)<br>
 
 ## 1.Introdução
 
@@ -27,4 +28,8 @@
 
 ### 2.3 Inicializar jogos
 ![Inicializar jogos](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/diagrama-inicializar-jogos.png)
+>Autor: João Pedro Mota
+
+### 2.4 Atribuir Cargos
+![Atribuir Cargos](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/atribuirCargos.png)
 >Autor: João Pedro Mota
