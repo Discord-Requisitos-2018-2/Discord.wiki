@@ -30,6 +30,7 @@
   2.9 [HypeSquad](#29-hypesquad)<br>
   2.9.1 [Chat](#291-chat)<br>
   2.9.2 [Monetização](#292-monetização)<br>
+  2.9.3 [Adicionar Amigos](#293-adicionar-amigo)<br>
 
 
 ## 1.Introdução
