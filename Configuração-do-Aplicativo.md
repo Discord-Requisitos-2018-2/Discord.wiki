@@ -19,13 +19,13 @@
 # Técnicas utilizadas
 
 ## Storytelling
-### Storytelling de controle ruído.
+### Storytelling de controle ruído - StoryConf01.
 ![Processamento de ruído](https://uploaddeimagens.com.br/images/001/724/321/original/storytelling.png?1542106417)
 
-### Storytelling de controle de som
+### Storytelling de controle de som - StoryConf02.
 ![Controle de som](https://uploaddeimagens.com.br/images/001/724/322/full/storytelling-controle.png?1542106541)
 
-### Storytelling de controle de eco
+### Storytelling de controle de eco - StoryConf03.
 ![Processamento de eco](https://uploaddeimagens.com.br/images/001/724/328/full/storytelling-eco.png?1542106728)
 
 ## Observação participativa
