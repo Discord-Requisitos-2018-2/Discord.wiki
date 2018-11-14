@@ -5,6 +5,7 @@
 |10/09/2018|   Igor Aragão    |  Criação do documento |  0.1  |
 |28/09/2018|   Byron Kamal, Caio César, Caio Oliveira, Igor Aragão, Igor Guimarães, João Pedro, Matheus Rodrigues,	Miguel Alves e William Almeida    | Requisitos RF1 até RF73 | 0.2 |
 |13/11/2018|   João Pedro Mota    |  Adição da categoria Integração com Jogos ( com RF75 e RF76) |  0.3  |
+|13/11/2018|   William Almeida    |  Adição da requisitos RF77 e RF78 |  0.4  |
 
 
 
@@ -36,6 +37,8 @@
 |RF16|O sistema deve permitir que o usuário customize da cor do aplicativo (claro ou escuro)|WANT|
 |RF17|O sistema deve permitir escolha o zoom da interface|WANT|
 |RF18|O sistema deve permitir que o usuário escolha que o Discord seja iniciado junto com o sistema operacional|WANT|
+|RF77|O sistema deve permitir ao usuário entrar em contato com a assistência do Discord|COULD|
+|RF78|O sistema deve permitir que o usuário tenha acesso às dúvidas recorrentes do aplicativo|COULD|
 
 #### Conta do Usuário
 | ID | Descrição | Prioridade |
