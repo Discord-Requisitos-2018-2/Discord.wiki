@@ -9,6 +9,7 @@
 1. [Introdução](#1introdução)  
 2. [Diagrama de Caso de Uso](#2-diagrama-de-caso-de-uso)  
   2.1 [Suporte](#21-suporte)<br>
+  2.2 [Conversar com Amigo](#22-conversar-com-amigo)<br>
 
 ## 1.Introdução
 
@@ -17,3 +18,7 @@
 ### 2.1 Suporte
 ![Suporte Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/diagrama-suporte.jpg)
 >Autor: William Almeida
+
+### 2.2 Conversar com Amigo
+![Conversar com Amigo](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/conversarComAmigo.png)
+>Autor: Igor Veludo
