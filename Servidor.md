@@ -19,12 +19,12 @@ Este documento tem como finalidade a apresentação dos artefatos produzidos atr
 ## 2. Técnicas
 ### 2.1 Análise de Protocolo
 Nesta técnica uma pessoa realiza uma tarefa específica e, ao mesmo tempo, explica em voz alta o processo que está realizando. A ação pode ser registrada de registro manual ou gravação de áudio/vídeo.
-A análise de protocolo em questão foi identificada como AnaProServ 01 e pode ser observada por meio do link a seguir.
+A análise de protocolo em questão foi identificada como AnaProServ01 e pode ser observada por meio do link a seguir.
 
 |||
 |--|--|
 |**ID**|**Técnica de elicitação**|
-|AnaProServ 01| [Análise de Protocolo Miguel - Servidor](https://drive.google.com/open?id=1YsUti4gqpz0cwySJtp7OnbW_iLB5Nxst)|
+|AnaProServ01| [Análise de Protocolo Miguel - Servidor](https://drive.google.com/open?id=1YsUti4gqpz0cwySJtp7OnbW_iLB5Nxst)|
 
 ## 3. Resultado
 
