@@ -11,6 +11,7 @@
    2.1 [Storytelling](#21-storytelling) <br>
    2.2 [Observação](#22-observação) <br>
    2.3 [Análise de Protocolo](#23-análise-de-protocolo) <br>
+3. [Resultados](#3-resultados)
 
 
 ## 1. Introdução
@@ -26,8 +27,15 @@ A observação é uma técnica que se baseia em observar os interessados no ambi
 ### 2.3 Análise de Protocolo
 Nesta técnica pede-se à uma pessoa realizar uma tarefa específica e, ao mesmo tempo, explicar em voz alta o processo que está realizando. A ação pode ser registrada de registro manual ou gravação de áudio/vídeo.
 
-- Neste módulo foram usadas as técnicas:<br/> <strong>Storytelling;</strong> (<a href="https://drive.google.com/file/d/1hwugLrkK2r-8NQHCnLUPnrL6aLSJy8pY/view">clique aqui</a> para escutar o audio)<br/><strong>Análise de Protocolo;</strong> (<a href="https://drive.google.com/file/d/1nc_fr8fjIHjKCae5Z9FAhq2Ghj4Ancox/view">clique aqui</a> para ver o vídeo)<br/><strong>Observação.</strong> (<a href="https://drive.google.com/file/d/1Me_SRGn3tTHV-eifH3iqp5wrmL8TcaMt/view">clique aqui</a> para ver o vídeo)<br/>Abaixo estão os requisitos elicitados: 
+- Tabela de Técnicas
 
+| ID | Descrição |
+|--|--|
+|StoryConta01|[Storytelling - Byron](https://drive.google.com/file/d/1hwugLrkK2r-8NQHCnLUPnrL6aLSJy8pY/view)|
+|AnaPro01|[Análise de Protocolo - Byron e João Pedro](https://drive.google.com/file/d/1nc_fr8fjIHjKCae5Z9FAhq2Ghj4Ancox/view)|
+|ObservConta01|[Observação - Caio Cesar](https://drive.google.com/file/d/1Me_SRGn3tTHV-eifH3iqp5wrmL8TcaMt/view)|
+
+## 3. Resultados
 | ID | Descrição |
 |--|--|
 |RF19|O sistema deve ser capaz de realizar o cadastro de usuário|
