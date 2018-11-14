@@ -6,6 +6,7 @@
 |13/11/2018 | Miguel Alves | Adição dos SRs Servidor Usuário e Discord | 0.2.1|
 |13/11/2018 | Igor Veludo, João Mota | Adição dos SR Usuário Nitro | 0.2.2|
 |14/11/2018 | William Almeida e Igor Aragão | Adição do SR Suporte | 0.2.3|
+|14/11|2018 | Adição SD e SR Conversa Privada| 0.3 |
 |--|--|--|
 
 
@@ -18,3 +19,4 @@
 * [Servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Servidor)
 * [Conta](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Conta)
 * [Suporte](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar---Suporte)
+* [Conversa Privada](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Chamada-Privada)
