@@ -7,6 +7,7 @@
 | 13/11/2018 | João Pedro Mota | Adição UC10 até UC14 | 0.4 |
 | 13/11/2018 | William Almeida | Adição UC15 | 0.5 |
 | 13/11/2018 | Matheus Rodrigues | Adição UC16 e UC17 | 0.6 |
+| 13/11/2018 | Matheus Rodrigues | Adição UC18, UC19 e UC20 | 0.7 |
 
 # Especificação dos Casos de Uso
 
@@ -309,3 +310,35 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja alterar o seu avatar: <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica com o botão direito no perfil que deseja bloquear.</li><li> O Usuário clicar na opção “Bloquear”.</li><li> O Usuário confirma que deseja bloquear o perfil.</li></ol>|
 |**Fluxo de Exceção**| **[FE01]** Usuário não tem arquivo para submeter. <ol><li> O Usuário clica na opção "Configuração do usuário". </li><li> O Usuário clica na opção “Editar”, que está na área "Minha conta".</li><li> O Usuário clica na opção "Mudar avatar".</li><li> O usuário não tem arquivo para submeter, então retorna para o passo 1 do **[FP01]**.</li></ol>|
 |**Pós-condições**|O avatar é alterado.|
+
+## UC18 - Alterar idioma
+
+| | |
+| ------| ------|
+|**Descrição**| Este caso de uso permite ao usuário alterar o idioma do Discord. |
+|**Ator(es)**| Usuário.|
+|**Pré-condições**|Estar logado no Discord.|
+|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja alterar o idioma do Discord: <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica na opção “idioma”.</li><li> O Usuário seleciona um idioma.</li></ol>|
+|**Pós-condições**|O idioma é alterado.|
+
+## UC19 - Excluir conta	
+
+| | |
+| ------| ------|
+|**Descrição**| Este caso de uso permite ao usuário excluir sua conta do Discord. |
+|**Ator(es)**| Usuário.|
+|**Pré-condições**|Ter uma conta no Discord e não ser administrador de nenhum servidor.|
+|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja excluir sua conta no Discord: <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica na opção “Editar”.</li><li> O Usuário clica na opção "Excluir conta".</li><li> O usuário confirma a exclusão da conta.</li></ol>|
+|**Fluxo de excessão**| **[FE01]** O usuário cancela a ação <ol><li> O Usuário clica na opção "Configuração do usuário". </li><li> O Usuário clica na opção “Editar”.</li><li> O Usuário clica na opção "Excluir conta". </li><li> O usuário cancela a exclusão da conta.</li></ol>|
+|**Pós-condições**|A conta é excluida.|
+
+## UC20 - Excluir mensagem
+
+| | |
+| ------| ------|
+|**Descrição**| Este caso de uso permite ao usuário excluir mensagem no Discord. |
+|**Ator(es)**| Usuário.|
+|**Pré-condições**| Estar logado no Discord.|
+|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja excluir uma mensagem no Discord: <ol><li> O usuário abre o chat de texto.</li><li> O Usuário clica no ícone no canto superior direito da mensagem (três pontinhos). </li><li> O Usuário clica na opção "Excluir".</li><li> O usuário confirma a exclusão da mensagem.</li></ol>|
+|**Fluxo de excessão**| **[FE01]** O usuário cancela a ação <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica na opção “Editar”.</li><li> O Usuário clica na opção "Excluir conta". </li><li> O usuário cancela a exclusão da mensagem. </li></ol>|
+|**Pós-condições**|A mensagem é excluida.|
