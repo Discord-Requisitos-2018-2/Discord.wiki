@@ -32,7 +32,6 @@
   2.9.2 [Monetização](#292-monetização)<br>
   2.9.3 [Adicionar Amigos](#293-adicionar-amigos)<br>
 
-
 ## 1.Introdução
 
 RichPicture é um artefato usado para entender de forma visual o fluxo e a complexidade de uma situação. Geralmente usado na fase de pré-rastreabilidade para analisar problemas e expressar ideias.
