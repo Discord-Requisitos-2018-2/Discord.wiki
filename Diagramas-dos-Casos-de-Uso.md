@@ -14,5 +14,5 @@
 
 ## 2. Diagrama de Caso de Uso
 ### 2.1 Suporte
-[[Diagrama de Caso de Uso/diagrama-suporte.jpg]]
+![Suporte Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/diagrama-suporte.jpg)
 >Autor: William Almeida
