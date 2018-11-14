@@ -7,6 +7,7 @@
 | 13/11/2018 | Caio Oliveira | Adicionando storytelling | 0.4 |
 | 13/11/2018 | Matheus Rodrigues | Adicionando observação e introspecção | 0.5 |
 | 13/11/2018 | Matheus Rodrigues | Adicionando requisitos | 0.6 |
+| 13/11/2018 | William Almeida | Adicionando requisitos | 0.7 |
 
 
 ## Sumário
@@ -66,3 +67,5 @@ Os responsáveis pelo módulo se colocaram no lugar de um usuário no ambiente d
 |RF20|O sistema deve permitir ao usuário escolher se permite receber ou enviar mensagens de usuários não adicionados.|Observação participativa|
 |RF21|O sistema deve permitir ao usuário escolher pré-visualizar links|Observação participativa|
 |RF22|O sistema deve permitir ao usuário escolher converter automaticamente emoticons para emoji, nas mensagens|Observação participativa|
+|RF74|O sistema deve permitir ao usuário entrar em contato com a assistência do Discord|-|
+|RF75|O sistema deve permitir que o usuário tenha acesso às dúvidas recorrentes do aplicativo|-|
