@@ -4,12 +4,14 @@
 | 13/11/2018 | William Almeida | Criação do documento | 0.1 |
 | 13/11/2018 | William Almeida | Adição do Diagrama de Suporte | 0.2 |
 | 13/11/2018 | Igor Veludo | Adição do Diagrama de Conversar com Amigo | 0.3 |
+| 13/11/2018 | João Pedro Mota| Adição do Diagrama 2.3 e 2.4 | 0.4 |
 
 # Sumário
 1. [Introdução](#1introdução)  
 2. [Diagrama de Caso de Uso](#2-diagrama-de-caso-de-uso)  
   2.1 [Suporte](#21-suporte)<br>
   2.2 [Conversar com Amigo](#22-conversar-com-amigo)<br>
+  2.3 [Inicializar Jogos](#23-inicializar-jogos)<br>
 
 ## 1.Introdução
 
@@ -22,3 +24,7 @@
 ### 2.2 Conversar com Amigo
 ![Conversar com Amigo](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/conversarComAmigo.png)
 >Autor: Igor Veludo
+
+### 2.3 Inicializar jogos
+![Inicializar jogos](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/diagrama-inicializar-jogos.png)
+>Autor: João Pedro Mota
