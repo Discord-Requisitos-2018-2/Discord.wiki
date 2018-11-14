@@ -8,6 +8,7 @@
 | 13/11/2018 | William Almeida | Adição UC15 | 0.5 |
 | 13/11/2018 | Matheus Rodrigues | Adição UC16 e UC17 | 0.6 |
 | 13/11/2018 | Matheus Rodrigues | Adição UC18, UC19 e UC20 | 0.7 |
+|13/11/2018 | Miguel Alves | Adição dos UC21, UC22, UC23 e UC24 | 0.8|
 
 # Especificação dos Casos de Uso
 
@@ -342,3 +343,49 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja excluir uma mensagem no Discord: <ol><li> O usuário abre o chat de texto.</li><li> O Usuário clica no ícone no canto superior direito da mensagem (três pontinhos). </li><li> O Usuário clica na opção "Excluir".</li><li> O usuário confirma a exclusão da mensagem.</li></ol>|
 |**Fluxo de excessão**| **[FE01]** O usuário cancela a ação <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica na opção “Editar”.</li><li> O Usuário clica na opção "Excluir conta". </li><li> O usuário cancela a exclusão da mensagem. </li></ol>|
 |**Pós-condições**|A mensagem é excluida.|
+
+## UC21 - Excluir canal de texto
+|||
+|--|--|
+|**Descrição:**|Esse caso de uso permite ao usuário excluir um canal de texto do servidor do qual faz parte.|
+|**Ator(es):**| Usuário|
+|**Pré-Requisitos:**| Participar de um servidor; Ter as permissão para excluir canal de texto;|
+|**Fluxo Principal**| Usuário abre Discord.<br/>Usuário seleciona o servidor o qual deseja editar.<br/>Usuário clica com o botão direito sobre o canal de texto a ser excluído. [FA01]<br/>Usuário seleciona a opção “Excluir canal”.[FE01]<br/>Na confirmação, o usuário clica no botão “Excluir canal”.<br/>O sistema exclui o canal.|
+|**Fluxo Alternativo**|**FA01:**<br/>O usuário clica no ícone de “Editar canal”.<br/>O usuário seleciona a opção “Excluir canal”.<br/>Na confirmação, o usuário seleciona “Sim”.<br/>O sistema exclui o canal.|
+|**Fluxo de Exceção**|**FE01:**<br/>A opção excluir canal é mostrada a um usuário com permissão.<br/>O usuário seleciona “Excluir canal”.<br/>Um administrador retira a permissão do usuário durante esse processo.<br/>Na confirmação, o usuário seleciona “Excluir canal”.<br/>O canal de texto não é excluído.|
+|**Pós-condições:**|O canal de texto selecionado é excluído.|
+
+## UC22 - Deixar servidor
+|||
+|--|--|
+|**Descrição:**| Esse caso de uso permite ao usuário deixar um servidor do qual faça parte.|
+|**Ator(es):**| Usuário|
+|**Pré-Requisitos:**|Participar de um Servidor|
+|**Fluxo Principal:**|Usuário abre o Discord;<br/>O Usuário clica com o botão direito sobre o servidor do qual deseja sair. [FA01][FE01]<br/>Usuário seleciona a opção “Sair do servidor”.<br/>Na confirmação, o usuário clica no botão “Sair do servidor”.<br/>O usuário é excluído do servidor.|
+|**Fluxo Alternativo:**|**FA01:**<br/>O usuário clica no ícone do servidor desejado.<br/>O usuário clica no ícone de menu do servidor.<br/>O usuário seleciona a opção “Sair do servidor”.<br/>Na confirmação, o usuário seleciona “Sair do Servidor”.<br/>O usuário é excluído do servidor.|
+|**Fluxo de Exceção:**|**FE01:**<br/>A opção “Sair do servidor” é mostrada ao usuário.<br/>O usuário seleciona “Sair do servidor”.<br/>Outros membros deixam o servidor e o ator se torna o único membro ou o usuário torna-se o dono do Servidor.<br/>Na confirmação, o usuário seleciona “Sair do servidor”.<br/>O usuário não deixa o servidor.|
+|**Pós-Condições:**|O usuário deixa o servidor|
+
+## UC23 - Criar canal de voz
+|||
+|--|--|
+|**Descrição:**| Esse caso de uso permite ao usuário criar um canal de voz em um servidor do qual faça parte.|
+|**Ator(es):**| Usuário |
+|**Pré-Requisitos:**|Participar de um Servidor; Ter as permissões para criar canal de voz;
+|**Fluxo Principal:**|Usuário abre Discord.<br/>Usuário seleciona o servidor o qual deseja editar.<br/>Usuário clica com o botão direito sobre o espaço de canais [FA01]<br/>Usuário seleciona a opção “Criar canal”.[FE01]<br/>O usuário insere o nome e seleciona canal de voz<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
+|Fluxo Alternativo:|**FA01:**<br/>O usuário clica no ícone de menu do servidor.<br/>O usuário seleciona a opção “Criar canal”.<br/>O usuário insere o nome e seleciona canal de voz<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
+|**Fluxo de Exceção:**|**FE01:**<br/>A opção criar canal é mostrada a um usuário com permissão.<br/>O usuário seleciona “Criar canal”.<br/>Um administrador retira a permissão do usuário durante esse processo.<br/>Na confirmação, o usuário seleciona “Criar canal”.<br/>O canal de voz não é criado.|
+|**Pós-Condições:**|O canal de voz é criado.|
+
+## UC24 - Criar canal de texto
+|||
+|--|--|
+|**Descrição:**| Esse caso de uso permite ao usuário criar um canal de texto em um servidor do qual faça parte.|
+|**Ator(es):**| Usuário|
+|**Pré-Requisitos:**| Participar de um Servidor; Ter as permissões para criar canal de texto;|
+|**Fluxo Principal:**| Usuário abre Discord.<br/>Usuário seleciona o servidor o qual deseja editar.<br/>Usuário clica com o botão direito sobre o espaço de canais [FA01].<br/>Usuário seleciona a opção “Criar canal”.[FE01]<br/>O usuário insere o nome e seleciona canal de texto.<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
+|**Fluxo Alternativo:**|**FA01:**<br/>O usuário clica no ícone de menu do servidor.<br/>O usuário seleciona a opção “Criar canal”.<br/>O usuário insere o nome e seleciona canal de texto.<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
+|**Fluxo de Exceção:**|**FE01:**<br/>A opção criar canal é mostrada a um usuário com permissão.<br/>O usuário seleciona “Criar canal”.<br/>O usuário insere nome e escolhe canal de texto.<br/>Um administrador retira a permissão do usuário durante esse processo.<br/>Na confirmação, o usuário seleciona “Criar canal”.<br/>O canal de texto não é criado.|
+|**Pós-Condições:**|O canal de texto é criado.|
+
+
