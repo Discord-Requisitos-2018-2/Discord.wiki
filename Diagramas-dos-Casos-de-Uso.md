@@ -33,3 +33,10 @@
 ### 2.4 Atribuir Cargos
 ![Atribuir Cargos](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/atribuirCargos.png)
 >Autor: João Pedro Mota
+
+
+### 2.5 Discord Nitro
+![Discord Nitro](
+https://uploaddeimagens.com.br/images/001/726/086/full/Discord_Nitro.png?1542162795)
+>Autor: Caio Oliveira
+
