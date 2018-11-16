@@ -1,7 +1,7 @@
 ## Histórico de Versão
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
-| 04/10/2018 | Byron Kamal | Criação do documento e adição dos cenários: Adicionar amigo, Adicionar Bot, Criar Servidor, Interagir com Bot e Fazer Login| 0.1 |
+| 04/10/2018 | Byron Kamal | Criação do documento e adição dos cenários: Adicionar [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo), Adicionar Bot, Criar Servidor, Interagir com Bot e Fazer Login| 0.1 |
 | 29/10/2018 | Matheus Rodrigues | Adição dos cenários: alterar avatar e alterar idioma| 0.1.1 |
 | 09/11/2018 | Matheus Rodrigues | Adição dos cenários: Bloquear usuário, excluir conta e excluir mensagem| 0.1.2|
 | 09/11/2018 | Matheus Rodrigues | Ajustando estrutura do documento| 0.2 |
@@ -12,6 +12,7 @@
 | 12/11/2018 | William Almeida | Adição dos cenários: Ativar corretor ortográfico, Enviar Solicitação (Suporte), Pesquisar no Google, Recolher categoria e Adicionar reação| 0.2.5 |
 |13/11/2018| Miguel Alves | Adição dos cenários: Criar canal de texto, criar canal de voz, Deixar servidor, Excluir canal de texto, Silenciar Usuário| 0.2.6
 |13/11/2018| Caio Oliveira | Adição dos cenários: Adicionar método de pagamento, Alterar tema, Convidar para servidor, Enviar arquivo, Iniciar chamada  | 0.2.7
+|16/11/2018| Matheus Rodrigues | Linkando léxicos  | 0.3
 
 
 ## Sumário
@@ -69,11 +70,11 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 ## Adicionar amigo
 | | |
 | ------| ------|
-|**Objetivo**| Convidar outro usuário para ser seu amigo no Discord.|
+|**Objetivo**| Convidar outro usuário para ser seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) no Discord.|
 |**Contexto**|**Pré-condições**<br/> Ter acesso à internet<br/>Estar logado no Discord<br/><br/>**Pós-condições** <br/>Ter a solicitação de amizade aceita.
 |**Atores**| Usuário<br/>Recursos <br/>Conta no Discord<br/>Internet<br/>
 Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “Adicionar amigo”;<br/>Usuário vai até o campo de buscar usuário;<br/>Usuário digita o nome de usuário e a Tag do usuário para qual a solicitação será enviada;<br/>Usuário envia solicitação de amizade;<br/>Usuário aguarda a resposta da solicitação.
-|**Restrição**| Digitar corretamente os dados do amigo que será adicionado.
+|**Restrição**| Digitar corretamente os dados do [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) que será adicionado.
 |**Exceção**| <ul><li>Perda de conexão por parte do usuário ou do Discord.</li><li>Solicitação de amizade negada.</li></ul>|
 
 ## Adicionar Bot
@@ -165,12 +166,12 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Buscar amigos na lista de amigos.|
-|**Contexto**|Possuir amigos adicionados ao Discord.|
+|**Contexto**|Possuir [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) adicionados ao Discord.|
 |**Atores**| Usuário |
 |**Recursos**|Internet e Discord.|
-|**Episódios**| <li>Usuário entra no Discord.</li><li>Usuário clica no campo de pesquisar amigo.</li><li>Usuário acha o amigo procurado.</li>|
+|**Episódios**| <li>Usuário entra no Discord.</li><li>Usuário clica no campo de pesquisar [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li><li>Usuário acha o [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) procurado.</li>|
 |**Restrição**| - |
-|**Exceção**| Amigo deletou a conta.<br>Amigo o excluiu da sua lista de amigos.<br>Amigo bloqueado.<br>Queda da internet.|
+|**Exceção**| [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) deletou a conta.<br>[amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) o excluiu da sua lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).<br>[amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) bloqueado.<br>Queda da internet.|
 
 ## Bloquear usuário
 | | |
@@ -186,7 +187,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Ter acesso ao Discord e permanecer com os dados de usuário salvos.|
-|**Contexto**|Uma pessoa quer conversar com seus amigos enquanto joga online, então ela fará um cadastro no Discord|
+|**Contexto**|Uma pessoa quer conversar com seus [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) enquanto joga online, então ela fará um cadastro no Discord|
 |**Pré-condições**|<br/> Ter acesso à internet;<br/>Ter E-mail<br/><br/>
 |**Pós-condições**| <br/>Usuário agora possui um cadastro do Discord.
 |**Atores**| Usuário;<br/>Discord<br/>
@@ -240,7 +241,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Criar Servidor
 | | |
 | ------| ------|
-|**Objetivo**| Ter acesso ao chat e chamada de voz com amigos.|
+|**Objetivo**| Ter acesso ao chat e chamada de voz com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).|
 |**Contexto**|**Pré-condições**<br/> Ter acesso à internet<br/>Conta no Discord<br/><br/>**Pós-condições**<br/>Servidor criado.|
 |**Atores**| Usuário e Discord|
 |**Recursos**| Internet</br>Discord|
@@ -275,7 +276,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**|Estar utilizando o Discord.<br>Conexão com a internet.<br>A mensagem é enviada.|
 |**Atores**| Usuário |
 |**Recursos**|Internet e Discord.|
-|**Episódios**| <li>O usuário entra na tela inicial do Discord.</li><li>Usuário busca amigo na lista de amigos.</li><li>usuário clica no ícone do amigo e escreve mensagem.</li><li>usuário envia mensagem.</li>|
+|**Episódios**| <li>O usuário entra na tela inicial do Discord.</li><li>Usuário busca [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) na lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li><li>usuário clica no ícone do [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) e escreve mensagem.</li><li>usuário envia mensagem.</li>|
 |**Restrição**| - |
 |**Exceção**| <li>Queda da internet.</li><li>Usuário bloqueado.</li>|
 
@@ -286,7 +287,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**|**Pré-condições** <br/>Possuir um email válido; <br/> Preencher campos obrigatórios; <br/> **Pós-condições**<br/>Mensagem é enviada à equipe de suporte do Discord; <br/> Um mensagem é enviado ao email indicado; <br/> A equipe de suporte responde o email com o feedback da solicitação; ||
 |**Atores**| Usuário|
 |**Recursos**| Discord, Email|
-|**Episódios**|**Se o usuário está no site principal:** <br/> O usuário pressiona o botão de assistência; <br/> O usuário seleciona a opção “Ajuda e Assistência”; <br/> O usuário pressiona o botão “Enviar uma solicitação”; <br/> O usuário seleciona o motivo do contato com a equipe do Discord; <br/> O usuário preenche os campos necessários e envia a solicitação; <br/> **Se o usuário está na aplicação:** <br/> O usuário pressiona “Ajuda”; <br/> Na tela que é exibida o usuário pressiona o botão “Enviar uma solicitação”; <br/> Uma aba no browser padrão é aberta na parte de suporte do Discord; <br/> O usuário seleciona o motivo do contato com a equipe do Discord; <br/> O usuário preenche os campos necessários e envia a solicitação;|
+|**Episódios**|**Se o usuário está no site principal:** <br/> O usuário pressiona o botão de assistência; <br/> O usuário seleciona a opção “Ajuda e Assistência”; <br/> O usuário pressiona o botão “Enviar uma solicitação”; <br/> O usuário seleciona o motivo do contato com a equipe do Discord; <br/> O usuário preenche os campos necessários e envia a solicitação; <br/> **Se o usuário está na aplicação:** <br/> O usuário pressiona “Ajuda”; <br/> Na tela que é exibida o usuário pressiona o botão “Enviar uma solicitação”; <br/> Uma [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) no browser padrão é aberta na parte de suporte do Discord; <br/> O usuário seleciona o motivo do contato com a equipe do Discord; <br/> O usuário preenche os campos necessários e envia a solicitação;|
 |**Exceção**| Solicitação considerada inválida pela equipe do Discord;<br> Algum dos campos da solicitação é inválido;|
 
 ## Excluir canal de texto
@@ -378,11 +379,11 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Ir para Início
 | | |
 | ------| ------|
-|**Objetivo**| Redirecionar o usuário para a aba de Início.|
-|**Contexto**|**Pré-condições**<br/>Estar em outra aba que não seja a aba de Início.<br/><br/>**Pós-condições**<br/>Ser redirecionado para a aba de Início.|
+|**Objetivo**| Redirecionar o usuário para a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de Início.|
+|**Contexto**|**Pré-condições**<br/>Estar em outra [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) que não seja a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de Início.<br/><br/>**Pós-condições**<br/>Ser redirecionado para a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de Início.|
 |**Atores**| Usuário e Discord|
 |**Recursos**| Início, Discord|
-|**Episódios**|O usuário clica na aba Início.<br/>O usuário se encontra na aba Início.|
+|**Episódios**|O usuário clica na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) Início.<br/>O usuário se encontra na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) Início.|
 
 ## Marcar como lido
 | | |
@@ -411,7 +412,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**|**Pré-condições** <br/>Possuir ao menos uma mensagem em algum dos chats; <br/> Possuir conexão com o google; <br/> Selecionar um trecho de uma mensagem; <br/> **Pós-condições**<br/>O browser definido como padrão é aberto em uma página do google com o termo selecionado;||
 |**Atores**| Usuário|
 |**Recursos**| Discord, Google|
-|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um chat privado ou um chat de servidor;</li><li>O usuário seleciona um trecho em alguma mensagem;</li><li>Com o cursor em cima da mensagem selecionada o usuário clica com o botão direito e clica em “Pesquisa no Google”;</li><li>Uma aba é aberta no browser padrão contendo o trecho selecionado em uma pesquisa no Google;</li>|
+|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um chat privado ou um chat de servidor;</li><li>O usuário seleciona um trecho em alguma mensagem;</li><li>Com o cursor em cima da mensagem selecionada o usuário clica com o botão direito e clica em “Pesquisa no Google”;</li><li>Uma [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) é aberta no browser padrão contendo o trecho selecionado em uma pesquisa no Google;</li>|
 |**Exceção**| O usuário não possui conexão com o Google;<br>  O trecho selecionado não possui texto;|
 
 ## Recolher categoria:
@@ -463,7 +464,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**| **Pré-condições** <br/>Usuário possuir conta no discord;<br/>Usuário possuir contas de outros aplicativos que podem ser vinculados;<br/><br/>**Pós-condições**<br/>As contas do Discord e dos outros aplicativos estarem vinculadas.|
 |**Atores**| Usuário e Discord.|
 |**Recursos**|Conta do Discord, Conta de outros aplicativos e conexão com a internet.|
-|**Episódios**| <li>Usuário entra no Discord</li><li> Usuário abre as configurações do usuário.</li><li>Usuário vai em conexões.</li><li>Usuário seleciona o aplicativo no qual possui uma conta que deseja vincular </li><li>Usuário escolhe se quer sincronizar amigos ou mostrar a conta no perfil </li>|
+|**Episódios**| <li>Usuário entra no Discord</li><li> Usuário abre as configurações do usuário.</li><li>Usuário vai em conexões.</li><li>Usuário seleciona o aplicativo no qual possui uma conta que deseja vincular </li><li>Usuário escolhe se quer sincronizar [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou mostrar a conta no perfil </li>|
 |**Restrição**| Usuário não possuir outras contas.|
 |**Exceção**| Usuário esquecer o login e senha das outras contas para vincular.|
 

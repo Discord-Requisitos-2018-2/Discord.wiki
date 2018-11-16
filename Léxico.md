@@ -6,16 +6,21 @@
 |08/11/2018| Matheus Rodrigues | Adicionando léxicos: Cargo, Mensagem direta|0.4|
 |12/11/2018| Caio César Beleza | Adicionando léxicos: Cadastrar, Logar, encerrar sessão, mudar status, ficar disponível, não perturbar, invisível, ausente, sair de um servidor, baixar Discord|0.5|
 |12/11/2018| Igor Veludo | Adicionando léxicos: Fixar, Compartilhar arquivos, Mencionar, Buscar amigos, Editar canal, Idioma, Nota, Ícone|0.6|
-|13/11/2018| William Almeida | Adicionando léxicos: Ajuda, Reação, Central de ajuda, Copiar mensagem, Pesquisar no Google, Excluir mensagem, Recolher categoria, Corretor ortográfico, Categoria e Ocultar canais silenciados|0.7|
+|13/11/2018| William Almeida | Adicionando léxicos: [Ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) , Reação, Central de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) , Copiar mensagem, Pesquisar no Google, Excluir mensagem, Recolher categoria, Corretor ortográfico, Categoria e Ocultar canais silenciados|0.7|
 |13/11/2018 | João Pedro Mota | Adicionando léxicos: Inicializador rápido,  Jogos integrados, Menções, Informações da conexão, Offline, Desfazer amizade, Modo Steamer, Sobreposição, Contas Sincronizadas | 0.8 |
 |13/11/2018 | Miguel Alves | Adição dos léxicos: Apelido, Auditoria, Bot, Chat, Lista de membros, Membros, Notificação, Permissão, Pesquisar mensagem, Servidor| 0.9|
 |13/11/2018 | Caio Oliveira | Adição dos léxicos: Atividade, Convidar pessoas, Desativar áudio, Desativar conta, Desativar microfone, Desbloquear, Editar perfil, Excluir conta, Lista de amigos, Registro de operações  | 0.9.1|
 |13/11/2018 | Igor Aragão | Adição dos léxicos: Início, Atalho do teclado, Aba, Adicionar atalho, Mensagem, Mensagem lida, Mensagem não lida, Aparência |0.9.2|
+|16/11/2018| Matheus Rodrigues | Linkando léxicos  | 1.0
+
 
 
 
 ## Sumário
-1. [Léxicos](#léxicos)
+1. introdução
+2. [Léxicos](#léxicos)
+
+## Introdução
 
 ## Léxicos
 * [Aba](#aba)
@@ -118,14 +123,14 @@
 |**Noção**| O usuário atribui ações que serão realizadas ao apertar determinado conjunto de teclas |
 |**Impacto**|<li>O usuário utiliza um atalho do teclado para realizar uma ação.</li><li>O usuário poupa tempo ao utilizar o atalho do teclado.</li>|
 
-## Ajuda
+## Ajuda 
 |         |        |
 | ------- | ------ |
 |**Nome**| **Ajuda**|
 |**Classificação**| Objeto |
 |**Sinônimo**| Suporte, contato |
-|**Noção**| Lista com tópicos recorrentes de ajuda sobre o Discord;|
-|**Impacto**|<li>O usuário visualiza os problemas mais comuns;</li><li>O usuário é redirecionado até o tópico da Central de Ajuda do Discord;</li><li>O usuário envia uma solicitação de ajuda para o Discord.</li>|
+|**Noção**| Lista com tópicos recorrentes de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda)  sobre o Discord;|
+|**Impacto**|<li>O usuário visualiza os problemas mais comuns;</li><li>O usuário é redirecionado até o tópico da Central de [Ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda)  do Discord;</li><li>O usuário envia uma solicitação de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda)  para o Discord.</li>|
 
 ## Amigo
 |         |        |
@@ -134,7 +139,7 @@
 |**Classificação**|Sujeito|
 |**Sinônimo**| Amigos|
 |**Noção**| Usuário que pode ser adicionado por outro usuário.|
-|**Impacto**|<li>Usuário adiciona amigo;</li><li>Usuário conversa com amigo por mensagem de texto;</li><li>Usuário conversa com amigo por chamada de voz;</li><li>Usuário faz chamada de vídeo com amigo;</li><li>Usuário adiciona amigo ao servidor;</li><li>Usuário bloqueia ou exclui amigo;</li><li>Usuário ver perfil de amigo;</li><li>Usuário pode escrever nota sobre amigo.</li>|
+|**Impacto**|<li>Usuário adiciona [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário conversa com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) por mensagem de texto;</li><li>Usuário conversa com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) por chamada de voz;</li><li>Usuário faz chamada de vídeo com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário adiciona [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ao servidor;</li><li>Usuário bloqueia ou exclui [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário ver perfil de [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário pode escrever nota sobre [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li>|
 
 ## Aparência
 |         |        |
@@ -169,7 +174,7 @@
 |**Nome**| **Atividade** |
 |**Classificação**| Objeto |
 |**Sinônimo**| Feed, Atividades recentes |
-|**Noção**| Usuário vê notícias e atividades dos amigos| 
+|**Noção**| Usuário vê notícias e atividades dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)| 
 |**Impacto**| <li>Usuário pode acompanhar notícias dos jogos</li>|
 
 ## Auditoria
@@ -232,8 +237,8 @@
 |**Nome**| **Buscar amigos**|
 |**Classificação**| Verbo |
 |**Sinônimo**| - |
-|**Noção**| Usuário pode pesquisar um amigo na sua lista de amigos.|
-|**Impacto**|<li>Usuário pode pesquisar amigo pela sua tag.</li><li>Usuário pode pesquisar amigo pelo seu nome.</li>|
+|**Noção**| Usuário pode pesquisar um [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) na sua lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).|
+|**Impacto**|<li>Usuário pode pesquisar [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) pela sua tag.</li><li>Usuário pode pesquisar [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) pelo seu nome.</li>|
 
 ## Cadastrar
 |         |        |
@@ -289,10 +294,10 @@
 |**Noção**| Área onde os canais de texto e voz são divididos e listados. |
 |**Impacto**| <li>O usuário visualiza a lista de categorias de um servidor;</li><li>Em uma categoria os canais pertencentes a ela são listados abaixo da mesma;</li><li>O usuário pode editar as categorias.</li><li>O usuário pode escolher as permissões das categorias.</li>|
 
-## Central de ajuda
+## Central de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) 
 |         |        |
 | ------- | ------ |
-|**Nome**|**Central de ajuda**|
+|**Nome**|**Central de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) **|
 |**Classificação**|Objeto|
 |**Sinônimo**| FAQ, central de suporte, solução de problemas|
 |**Noção**| Área no Discord dedicada a auxiliar o usuário com problemas de usabilidade.|
@@ -350,7 +355,7 @@
 |**Classificação**| Estado |
 |**Sinônimo**| Contas conectadas, contas linkadas|
 |**Noção**| Estado de contas de outros aplicativos conectados ao Discord |
-|**Impacto**|<li>Usuário sincroniza suas outras contas com o Discord;</li><li>Usuário sincroniza a lista de amigos de outras contas.</li>|
+|**Impacto**|<li>Usuário sincroniza suas outras contas com o Discord;</li><li>Usuário sincroniza a lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) de outras contas.</li>|
 
 ## Convidar pessoas
 |         |        |
@@ -395,7 +400,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| Inativar conta |
 |**Noção**| Usuário pode desativar conta temporariamente |
-|**Impacto**| <li>Amigos não podem interagir com usuário</li>|
+|**Impacto**| <li>[amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) não podem interagir com usuário</li>|
 
 ## Desativar microfone 
 |         |        |
@@ -420,9 +425,9 @@
 | ------- | ------ |
 |**Nome**|**Desfazer amizade**|
 |**Classificação**| Verbo |
-|**Sinônimo**| Excluir amigo |
+|**Sinônimo**| Excluir [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) |
 |**Noção**| Ato do usuário de retirar outro usuário da lista de amigos.|
-|**Impacto**|<li>Usuário desfaz amizade com outro amigo;</li><li>Usuário sem amizade não pode visualizar status do outro.</li>|
+|**Impacto**|<li>Usuário desfaz amizade com outro [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário sem amizade não pode visualizar status do outro.</li>|
 
 ## Editar canal
 |         |        |
@@ -511,7 +516,7 @@
 |**Nome**|**Informações da conexão**|
 |**Classificação**| Objeto |
 |**Sinônimo**| Conexão RTC, ping, latência  |
-|**Noção**| Aba que indica o status da conexão com o servidor|
+|**Noção**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) que indica o status da conexão com o servidor|
 |**Impacto**|<li>Usuário consulta suas informações da conexão.</li>|
 
 ## Inicializador rápido
@@ -520,7 +525,7 @@
 |**Nome**|**Inicializador rápido**|
 |**Classificação**| Objeto |
 |**Sinônimo**| - |
-|**Noção**| Aba que contém o atalho para os jogos integrados ao Discord.|
+|**Noção**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) que contém o atalho para os jogos integrados ao Discord.|
 |**Impacto**|<li>Usuário visualiza jogos integrados;</li><li>Usuário inicia jogos integrados;</li>|
 
 ## Início
@@ -528,9 +533,9 @@
 | ------- | ------ |
 |**Nome**|**Início**|
 |**Classificação**| Objeto |
-|**Sinônimo**| Aba de início, começo, primeira tela, tela inicial |
+|**Sinônimo**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de início, começo, primeira tela, tela inicial |
 |**Noção**| A tela que aparece assim que o usuário entra no Discord|
-|**Impacto**|<li>O usuário pode visualizar a quantidade de amigos online.</li><li>O usuário visualiza a atividade recente.</li><li>O usuário visualiza a lista de mensagens diretas</li>|
+|**Impacto**|<li>O usuário pode visualizar a quantidade de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) online.</li><li>O usuário visualiza a atividade recente.</li><li>O usuário visualiza a lista de mensagens diretas</li>|
 
 ## Invisível
 |         |        |
@@ -548,16 +553,16 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Jogos, jogo, jogo integrado, jogo sincronizado, jogos sincronizados, jogo vinculado |
 |**Noção**| Qualquer jogo na máquina que seja reconhecido pelo Discord.|
-|**Impacto**|<li>Usuário inicia um jogo integrado pelo Inicializador rápido;</li><li>Usuário visualiza atividade dos amigos nos jogos;</li><li>Usuário recebe novidades sobre os jogos na aba de atividades.</li>|
+|**Impacto**|<li>Usuário inicia um jogo integrado pelo Inicializador rápido;</li><li>Usuário visualiza atividade dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) nos jogos;</li><li>Usuário recebe novidades sobre os jogos na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de atividades.</li>|
 
 ## Lista de amigos 	
 |         |        |
 | ------- | ------ |
 |**Nome**| **Lista de amigos** |
 |**Classificação**| Objeto |
-|**Sinônimo**| Relação de amigos |
+|**Sinônimo**| Relação de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) |
 |**Noção**| Pode mudar informações no perfil do usuário |
-|**Impacto**| <li>Usuário pode ver amigos online</li><li>Usuário pode ver servidores em comum com amigos</li><li>Usuário pode iniciar chamada de voz com amigo</li><li>Iniciar chamada de vídeo com amigo</li><li>Usuário pode desfazer amizade com usuários</li>|
+|**Impacto**| <li>Usuário pode ver [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) online</li><li>Usuário pode ver servidores em comum com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário pode iniciar chamada de voz com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Iniciar chamada de vídeo com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário pode desfazer amizade com usuários</li>|
 
 ## Lista de membros
 |         |        |
@@ -600,7 +605,7 @@
 | ------- | ------ |
 |**Nome**|**Menções**|
 |**Classificação**| Objeto |
-|**Sinônimo**| Aba de menções, menção |
+|**Sinônimo**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de menções, menção |
 |**Noção**| Lista contendo todas as menções do usuário.|
 |**Impacto**|<li>Usuário visualiza todas as menções a partir da mais recente;</li><li>Usuário pode visualizar menções em servidores específicos;</li><li>Usuário vai até onde foi mencionado no chat.</li>|
 
@@ -682,7 +687,7 @@
 |**Nome**| **Nota**|
 |**Classificação**| Objeto |
 |**Sinônimo**| - |
-|**Noção**| Usuário adiciona uma nota a um amigo.|
+|**Noção**| Usuário adiciona uma nota a um [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).|
 |**Impacto**|<li>Usuário atribui nota a um usuário.</li><li>O usuário edita nota atribuída.</li><li>Apenas uma nota é atribuída a um usuário.</li>|
 
 ## Notificação
@@ -791,7 +796,7 @@
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Server|
 |**Noção:**| É o local destinado à interação em grupo e construção da comunidade; Elemento maior de comunicação do Discord; Possui canal(is) de texto e canal(is) de voz;|
-|**Impacto:**|<li>O usuário envia mensagem em um canal de texto pertencente ao servidor;</li><li>O usuário convida amigos para um servidor;</li><li>O usuário pode adicionar bots ao servidor;</li><li>O usuário pode interagir com os bots dentro do servidor;</li><li>O administrador do servidor pode definir cargos e permissões;</li>|
+|**Impacto:**|<li>O usuário envia mensagem em um canal de texto pertencente ao servidor;</li><li>O usuário convida [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) para um servidor;</li><li>O usuário pode adicionar bots ao servidor;</li><li>O usuário pode interagir com os bots dentro do servidor;</li><li>O administrador do servidor pode definir cargos e permissões;</li>|
 
 ## Sobreposição
 |         |        |
@@ -809,7 +814,7 @@
 |**Classificação**| Objeto|
 |**Sinônimo**| Tags|
 |**Noção**| Sequência de números para melhor identificação do usuário.|
-|**Impacto**| <li>Usuário Nitro pode escolher sua tag.</li><li>O usuário adiciona um amigo: Nome de usuário + tag</li><li>O usuário possui: Nome de usuário+tag.</li>|
+|**Impacto**| <li>Usuário Nitro pode escolher sua tag.</li><li>O usuário adiciona um [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo): Nome de usuário + tag</li><li>O usuário possui: Nome de usuário+tag.</li>|
 
 ## Usuário
 |         |        |
@@ -818,7 +823,7 @@
 |**Classificação**:| Sujeito|
 |**Sinônimo**| Usuários, gamer, gamers |
 |**Noção**| Possui conta e acessa o Discord para utilizar serviços como chamada de voz, chamada de vídeo e chat e alterar dados.|
-|**Impacto**| <li>O usuário utiliza os serviços (chamada de vídeo, chamada de voz e chat).</li><li>O usuário cria servidores.</li><li>O usuário compartilha tela.</li><li>O usuário adiciona e exclui amigo.</li><li>O usuário pode alterar seus dados pessoais.</li>|
+|**Impacto**| <li>O usuário utiliza os serviços (chamada de vídeo, chamada de voz e chat).</li><li>O usuário cria servidores.</li><li>O usuário compartilha tela.</li><li>O usuário adiciona e exclui [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li><li>O usuário pode alterar seus dados pessoais.</li>|
 
 ## Usuário Nitro
 |         |        |

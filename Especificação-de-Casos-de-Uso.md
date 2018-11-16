@@ -9,6 +9,7 @@
 | 13/11/2018 | Matheus Rodrigues | Adição UC16 e UC17 | 0.6 |
 | 13/11/2018 | Matheus Rodrigues | Adição UC18, UC19 e UC20 | 0.7 |
 |13/11/2018 | Miguel Alves | Adição dos UC21, UC22, UC23 e UC24 | 0.8|
+|16/11/2018| Matheus Rodrigues | Linkando léxicos  | 0.9
 
 # Especificação dos Casos de Uso
 
@@ -140,35 +141,35 @@ Senha|De 6 até 218 caracteres|Sim|
 
 
 ## UC05- Buscar Amigos
-**Descrição:** Buscar amigos na lista de amigos.
+**Descrição:** Buscar amigos na lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).
 **Ator(es):** Usuário
-**Pré-Requisitos:** Possuir amigos adicionados ao Discord.
+**Pré-Requisitos:** Possuir [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) adicionados ao Discord.
 **Fluxo Principal**
 1.Usuário entra no Discord.
-2.Usuário clica no campo de pesquisar amigo.
+2.Usuário clica no campo de pesquisar [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).
 3.A pesquisa retorna o usuário pesquisado. 	
 
 **Fluxo Alternativo**
 **FA01:** 
-1. Procurar amigos pelo campo de pesquisar usuários
+1. Procurar [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) pelo campo de pesquisar usuários
 2. Usuário clica no campo de pesquisa de usuários.
-3. Usuário procura seu amigo pelo campo de usuários.
+3. Usuário procura seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) pelo campo de usuários.
 
 **Fluxo de Exceção**<br/>
 **FE01:** Usuário Bloqueado
 1. Usuário clica no campo de pesquisa de usuários.
-2. Usuário digita o nome do seu amigo.
+2. Usuário digita o nome do seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).
 3. Nenhum resultado da pesquisa é retornado.
 
 **FE02:** Usuário Excluído
-1. Usuário digita o nome do amigo excluído no campo de pesquisa de amigos
+1. Usuário digita o nome do [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) excluído no campo de pesquisa de amigos
 2. Nenhum resultado é retornado.
 
 **FE03:** Usuário Deletou a Conta
-1. Usuário digita o nome do amigo no campo de pesquisa de amigos
+1. Usuário digita o nome do [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) no campo de pesquisa de amigos
 2. Nenhum resultado é retornado. 	
 
-**Pós-condições:** Amigo encontrado na busca.
+**Pós-condições:** [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) encontrado na busca.
 
 ## UC06 -  Convidar para servidor
 ||  |
@@ -176,9 +177,9 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Descrição**  | Esse caso permite o usuário convidar algum usuário para participar de um servidor. |
 |**Ator(es)**  | Usuário. |
 |**Pré-Requisito**  |<ul> <li>Estar logado no discord</li> <li>Ter permissão</li></ul>  |
-|**Fluxo Principal**  | <ol><li>Usuário entra no servidor.</li><li>Usuário abre aba opções do servidor.</li><li>Usuário</li><li>Usuário envia link para quem deseja convidar.</li></ol>|
-|**Fluxo Alternativo**  | **FA01**  <ol><li>Usuário vai na lista de amigos</li><li>Clica em qual amigo deseja convidar para servidor</li><li>Escolhe qual para servidor deseja convidar </li></ol> **FA02** <ol><li>Usuário entra no servidor</li><li>Usuário entra na opção de convite instantâneo</li><li>Usuário envia link para quem deseja convidar.</li></ol>|
-|**Fluxo Exceção**  | **FE01 - Usuário perde permissão de enviar convites** <ol><li>Usuário abre na aba de opção de servidor</li><li>Usuário não possui mais a opção de convidar usuários </li></ol>|
+|**Fluxo Principal**  | <ol><li>Usuário entra no servidor.</li><li>Usuário abre [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) opções do servidor.</li><li>Usuário</li><li>Usuário envia link para quem deseja convidar.</li></ol>|
+|**Fluxo Alternativo**  | **FA01**  <ol><li>Usuário vai na lista de amigos</li><li>Clica em qual [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) deseja convidar para servidor</li><li>Escolhe qual para servidor deseja convidar </li></ol> **FA02** <ol><li>Usuário entra no servidor</li><li>Usuário entra na opção de convite instantâneo</li><li>Usuário envia link para quem deseja convidar.</li></ol>|
+|**Fluxo Exceção**  | **FE01 - Usuário perde permissão de enviar convites** <ol><li>Usuário abre na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de opção de servidor</li><li>Usuário não possui mais a opção de convidar usuários </li></ol>|
 |**Pós-Condições**  | Usuário que recebeu convite pode acessar servidor. 
 
 
@@ -186,7 +187,7 @@ Senha|De 6 até 218 caracteres|Sim|
 
 | | |
 | ---- | ---- |
-| **Descrição** | Esse caso permite que o usário envie para um amigo ou servidor um arquivo.  |
+| **Descrição** | Esse caso permite que o usário envie para um [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou servidor um arquivo.  |
 | **Ator(es)** | Usuário |
 | **Pré-Requisitos** | <ul><li>Estar logado no discord</li><li>Possuir arquivos que deseja enviar</li></ul> |
 | **Fluxo Principal** | <ol><li>O usuário entra no chat privado/servidor que deseja enviar o arquivo</li><li>Clica no botão de enviar arquivos na barra de mensagem.</li><li>Escolhe o arquivo que deseja enviar</li><li>Adiciona um comentário ao arquivo</li><li>Clica no botão enviar</li></ol>|
@@ -201,7 +202,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Descrição**  | Nesse caso o usuário pode adicionar métodos de pagamento para fazer compras dentro do discord |
 |**Ator(res)**  | <ul><li>Usuário</li> <li>Sistema</li></ul>|
 |**Pré-Requisito**  | <ul><li>Estar logado no discord</li><li>Possuir método de pagamento válido</li></ul> |
-|**Fluxo Principal**  | <ol><li>Usuário abre aba de configurações</li><li>Usuário abre secção de "billing"</li><li>Usuário clica em adicionar pagamento</li><li>Escolhe entre cartão de crédito ou paypal</li><ol> **Fluxo do Cartão**<li>Usuário digita informações do cartão</li><li>Usuário digita informações do endereço de cobrança</li></ol><ol>**Fluxo do Paypal**<li>Discord abre página do paypal</li><li>Usuário autoriza o uso do Discord no paypal </li></ol></ol> |
+|**Fluxo Principal**  | <ol><li>Usuário abre [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de configurações</li><li>Usuário abre secção de "billing"</li><li>Usuário clica em adicionar pagamento</li><li>Escolhe entre cartão de crédito ou paypal</li><ol> **Fluxo do Cartão**<li>Usuário digita informações do cartão</li><li>Usuário digita informações do endereço de cobrança</li></ol><ol>**Fluxo do Paypal**<li>Discord abre página do paypal</li><li>Usuário autoriza o uso do Discord no paypal </li></ol></ol> |
 |**Fluxo Alternativo**  | - |
 |**Fluxo de Exceção**  | **FE01 - Informações do cartão incorretas** <ol><li>Usuário digita informação do cartão incorreta</li><li>Discord informa que informação está incorreta e não deixa prosseguir</li></ol> |
 |**Pós-condições**  | Usuário possui método de pagamento para efetuar ccompras dentro do Discord |
@@ -212,10 +213,10 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Descrição**  | Nesse caso o usuário incia chamada |
 |**Ator(res)**  | Usuário |
 |**Pré-Requisito**  | Estar logado no discord |
-|**Fluxo Principal**  | <ol><li>Usuário abre lista de amigos</li><li>Usuário abre conversa com amigo que deseja inciar uma chamada</li><li>Usuário escolhe entre chamada de vídeo/áudio</li><li>Clica no botão  para iniciar o tipo de chamada escolhido</li></ol> |
-|**Fluxo Alternativo**  | **FA01** <ol><li>Usuário abre lista de amigo</li><li>Usuário clica com botão direito no amigo em que deseja inciar chamada</li><li>Usuário clica na opção iniciar chamada</li></ol> |
-|**Fluxo de Exceção**  | **FE01 - Usuário bloqueado** <ol><li>Usuário tenta iniciar chamada com amigo</li><li>Discord abre um mensagem de erro</li><li>Usuário volta à lista de amigos</li></ol>|
-|**Pós-condições**  | Usuário está dentro da chamada com amigo que iniciou a chamada |
+|**Fluxo Principal**  | <ol><li>Usuário abre lista de amigos</li><li>Usuário abre conversa com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) que deseja inciar uma chamada</li><li>Usuário escolhe entre chamada de vídeo/áudio</li><li>Clica no botão  para iniciar o tipo de chamada escolhido</li></ol> |
+|**Fluxo Alternativo**  | **FA01** <ol><li>Usuário abre lista de [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário clica com botão direito no [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) em que deseja inciar chamada</li><li>Usuário clica na opção iniciar chamada</li></ol> |
+|**Fluxo de Exceção**  | **FE01 - Usuário bloqueado** <ol><li>Usuário tenta iniciar chamada com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Discord abre um mensagem de erro</li><li>Usuário volta à lista de amigos</li></ol>|
+|**Pós-condições**  | Usuário está dentro da chamada com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) que iniciou a chamada |
 
 ### UC10 - Inicializar jogos
 
@@ -225,8 +226,8 @@ Senha|De 6 até 218 caracteres|Sim|
 | **Ator(es)**  |  Usuário e Discord  |
 | **Pré-Requisitos** |Possuir o Discord instalado na máquina, possuir jogos integrados ao Discord na máquina e estar conectado ao Discord |
 | **Fluxo Principal** |Usuário clica em Início<br/>Usuário entra em atividade<br/>Usuário clica em Jogar ao lado do ícone do jogo escolhido no inicializador rápido<br/>O Discord abre o jogo |
-| **Fluxo Alternativo** |Usuário clica em Início<br/>Usuário clica em atividade<br/>Usuário visualiza atividade dos amigos ou notícia relacionada<br/>Usuário inicia o jogo pela foto na atividade ou notícia<br/>O discord abre o jogo<br/> |
-| **Fluxo de Exceção** | **FE01:** <br/>Usuário não possui o jogo instalado<br/>Usuário clica em Início<br/>Usuário clica em atividade<br/>Usuário visualiza atividade dos amigos ou notícia relacionada<br/>Usuário tenta clicar para jogar<br/>O Discord mostra a mensagem que o jogo não foi detectado<br/> |
+| **Fluxo Alternativo** |Usuário clica em Início<br/>Usuário clica em atividade<br/>Usuário visualiza atividade dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou notícia relacionada<br/>Usuário inicia o jogo pela foto na atividade ou notícia<br/>O discord abre o jogo<br/> |
+| **Fluxo de Exceção** | **FE01:** <br/>Usuário não possui o jogo instalado<br/>Usuário clica em Início<br/>Usuário clica em atividade<br/>Usuário visualiza atividade dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou notícia relacionada<br/>Usuário tenta clicar para jogar<br/>O Discord mostra a mensagem que o jogo não foi detectado<br/> |
 | **Pós-condições** | O jogo escolhido é inicializado |
 
 ### UC11 - Utilizar o Modo Streamer
@@ -249,8 +250,8 @@ Senha|De 6 até 218 caracteres|Sim|
 | **Descrição** | Usuário sincronizar suas contas de outros aplicativos, obtendo sugestões de amizade baseados nisso|
 | **Ator(es)**  | Usuário |
 | **Pré-Requisitos** |Possuir conta do Discord e conta de outros aplicativos|
-| **Fluxo Principal** |Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em conexões<br/>Usuário deixa a opção de detectar automaticamente contas de outras plataformas no computador.<br/>Discord adiciona automaticamente as contas abertas em jogos enquanto o Discord estava ativo <br/>Usuário escolhe se quer sincronizar amigos ou mostrar a conta no perfil<br/> |
-| **Fluxo Alternativo** | Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em conexões<br/>Usuário seleciona o aplicativo no qual possui uma conta que deseja vincular<br/>Usuário loga na conta que deseja vincular<br/>Usuário escolhe se quer sincronizar amigos ou mostrar a conta no perfil<br/>  |
+| **Fluxo Principal** |Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em conexões<br/>Usuário deixa a opção de detectar automaticamente contas de outras plataformas no computador.<br/>Discord adiciona automaticamente as contas abertas em jogos enquanto o Discord estava ativo <br/>Usuário escolhe se quer sincronizar [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou mostrar a conta no perfil<br/> |
+| **Fluxo Alternativo** | Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em conexões<br/>Usuário seleciona o aplicativo no qual possui uma conta que deseja vincular<br/>Usuário loga na conta que deseja vincular<br/>Usuário escolhe se quer sincronizar [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou mostrar a conta no perfil<br/>  |
 | **Fluxo de Exceção** | **FE01:** <br/>Discord não consegue detectar os jogos automaticamente<br/>Discord não consegue sincronizar as contas automaticamente<br/>**FE02:** <br/>Usuário esquece Login e/ou senha da conta desejada  |
 | **Pós-condições** | Contas estarem sincronizadas|
 
@@ -261,7 +262,7 @@ Senha|De 6 até 218 caracteres|Sim|
 | **Descrição** | ativar sobreposição do chat do discord em relação aos jogos para facilitar na comunicação |
 | **Ator(es)**  | Usuário |
 | **Pré-Requisitos** |Estar conectado ao discord, estar em um chat de voz e estar jogando algum jogo vinculado |
-| **Fluxo Principal** | Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em sobreposição<br/>Usuário seleciona ativa sobreposição<br/>Usuário entra em um chat de voz com amigos<br/>Usuário inicia um jogo vinculado<br/>Discord se sobrepõe ao jogo<br/> |
+| **Fluxo Principal** | Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em sobreposição<br/>Usuário seleciona ativa sobreposição<br/>Usuário entra em um chat de voz com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)<br/>Usuário inicia um jogo vinculado<br/>Discord se sobrepõe ao jogo<br/> |
 | **Fluxo Alternativo** | |
 | **Fluxo de Exceção** | Discord não detecta o jogo como um vinculado<br/>Discord não realiza a sobreposição |
 | **Pós-condições** | Sobreposição ativa sob o jogo durante a jogatina |
@@ -281,10 +282,10 @@ Senha|De 6 até 218 caracteres|Sim|
 ## UC15 - Consultar suporte
 |   |   |
 |---|---|
-|**Descrição:**| Encontrar ajuda em questões relacionadas ao Discord|
+|**Descrição:**| Encontrar [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda)  em questões relacionadas ao Discord|
 |**Ator(es):**|<li> Usuário<li> Atendende do Discord|
 | **Pré-Requisitos:** | Acesso à plataforma discord.gg |
-| **Fluxo Principal**| **[FP01]**<ol><li>O usuário acessa a plataforma discord.gg<li>O usuário acessa a aba de assistência.<li>O usuário seleciona a categoria “Ajuda e assistência”<li>O usuário escolhe o tema no qual ele procura ajuda<li>O usuário seleciona algum tópico dentro do tema <li>O Discord lista solução para o tópico **[FA01]** </li></ol> |
+| **Fluxo Principal**| **[FP01]**<ol><li>O usuário acessa a plataforma discord.gg<li>O usuário acessa a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de assistência.<li>O usuário seleciona a categoria “[Ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda)  e assistência”<li>O usuário escolhe o tema no qual ele procura [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) <li>O usuário seleciona algum tópico dentro do tema <li>O Discord lista solução para o tópico **[FA01]** </li></ol> |
 |**Fluxo Alternativo** | **[FA01]** - O usuário não encontra solução nos problemas recorrents<ol><li>Os tópicos não atendem o usuário<li>O usuário acessa a opção “Enviar solicitação”<li>O usuário seleciona o motivo do contato.<li>O Discord dispõe os campos de email, descrição do problema, assunto e campo para anexos.<li>O usuário seleciona a plataforma em que teve o problema.<li>O usuário preenche o captcha.<li>O usuário seleciona o botão de enviar.<li>O Discord envia um email informando o recebimento do pedido.</li></ol>
 |**Fluxo de Exceção**|**[FE01]** - Dado obrigatório não inserido.<ol><li>O Discord disponibiliza os campos da solicitação.<li>O Discord destaca os itens obrigatórios.<li>O usuário deixa de preencher um dos campos obrigatórios.<li> O usuário envia a solicitação.<li>O Discord identifica os campos vazios.<li> O Discord retorna para a etapa 4 do **[FA01]**</li></ol>**[FE02]** - Email inválido <ol><li>O Discord disponibiliza os campos da solicitação.<li>O usuário preenche os campos.<li>O usuário preenche o email com o formato incorreto.<li>O usuário envia a solicitação.<li>O Discord identifica que a formatação do email é inválida.<li>O Discord retorna para a etapa 4 do **[FA01]**</li></ol>|
 |**Pós-condições:**| O usuário é esclarecido sobre seu problema.
@@ -295,7 +296,7 @@ Senha|De 6 até 218 caracteres|Sim|
 | ------| ------|
 |**Descrição**| Este caso de uso permite ao usuário bloquear outro usuário no Discord. |
 |**Ator(es)**| Usuário.|
-|**Pré-condições**|Estar logado no Discord, ter o usuário que será bloqueado, como amigo ou estar no mesmo servidor.|
+|**Pré-condições**|Estar logado no Discord, ter o usuário que será bloqueado, como [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou estar no mesmo servidor.|
 |**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja bloquear um outro usuário: <ol><li> O usuário clica em um servidor.</li><li>O Usuário clica com o botão direito no perfil que deseja bloquear.</li><li> O Usuário clicar na opção “Bloquear”.</li><li> O Usuário confirma que deseja bloquear o perfil.</li></ol>|
 |**Fluxo alternativo**| **[FA01]** Bloquear pelo Direct <ol><li> O usuário abre as mensagens diretas.</li><li> O Usuário clica com o botão direito no perfil que deseja bloquear.</li><li> O Usuário clicar na opção “Bloquear”.</li><li> O Usuário confirma que deseja bloquear o perfil.</li></ol>|
 |**Fluxo de Exceção**| **[FE01]** Verificação de conexão à internet <br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário bloqueie outro usuário|
