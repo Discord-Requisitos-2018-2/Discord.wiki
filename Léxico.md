@@ -18,7 +18,7 @@
 1. [Léxicos](#léxicos)
 
 ## Léxicos
-* [Aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico#aba)
+* [Aba](#aba)
 * [Adicionar atalho](#adicionar-atalho)
 * [Ajuda](#ajuda)
 * [Amigo](#amigo)
