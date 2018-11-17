@@ -59,17 +59,17 @@
 #### Chat
 | ID | Descrição | Prioridade |
 |--|--|--|
-|RF31|O sistema deve permitir ao usuário a criação e edição de canais de voz|MUST|
-|RF32|O sistema deve permitir ao usuário a criação e edição de canais de texto|MUST|
+|RF31|O sistema deve permitir ao usuário a criação e edição de [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)|MUST|
+|RF32|O sistema deve permitir ao usuário a criação e edição de [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)|MUST|
 |RF33|O sistema deve permitir que o usuário seja capaz de adicionar e remover amigos ao chat|MUST|
-|RF34|O sistema deve permitir que o usuário se conecte a um canal de voz disponível|MUST|
-|RF35|O sistema deve permitir ao usuário enviar as mensagens ao canal de texto|MUST|
+|RF34|O sistema deve permitir que o usuário se conecte a um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) disponível|MUST|
+|RF35|O sistema deve permitir ao usuário enviar as mensagens ao [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)|MUST|
 |RF36|O sistema deve permitir que o usuário silencie um canal|MUST|
 |RF37|O sistema deve permitir que o usuário possa desativar e ativar o microfone nas chamadas por voz|MUST|
 |RF38|O sistema deve permitir a geração de convites para os canais|MUST|
 |RF39|O sistema deve exibir o nome de usuário de quem manda a mensagem no chat|MUST|
 |RF40|O sistema deve permitir a categorização dos canais|SHOULD|
-|RF41|O sistema deve permitir silenciar canais de voz ou categoria|SHOULD|
+|RF41|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou categoria|SHOULD|
 |RF42|O sistema deve permitir que o usuário inicie uma chamada por vídeo|SHOULD|
 |RF43|O sistema deve permitir que o usuário compartilhe a tela|SHOULD|
 |RF44|O sistema deve permitir o usuário visualizar as menções em um canal|SHOULD|
@@ -90,9 +90,9 @@
 |RF55|O sistema deve permitir adição e exclusão de pessoas ao servidor|MUST|
 |RF56|O sistema deve permitir o banimento de um usuário do servidor|MUST|
 |RF57|O sistema deve permitir ao usuário a criação de canais de voz|MUST|
-|RF58|O sistema deve permitir ao usuário a criação de canais de texto|MUST|
-|RF59|O sistema deve permitir que o usuário se conecte a um canal de voz disponível|MUST|
-|RF60|O sistema deve permitir ao usuário enviar as mensagens ao canal de texto|MUST|
+|RF58|O sistema deve permitir ao usuário a criação de [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)|MUST|
+|RF59|O sistema deve permitir que o usuário se conecte a um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) disponível|MUST|
+|RF60|O sistema deve permitir ao usuário enviar as mensagens ao [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)|MUST|
 |RF61|O sistema deve permitir a diferenciação dos usuários por meio de cargos e permissões|MUST|
 |RF62|O sistema deve permitir que o usuário entre em um servidor|MUST|
 |RF63|O sistema deve permitir que o usuário saia de um servidor|MUST|
@@ -102,7 +102,7 @@
 |RF67|O sistema deve permitir desativar o áudio do servidor para um usuário|SHOULD|
 |RF68|O sistema deve permitir a categorização dos canais|SHOULD|
 |RF69|O sistema deve permitir a escolha da região do servidor utilizado|SHOULD|
-|RF70|O sistema deve permitir silenciar canais de voz ou categoria|SHOULD|
+|RF70|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou categoria|SHOULD|
 |RF71|O sistema deve permitir silenciar servidor|SHOULD|
 |RF72|O sistema deve guardar um log com o histórico de alterações do servidor|SHOULD|
 |RF73|O sistema deve permitir que o usuário tranque ou restrinja os usuários do canal ou categoria|COULD|

@@ -28,17 +28,17 @@ Abaixo estão os requisitos elicitados:
 
 | ID | Descrição |
 |--|--|
-|RF31|O sistema deve permitir ao usuário a criação e edição de canais de voz|
+|RF31|O sistema deve permitir ao usuário a criação e edição de [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)|
 |RF32|O sistema deve permitir ao usuário a criação e edição de canais de texto|
 |RF33|O sistema deve permitir que o usuário seja capaz de adicionar e remover amigos ao chat|
-|RF34|O sistema deve permitir que o usuário se conecte a um canal de voz disponível|
-|RF35|O sistema deve permitir ao usuário enviar as mensagens ao canal de texto|
+|RF34|O sistema deve permitir que o usuário se conecte a um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) disponível|
+|RF35|O sistema deve permitir ao usuário enviar as mensagens ao [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)|
 |RF36|O sistema deve permitir que o usuário silencie um canal|
 |RF37|O sistema deve permitir que o usuário possa desativar e ativar o microfone nas chamadas por voz|
 |RF38|O sistema deve permitir a geração de convites para os canais|
 |RF39|O sistema deve exibir o nome de usuário de quem manda a mensagem no chat|
 |RF40|O sistema deve permitir a categorização dos canais|
-|RF41|O sistema deve permitir silenciar canais de voz ou categoria|
+|RF41|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou categoria|
 |RF42|O sistema deve permitir que o usuário inicie uma chamada por vídeo|
 |RF43|O sistema deve permitir que o usuário compartilhe a tela|
 |RF44|O sistema deve permitir o usuário visualizar as menções em um canal|

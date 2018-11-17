@@ -256,7 +256,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Canais de texto |
 |**Noção**| Local reservado em um servidor para usuários se comunicarem por texto|
-|**Impacto**|<li>O usuário executa tarefas de um [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) no canal de texto.</li><li>O usuário envia emoji para os participantes do servidor em um canal de texto</li><li>O usuário compartilha links no canal de texto.</li><li>O usuário pode mencionar outro usuário no canal de texto.</li><li>O usuário pode fixar uma mensagem no canal de texto.</li><li>O usuário pode compartilhar arquivos no canal de texto.</li><li>O usuário pode reagir à uma mensagem do canal de texto.</li>|
+|**Impacto**|<li>O usuário executa tarefas de um [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário envia emoji para os participantes do servidor em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)</li><li>O usuário compartilha links no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode mencionar outro usuário no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode fixar uma mensagem no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode compartilhar arquivos no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode reagir à uma mensagem do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li>|
 
 ## Canal de voz
 |         |        |
@@ -265,7 +265,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Canais de voz |
 |**Noção**| Local reservado em um servidor para comunicação oral.|
-|**Impacto**|<li>O usuário dialoga com os participantes do servidor em um canal de voz.</li><li>Os usuários de um canal de voz se comunicam enquanto jogam.</li><li>O usuário pode categorizar os canais de voz</li><li>O usuário não pode estar em mais de um canal de voz ao mesmo tempo</li><li>O canal de voz é criado em um servidor.</li>|
+|**Impacto**|<li>O usuário dialoga com os participantes do servidor em um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz).</li><li>Os usuários de um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) se comunicam enquanto jogam.</li><li>O usuário pode categorizar os [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)</li><li>O usuário não pode estar em mais de um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ao mesmo tempo</li><li>O [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado em um servidor.</li>|
 
 ## Canal mutado
 |         |        |
@@ -273,7 +273,7 @@
 |**Nome**|**Canal mutado**|
 |**Classificação**| Estado|
 |**Sinônimo**| Canal mudo, canal em silêncio, canal silenciado|
-|**Noção**| O canal permanece em silêncio; Usuário silenciou o canal de texto.|
+|**Noção**| O canal permanece em silêncio; Usuário silenciou o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).|
 |**Impacto**| <li>Usuário silencia canal e este torna-se um “canal mutado”;</li><li>Canal mutado não emite notificações de mensagem;</li><li>Canal mutado não emite som.</li>|
 
 ## Cargo
@@ -291,7 +291,7 @@
 |**Nome**|**Categoria**|
 |**Classificação**| Objeto |
 |**Sinônimo**| Seção, divisão, separação de canais |
-|**Noção**| Área onde os canais de texto e voz são divididos e listados. |
+|**Noção**| Área onde os [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) e voz são divididos e listados. |
 |**Impacto**| <li>O usuário visualiza a lista de categorias de um servidor.</li><li>Em uma categoria os canais pertencentes a ela são listados abaixo da mesma.</li><li>O usuário pode editar as categorias.</li><li>O usuário pode escolher as permissões das categorias.</li>|
 
 ## Central de ajuda 
@@ -328,7 +328,7 @@
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Conversa |
 |**Noção:**| Objeto maior de comunicação do Discord; Engloba as diferentes formas de se comunicar dentro do Discord; Se ramifica em suas especificações;
-|**Impacto:**| <li>O usuário se comunica com outros pelo chat;</li><li>O usuário escolhe como deseja se comunica pelas opções de chat;</li><li>O usuário recebe mensagem de texto, uma das formas do chat;</li><li>O usuário envia arquivos pelo chat por meio do canal de texto;</li>|
+|**Impacto:**| <li>O usuário se comunica com outros pelo chat;</li><li>O usuário escolhe como deseja se comunica pelas opções de chat;</li><li>O usuário recebe mensagem de texto, uma das formas do chat;</li><li>O usuário envia arquivos pelo chat por meio do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto);</li>|
 
 ## Compartilhar arquivos
 |         |        |
@@ -364,7 +364,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| Chamar pessoa para servidor |
 |**Noção**| Usuário é chamado para participar do servidor |
-|**Impacto**| <li>Usuário pode participar dos canais de texto</li><li>Usuário pode participar dos canais de voz</li>|
+|**Impacto**| <li>Usuário pode participar dos [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)</li><li>Usuário pode participar dos [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)</li>|
 
 ## Copiar mensagem
 |         |        |
@@ -391,7 +391,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| Silenciar áudios do Discord |
 |**Noção**| Áudio das conversas ficam silenciados |
-|**Impacto**| <li>Usuário não escuta áudio da conversa privada</li><li>Usuário não escuta áudio do canal de voz</li>|
+|**Impacto**| <li>Usuário não escuta áudio da conversa privada</li><li>Usuário não escuta áudio do [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)</li>|
 
 ## Desativar conta
 |         |        |
@@ -409,7 +409,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| Silenciar microfone |
 |**Noção**| Microfone do usuário fica silenciado |
-|**Impacto**| <li>Ao desativar o microfone, o usuário não consegue dialogar em um canal de voz.</li><li>Com o microfone desativado, o usuário não consegue dialogar em uma conversa privada de voz</li>|
+|**Impacto**| <li>Ao desativar o microfone, o usuário não consegue dialogar em um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz).</li><li>Com o microfone desativado, o usuário não consegue dialogar em uma conversa privada de voz</li>|
 
 ## Desbloquear
 |         |        |
@@ -435,8 +435,8 @@
 |**Nome**| **Editar canal** |
 |**Classificação**| Verbo |
 |**Sinônimo**| - |
-|**Noção**| Usuário pode editar canais de texto e/ou voz. |
-|**Impacto**| <li>Usuário pode mudar o nome do canal de texto e voz.</li><li>Usuário pode alterar o tópico do canal de texto e voz.</li><li>Usuário pode selecionar a opção de conteúdo adulto no canal.</li>|
+|**Noção**| Usuário pode editar [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) e/ou voz. |
+|**Impacto**| <li>Usuário pode mudar o nome do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) e voz.</li><li>Usuário pode alterar o tópico do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) e voz.</li><li>Usuário pode selecionar a opção de conteúdo adulto no canal.</li>|
 
 ## Editar perfil
 |         |        |
@@ -454,7 +454,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Emoticon |
 |**Noção**| Ideogramas utilizados para representar conceitos abstratos, como expressões ou sentimentos |
-|**Impacto**|<li>O usuário envia emoji que expressa sentimento de alegria.</li><li>O usuário se mostra confuso e expressa isso através de um emoji.</li><li>O usuário envia emoji no canal de texto do servidor.</li><li>O usuário usa um emoji para reagir à um direct.</li>|
+|**Impacto**|<li>O usuário envia emoji que expressa sentimento de alegria.</li><li>O usuário se mostra confuso e expressa isso através de um emoji.</li><li>O usuário envia emoji no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor.</li><li>O usuário usa um emoji para reagir à um direct.</li>|
 
 ## Encerrar sessão
 |         |        |
@@ -589,7 +589,7 @@
 |**Classificação:**| Estado|
 |**Sinônimo:**| Membros, participante, participantes|
 |**Noção:**| Condição de um usuário que faz parte de um servidor específico; O usuário foi adicionado ou requisitou entrada em um servidor e foi aceito;|
-|**Impacto:**| <li>O usuário membro se conecta ao canal de voz do servidor;</li><li>O usuário membro recebe as notificações do servidor;</li><li>O usuário membro interage no canal de texto do servidor;</li><li>O usuário membro silencia o servidor;</li>|
+|**Impacto:**| <li>O usuário membro se conecta ao [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) do servidor;</li><li>O usuário membro recebe as notificações do servidor;</li><li>O usuário membro interage no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor;</li><li>O usuário membro silencia o servidor;</li>|
 
 ## Mencionar
 |         |        |
@@ -669,7 +669,7 @@
 |**Nome**| **Mutar**|
 |**Classificação**| Verbo|
 |**Sinônimo**| Silenciar|
-|**Noção**| Silenciar canal de voz ou texto; O usuário silencia um canal voz ou texto escolhendo a opção de mutar o canal.|
+|**Noção**| Silenciar [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou texto; O usuário silencia um canal voz ou texto escolhendo a opção de mutar o canal.|
 |**Impacto**|<li>O canal passa a ser um canal “mutado”.</li><li>Um usuário muta outro usuário em uma conversa em grupo</li>|
 
 ## Não perturbar
@@ -696,8 +696,8 @@
 |**Nome:**| **Notificação**|
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Aviso|
-|**Noção:**| Alerta sobre atualizações nos canais de texto do servidor, categoria ou acontecimentos específicos.|
-|**Impacto:**|<li>O Discord avisa com notificação quando novas mensagens de texto são enviadas ao canal;</li><li>O Discord envia uma notificação quando um usuário entra no canal de voz;</li><li>O Discord envia uma notificação quando um usuário sai do canal de voz;</li><li>O Discord manda notificação quando desliga-se o áudio;</li><li>O Discord envia notificação de chamada recebida;</li>|
+|**Noção:**| Alerta sobre atualizações nos [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor, categoria ou acontecimentos específicos.|
+|**Impacto:**|<li>O Discord avisa com notificação quando novas mensagens de texto são enviadas ao canal;</li><li>O Discord envia uma notificação quando um usuário entra no [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);</li><li>O Discord envia uma notificação quando um usuário sai do [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);</li><li>O Discord manda notificação quando desliga-se o áudio;</li><li>O Discord envia notificação de chamada recebida;</li>|
 
 ## Ocultar canais silenciados
 |         |        |
@@ -796,7 +796,7 @@
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Server|
 |**Noção:**| É o local destinado à interação em grupo e construção da comunidade; Elemento maior de comunicação do Discord; Possui canal(is) de texto e canal(is) de voz;|
-|**Impacto:**|<li>O usuário envia mensagem em um canal de texto pertencente ao servidor;</li><li>O usuário convida [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) para um servidor;</li><li>O usuário pode adicionar [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) ao servidor;</li><li>O usuário pode interagir com os [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) dentro do servidor;</li><li>O administrador do servidor pode definir cargos e permissões;</li>|
+|**Impacto:**|<li>O usuário envia mensagem em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) pertencente ao servidor;</li><li>O usuário convida [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) para um servidor;</li><li>O usuário pode adicionar [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) ao servidor;</li><li>O usuário pode interagir com os [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) dentro do servidor;</li><li>O administrador do servidor pode definir cargos e permissões;</li>|
 
 ## Sobreposição
 |         |        |
@@ -804,8 +804,8 @@
 |**Nome**|**Sobreposição**|
 |**Classificação**| Estado |
 |**Sinônimo**|-|
-|**Noção**| Estado do Discord em que os membros no canal de voz ficam sobrepostos a algum jogo integrado durante o jogo.|
-|**Impacto**|<li>Usuário ativa a sobreposição;</li><li>Canal de voz fica sobreposto aos jogos integrados.</li>|
+|**Noção**| Estado do Discord em que os membros no [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ficam sobrepostos a algum jogo integrado durante o jogo.|
+|**Impacto**|<li>Usuário ativa a sobreposição;</li><li>[Canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) fica sobreposto aos jogos integrados.</li>|
 
 ## Tag
 |         |        |

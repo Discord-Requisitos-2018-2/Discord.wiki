@@ -218,24 +218,24 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Criar canal de texto
 |||
 |--|--|
-|**Objetivo:**| Criar um canal de texto dentro de um servidor;|
-|**Contexto:**|**Pré condições:**<br/> Ser membro de um servidor;<br/>Ter a permissão para criar um canal de texto;<br/>**Pós condições:**<br/> Um novo canal de texto é criado;|
+|**Objetivo:**| Criar um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) dentro de um servidor;|
+|**Contexto:**|**Pré condições:**<br/> Ser membro de um servidor;<br/>Ter a permissão para criar um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto);<br/>**Pós condições:**<br/> Um novo [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado;|
 |**Atores:**| Usuário, Discord;|
 |**Recursos:**| Servidor, Canal de texto e Permissão;|
-|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à categoria a qual deseja que o canal criado seja parte.[EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do canal de texto.<br/>O usuário clica sobre o botão “Criar canal”.<br/>O canal de texto é criado.|
-|**Exceção:**| Canal de texto não é criado;<br/> Canal de texto é criado sem nome;|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à categoria a qual deseja que o canal criado seja parte.[EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>O usuário clica sobre o botão “Criar canal”.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado.|
+|**Exceção:**| [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) não é criado;<br/> [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado sem nome;|
 |**Restrição:**|-|
 
 
 ## Criar canal de voz
 |||
 |--|--|
-|**Objetivo:**| Criar um canal de voz dentro de um servidor.|
-|**Contexto:**| **Pré condições:**<br/>Ser membro de um servidor;<br/>Ter a permissão para criar um canal de voz;<br/>**Pós condições:**<br/>Um novo canal de voz é criado;|	
+|**Objetivo:**| Criar um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) dentro de um servidor.|
+|**Contexto:**| **Pré condições:**<br/>Ser membro de um servidor;<br/>Ter a permissão para criar um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);<br/>**Pós condições:**<br/>Um novo [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado;|	
 |**Atores:**| Usuário, Discord;|
-|**Recursos:**| Servidor, Canal de voz e Permissão;|
-|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à categoria a qual deseja que o canal criado seja parte. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do canal de voz.<br/>O usuário clica sobre o botão “Criar canal”.<br/>O canal de voz é criado.|
-|**Exceção:**| Canal de voz não é criado; Criar canal de voz sem nome;|
+|**Recursos:**| Servidor, [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) e Permissão;|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à categoria a qual deseja que o canal criado seja parte. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz).<br/>O usuário clica sobre o botão “Criar canal”.<br/>O [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado.|
+|**Exceção:**| [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) não é criado; Criar [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) sem nome;|
 |**Restrição:**|-|
 
 ## Criar Servidor
@@ -293,12 +293,12 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Excluir canal de texto
 |||
 |--|--|
-|**Objetivo:**| Excluir um canal de texto de um servidor|
-|**Contexto:**|**Pré condições:**<br/>Ser membro de um servidor;<br/>Ter a permissão para excluir canal de voz;<br/>Existir ao menos um canal de voz no servidor;<br/>**Pós condições:**<br/>O canal de texto é excluído;|
+|**Objetivo:**| Excluir um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) de um servidor|
+|**Contexto:**|**Pré condições:**<br/>Ser membro de um servidor;<br/>Ter a permissão para excluir [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);<br/>Existir ao menos um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) no servidor;<br/>**Pós condições:**<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é excluído;|
 |**Atores:**| Usuário e Discord;|
 |**Recursos:**| Servidor, Canal de Texto e Permissão;|
-|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica com o botão direito sobre o canal de texto que quer excluir.<br/>O usuário seleciona “excluir canal” entre as opções. [EXCEÇÃO: A opção é mostrada ao usuário que não possui a devida permissão concedida].<br/>O usuário seleciona o botão ”excluir canal” na tela de confirmação aberta.<br/>O canal de texto é excluído.|
-|**Exceção:**|Canal de texto não excluído;|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica com o botão direito sobre o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) que quer excluir.<br/>O usuário seleciona “excluir canal” entre as opções. [EXCEÇÃO: A opção é mostrada ao usuário que não possui a devida permissão concedida].<br/>O usuário seleciona o botão ”excluir canal” na tela de confirmação aberta.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é excluído.|
+|**Exceção:**|[canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) não excluído;|
 |**Restrição:**|-|
 
 
@@ -389,10 +389,10 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Marcar todas as mensagens de um determinado canal como lidas.|
-|**Contexto**|**Pré-condições**<br/>Ser membro de um servidor.<br/>Estar em um canal de texto.<br/><br/>**Pós-condições**<br/>Todas as mensagens são marcadas como lidas.|
+|**Contexto**|**Pré-condições**<br/>Ser membro de um servidor.<br/>Estar em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/><br/>**Pós-condições**<br/>Todas as mensagens são marcadas como lidas.|
 |**Atores**| Usuários (que menciona e o mencionado), Discord|
-|**Recursos**| Servidor, Canal de Texto, Discord|
-|**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário clica com o botão direito sobre o canal de texto de sua escolha.<br/>O usuário clica na opção “Marcar como Lido”.[EXCEÇÃO: A opção não é selecionável caso todas as mensagens do canal já foram lidas.]<br/>As mensagens do canal foram marcadas como lidas.|
+|**Recursos**| Servidor, [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto), Discord|
+|**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário clica com o botão direito sobre o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) de sua escolha.<br/>O usuário clica na opção “Marcar como Lido”.[EXCEÇÃO: A opção não é selecionável caso todas as mensagens do canal já foram lidas.]<br/>As mensagens do canal foram marcadas como lidas.|
 |**Exceção**|Todas as mensagens já foram lidas.|
 
 ## Mencionar Usuário
@@ -419,7 +419,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Tornar listagem de canais de uma categoria mais simples;|
-|**Contexto**|**Pré-condições** <br/>Ser membro de um servidor; <br/> Existir ao menos uma categoria; <br/> **Pós-condições**<br/>Canais de texto da categoria não ativos se tornam invisíveis; <br/> O nome dos canais de voz que o ator da ação são ocultados; <br/> Canais de voz que possuem usuários ativos são listados sem nome mas com os avatares dos usuários alinhados;||
+|**Contexto**|**Pré-condições** <br/>Ser membro de um servidor; <br/> Existir ao menos uma categoria; <br/> **Pós-condições**<br/>[canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) da categoria não ativos se tornam invisíveis; <br/> O nome dos [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) que o ator da ação são ocultados; <br/> [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) que possuem usuários ativos são listados sem nome mas com os avatares dos usuários alinhados;||
 |**Atores**| Usuário|
 |**Recursos**| Discord|
 |**Episódios**| <li>O usuário faz login na aplicação;</li><li> O usuário escolhe algum servidor que seja membro; </li><li> O usuário pressiona a seta ao lado do nome de uma categoria;</li><li> Os canais não ativos se tornam invisíveis;</li>|
@@ -443,7 +443,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**|**Pré-condições**<br/>Ser membro de um servidor.<br/><br/>**Pós-condições**<br/>O canal é silenciado.|
 |**Atores**| Usuário e Discord|
 |**Recursos**| Servidor, Canal|
-|**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário seleciona o canal de texto de sua escolha.<br/>O usuário clica na opção “Silenciar canal”.<br/>O canal é silenciado.|
+|**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário seleciona o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) de sua escolha.<br/>O usuário clica na opção “Silenciar canal”.<br/>O canal é silenciado.|
 |**Exceção**| O canal não é silenciado.|
 
 ## Silenciar usuário

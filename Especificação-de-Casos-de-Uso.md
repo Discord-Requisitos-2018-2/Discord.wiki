@@ -348,13 +348,13 @@ Senha|De 6 até 218 caracteres|Sim|
 ## UC21 - Excluir canal de texto
 |||
 |--|--|
-|**Descrição:**|Esse caso de uso permite ao usuário excluir um canal de texto do servidor do qual faz parte.|
+|**Descrição:**|Esse caso de uso permite ao usuário excluir um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor do qual faz parte.|
 |**Ator(es):**| Usuário|
-|**Pré-Requisitos:**| Participar de um servidor; Ter as permissão para excluir canal de texto;|
-|**Fluxo Principal**| Usuário abre Discord.<br/>Usuário seleciona o servidor o qual deseja editar.<br/>Usuário clica com o botão direito sobre o canal de texto a ser excluído. [FA01]<br/>Usuário seleciona a opção “Excluir canal”.[FE01]<br/>Na confirmação, o usuário clica no botão “Excluir canal”.<br/>O sistema exclui o canal.|
+|**Pré-Requisitos:**| Participar de um servidor; Ter as permissão para excluir [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto);|
+|**Fluxo Principal**| Usuário abre Discord.<br/>Usuário seleciona o servidor o qual deseja editar.<br/>Usuário clica com o botão direito sobre o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) a ser excluído. [FA01]<br/>Usuário seleciona a opção “Excluir canal”.[FE01]<br/>Na confirmação, o usuário clica no botão “Excluir canal”.<br/>O sistema exclui o canal.|
 |**Fluxo Alternativo**|**FA01:**<br/>O usuário clica no ícone de “Editar canal”.<br/>O usuário seleciona a opção “Excluir canal”.<br/>Na confirmação, o usuário seleciona “Sim”.<br/>O sistema exclui o canal.|
-|**Fluxo de Exceção**|**FE01:**<br/>A opção excluir canal é mostrada a um usuário com permissão.<br/>O usuário seleciona “Excluir canal”.<br/>Um administrador retira a permissão do usuário durante esse processo.<br/>Na confirmação, o usuário seleciona “Excluir canal”.<br/>O canal de texto não é excluído.|
-|**Pós-condições:**|O canal de texto selecionado é excluído.|
+|**Fluxo de Exceção**|**FE01:**<br/>A opção excluir canal é mostrada a um usuário com permissão.<br/>O usuário seleciona “Excluir canal”.<br/>Um administrador retira a permissão do usuário durante esse processo.<br/>Na confirmação, o usuário seleciona “Excluir canal”.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) não é excluído.|
+|**Pós-condições:**|O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) selecionado é excluído.|
 
 ## UC22 - Deixar servidor
 |||
@@ -370,23 +370,23 @@ Senha|De 6 até 218 caracteres|Sim|
 ## UC23 - Criar canal de voz
 |||
 |--|--|
-|**Descrição:**| Esse caso de uso permite ao usuário criar um canal de voz em um servidor do qual faça parte.|
+|**Descrição:**| Esse caso de uso permite ao usuário criar um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) em um servidor do qual faça parte.|
 |**Ator(es):**| Usuário |
-|**Pré-Requisitos:**|Participar de um Servidor; Ter as permissões para criar canal de voz;
-|**Fluxo Principal:**|Usuário abre Discord.<br/>Usuário seleciona o servidor o qual deseja editar.<br/>Usuário clica com o botão direito sobre o espaço de canais [FA01]<br/>Usuário seleciona a opção “Criar canal”.[FE01]<br/>O usuário insere o nome e seleciona canal de voz<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
-|Fluxo Alternativo:|**FA01:**<br/>O usuário clica no ícone de menu do servidor.<br/>O usuário seleciona a opção “Criar canal”.<br/>O usuário insere o nome e seleciona canal de voz<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
-|**Fluxo de Exceção:**|**FE01:**<br/>A opção criar canal é mostrada a um usuário com permissão.<br/>O usuário seleciona “Criar canal”.<br/>Um administrador retira a permissão do usuário durante esse processo.<br/>Na confirmação, o usuário seleciona “Criar canal”.<br/>O canal de voz não é criado.|
-|**Pós-Condições:**|O canal de voz é criado.|
+|**Pré-Requisitos:**|Participar de um Servidor; Ter as permissões para criar [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);
+|**Fluxo Principal:**|Usuário abre Discord.<br/>Usuário seleciona o servidor o qual deseja editar.<br/>Usuário clica com o botão direito sobre o espaço de canais [FA01]<br/>Usuário seleciona a opção “Criar canal”.[FE01]<br/>O usuário insere o nome e seleciona [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
+|Fluxo Alternativo:|**FA01:**<br/>O usuário clica no ícone de menu do servidor.<br/>O usuário seleciona a opção “Criar canal”.<br/>O usuário insere o nome e seleciona [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
+|**Fluxo de Exceção:**|**FE01:**<br/>A opção criar canal é mostrada a um usuário com permissão.<br/>O usuário seleciona “Criar canal”.<br/>Um administrador retira a permissão do usuário durante esse processo.<br/>Na confirmação, o usuário seleciona “Criar canal”.<br/>O [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) não é criado.|
+|**Pós-Condições:**|O [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado.|
 
 ## UC24 - Criar canal de texto
 |||
 |--|--|
-|**Descrição:**| Esse caso de uso permite ao usuário criar um canal de texto em um servidor do qual faça parte.|
+|**Descrição:**| Esse caso de uso permite ao usuário criar um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) em um servidor do qual faça parte.|
 |**Ator(es):**| Usuário|
-|**Pré-Requisitos:**| Participar de um Servidor; Ter as permissões para criar canal de texto;|
-|**Fluxo Principal:**| Usuário abre Discord.<br/>Usuário seleciona o servidor o qual deseja editar.<br/>Usuário clica com o botão direito sobre o espaço de canais [FA01].<br/>Usuário seleciona a opção “Criar canal”.[FE01]<br/>O usuário insere o nome e seleciona canal de texto.<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
-|**Fluxo Alternativo:**|**FA01:**<br/>O usuário clica no ícone de menu do servidor.<br/>O usuário seleciona a opção “Criar canal”.<br/>O usuário insere o nome e seleciona canal de texto.<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
-|**Fluxo de Exceção:**|**FE01:**<br/>A opção criar canal é mostrada a um usuário com permissão.<br/>O usuário seleciona “Criar canal”.<br/>O usuário insere nome e escolhe canal de texto.<br/>Um administrador retira a permissão do usuário durante esse processo.<br/>Na confirmação, o usuário seleciona “Criar canal”.<br/>O canal de texto não é criado.|
-|**Pós-Condições:**|O canal de texto é criado.|
+|**Pré-Requisitos:**| Participar de um Servidor; Ter as permissões para criar [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto);|
+|**Fluxo Principal:**| Usuário abre Discord.<br/>Usuário seleciona o servidor o qual deseja editar.<br/>Usuário clica com o botão direito sobre o espaço de canais [FA01].<br/>Usuário seleciona a opção “Criar canal”.[FE01]<br/>O usuário insere o nome e seleciona [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
+|**Fluxo Alternativo:**|**FA01:**<br/>O usuário clica no ícone de menu do servidor.<br/>O usuário seleciona a opção “Criar canal”.<br/>O usuário insere o nome e seleciona [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
+|**Fluxo de Exceção:**|**FE01:**<br/>A opção criar canal é mostrada a um usuário com permissão.<br/>O usuário seleciona “Criar canal”.<br/>O usuário insere nome e escolhe [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>Um administrador retira a permissão do usuário durante esse processo.<br/>Na confirmação, o usuário seleciona “Criar canal”.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) não é criado.|
+|**Pós-Condições:**|O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado.|
 
 
