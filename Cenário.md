@@ -171,16 +171,16 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**|Internet e Discord.|
 |**Episódios**| <li>Usuário entra no Discord.</li><li>Usuário clica no campo de pesquisar [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li><li>Usuário acha o [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) procurado.</li>|
 |**Restrição**| - |
-|**Exceção**| [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) deletou a conta.<br>[amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) o excluiu da sua lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).<br>[amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) bloqueado.<br>Queda da internet.|
+|**Exceção**| [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) deletou a conta.<br>[amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) o excluiu da sua lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).<br>[amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).<br>Queda da internet.|
 
 ## Bloquear usuário
 | | |
 | ------| ------|
-|**Objetivo**| Descrever a ação de bloquear um usuário no Discord.|
-|**Contexto**| <li>Desejar bloquear um usuário.</li><li>Usuário incomodado com outro usuário.</li> |
+|**Objetivo**| Descrever a ação de [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) um usuário no Discord.|
+|**Contexto**| <li>Desejar [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) um usuário.</li><li>Usuário incomodado com outro usuário.</li> |
 |**Atores**| Usuário.|
 |**Recursos**| Dispositivo que possibilite a utilização do Discord e que esteja conectado à internet.|
-|**Episódios**| <li>O usuário deve fazer login.</li><li>O usuário clica com o botão diretito no perfil que deseja bloquear.</li><li>O usuário clica na opção "Bloquear".</li><li>O usuário confirma que deseja bloquear o perfil.</li>|
+|**Episódios**| <li>O usuário deve fazer login.</li><li>O usuário clica com o botão diretito no perfil que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li><li>O usuário clica na opção "[bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)".</li><li>O usuário confirma que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) o perfil.</li>|
 |**Exceção**| O usuário fechar o aplicativo antes de confirmar a ação|
 
 ## Cadastrar Usuário
@@ -278,7 +278,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**|Internet e Discord.|
 |**Episódios**| <li>O usuário entra na tela inicial do Discord.</li><li>Usuário busca [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) na lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li><li>usuário clica no ícone do [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) e escreve mensagem.</li><li>usuário envia mensagem.</li>|
 |**Restrição**| - |
-|**Exceção**| <li>Queda da internet.</li><li>Usuário bloqueado.</li>|
+|**Exceção**| <li>Queda da internet.</li><li>Usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li>|
 
 ## Enviar solicitação (Suporte):
 | | |
@@ -434,7 +434,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Recursos**|Internet e Discord.|
 |**Episódios**| <li>Usuário inicia uma chamada privada com outra pessoa.</li><li>Usuário envia mensagem de texto.</li><li>Usuário inicia uma chamada por voz.</li><li>Usuário sai da chamada privada.</li>|
 |**Restrição**| - |
-|**Exceção**| Queda da internet.<br>Usuário bloqueado.|
+|**Exceção**| Queda da internet.<br>Usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).|
 
 ## Silenciar Canal
 | | |

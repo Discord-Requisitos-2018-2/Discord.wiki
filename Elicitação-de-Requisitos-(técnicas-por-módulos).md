@@ -51,7 +51,7 @@ Nesta técnica pede-se à uma pessoa realizar uma tarefa específica e, ao mesmo
 |RF25|O sistema deve permitir que o usuário visualize o perfil de outros usuários|
 |RF26|O sistema deve permitir que o usuário seja capaz de adicionar e remover amigos|
 |RF27|O sistema deve permitir que o usuário veja sua lista de amigos|
-|RF28|O sistema deve permitir ao usuário bloquear usuários indesejados|
+|RF28|O sistema deve permitir ao usuário [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) usuários indesejados|
 |RF29|O sistema deve permitir que o usuário vincule contas de outras plataformas à sua conta no Discord|
 |RF30|O sistema deve permitir que o usuário crie notas de outros usuários|
 

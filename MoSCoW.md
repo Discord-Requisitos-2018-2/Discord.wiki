@@ -52,7 +52,7 @@
 |RF25|O sistema deve permitir que o usuário visualize o perfil de outros usuários|MUST|
 |RF26|O sistema deve permitir que o usuário seja capaz de adicionar e remover amigos|MUST|
 |RF27|O sistema deve permitir que o usuário veja sua lista de amigos|MUST|
-|RF28|O sistema deve permitir ao usuário bloquear usuários indesejados|MUST|
+|RF28|O sistema deve permitir ao usuário [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) usuários indesejados|MUST|
 |RF29|O sistema deve permitir que o usuário vincule contas de outras plataformas à sua conta no Discord|SHOULD|
 |RF30|O sistema deve permitir que o usuário crie notas de outros usuários|COULD|
 

@@ -148,7 +148,7 @@
 |**Classificação:**|Objeto|
 |**Sinônimo:**| Customização de telas, tema|
 |**Noção:**| Configuração do usuário relativa à customização da [aparência](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aparência) da interface gráfica do Discord|
-|**Impacto:**| <li>O usuário escolhe o tema do Discord.</li><li>O usuário escolhe a forma de exibição das mensagens.</li><li>O usuário escolhe a escala da fonte e o nível de zoom.</li><li>O usuário escolhe o modo para daltônicos.</li>|
+|**Impacto:**| <li>O usuário escolhe o tema do Discord no campo de aparência.</li><li>O usuário escolhe a forma de exibição das mensagens.</li><li>O usuário escolhe a escala da fonte e o nível de zoom no campo de aparência.</li><li>O usuário escolhe o modo para daltônicos.</li>|
 
 ## Apelido
 |         |        |
@@ -166,7 +166,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Teclas de atalho |
 |**Noção**| Conjunto de teclas que realiza ações no Discord| 
-|**Impacto**| <li>O usuário poupa tempo ao digitar certas teclas</li>|
+|**Impacto**| <li>O usuário poupa tempo ao inserir teclas para atalho</li><li>O usuário grava o atalho</li>|
 
 ## Atividade
 |         |        |
@@ -211,7 +211,7 @@
 |**Classificação**:| Verbo|
 |**Sinônimo**| Download|
 |**Noção**|O usuário baixa o Discord em uma plataforma escolhida;|
-|**Impacto**|<li>O usuário agora tem acesso ao Discord sem precisar abrir o navegador;</li><li>O usuário que tem o Discord baixado, pode receber notificações em sua área de trabalho pelo computador.</li><li>O usuário que tem o Discord baixado, utiliza em seu celular</li>|
+|**Impacto**|<li>O usuário agora tem acesso ao Discord sem precisar abrir o navegador;</li><li>O usuário que tem o Discord baixado, pode receber notificações em sua área de trabalho pelo computador.</li><li>O usuário que tem o Discord baixado, utiliza em seu celular</li><li>O usuário que tem o Discord baixado, pode adicionar atalho do teclado.</li>|
 
 ## Bloquear
 |         |        |
@@ -219,8 +219,8 @@
 |**Nome**| **Bloquear**|
 |**Classificação**| Verbo |
 |**Sinônimo**| Bloqueado, bloqueados |
-|**Noção**| Bloquear impede a comunicação direta com o usuário bloqueado.|
-|**Impacto**|<li>O usuário bloqueado não tem acesso às [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) do usuário executor da ação.</li><li>O usuário bloqueado não consegue enviar mensagens diretas ao usuário executor da ação.</li><li>O usuário bloqueado não consegue visualizar o perfil do usuário executor da ação.</li>|
+|**Noção**| [Bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) impede a comunicação direta com o usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).|
+|**Impacto**|<li>O usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) não tem acesso às [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) do usuário executor da ação.</li><li>O usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) não consegue enviar mensagens diretas ao usuário executor da ação.</li><li>O usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) não consegue visualizar o perfil do usuário executor da ação.</li>|
 
 ## Bot
 |         |        |
@@ -292,12 +292,12 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Seção, divisão, separação de canais |
 |**Noção**| Área onde os canais de texto e voz são divididos e listados. |
-|**Impacto**| <li>O usuário visualiza a lista de categorias de um servidor;</li><li>Em uma categoria os canais pertencentes a ela são listados abaixo da mesma;</li><li>O usuário pode editar as categorias.</li><li>O usuário pode escolher as permissões das categorias.</li>|
+|**Impacto**| <li>O usuário visualiza a lista de categorias de um servidor.</li><li>Em uma categoria os canais pertencentes a ela são listados abaixo da mesma.</li><li>O usuário pode editar as categorias.</li><li>O usuário pode escolher as permissões das categorias.</li>|
 
-## Central de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) 
+## Central de ajuda 
 |         |        |
 | ------- | ------ |
-|**Nome**|**Central de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) **|
+|**Nome**|**Central de ajuda**|
 |**Classificação**|Objeto|
 |**Sinônimo**| FAQ, central de suporte, solução de problemas|
 |**Noção**| Área no Discord dedicada a auxiliar o usuário com problemas de usabilidade.|
@@ -319,7 +319,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Voice chat |
 |**Noção**| Diálogo privado no Discord entre um ou mais usuários.|
-|**Impacto**|<li>O usuário tem um diálogo privado com outro usuário na chamada de voz.</li><li>O usuário tem um diálogo privado com um grupo de usuários na chamda de voz.</li><li>O usuário não pode iniciar uma chamada de voz com um usuário bloqueado.</li><li>O usuário pode mutar o microfone em uma chamada de voz.</li>|
+|**Impacto**|<li>O usuário tem um diálogo privado com outro usuário na chamada de voz.</li><li>O usuário tem um diálogo privado com um grupo de usuários na chamda de voz.</li><li>O usuário não pode iniciar uma chamada de voz com um usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li><li>O usuário pode mutar o microfone em uma chamada de voz.</li>|
 
 ## Chat
 |         |        |
@@ -400,7 +400,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| Inativar conta |
 |**Noção**| Usuário pode desativar conta temporariamente |
-|**Impacto**| <li>[amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) não podem interagir com usuário</li>|
+|**Impacto**| <li>[amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) não podem interagir com usuário enquanto sua conta estar desativada</li><li>Ao desativar a conta, o usuário não pode tem mais acesso ás atividades de seus amigos</li>|
 
 ## Desativar microfone 
 |         |        |
@@ -409,7 +409,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| Silenciar microfone |
 |**Noção**| Microfone do usuário fica silenciado |
-|**Impacto**| <li>Microfone não transmite áudio </li>|
+|**Impacto**| <li>Ao desativar o microfone, o usuário não consegue dialogar em um canal de voz.</li><li>Com o microfone desativado, o usuário não consegue dialogar em uma conversa privada de voz</li>|
 
 ## Desbloquear
 |         |        |
@@ -417,7 +417,7 @@
 |**Nome**| **Desbloquear** |
 |**Classificação**| Verbo |
 |**Sinônimo**| Liberar comunicação |
-|**Noção**| Restaura comunicação com usuário bloqueado |
+|**Noção**| Restaura comunicação com usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) |
 |**Impacto**| <li>Usuários podem voltar se comunicar no Discord</li><li>Usuário desbloqueado pode voltar a ver [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) de quem o bloqueou</li>|
 
 ## Desfazer amizade
@@ -472,7 +472,7 @@
 |**Classificação**| Verbo|
 |**Sinônimo**| Apagar, deletar, remover |
 |**Noção**| O usuário apaga a mensagem desejada.|
-|**Impacto**|<li>O usuário exclui a mensagem desejada.</li><li>A mensagem excluída passa a não ser vista por usuários.</li>|
+|**Impacto**|<li>O usuário exclui a mensagem desejada.</li><li>A mensagem excluída passa a não ser vista pelos usuários.</li>|
 
 ## Ficar disponível
 |         |        |
@@ -616,7 +616,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Recado |
 |**Noção**| Forma de comunicação entre os usuários. Podem ser textos, emojis, imagens, áudios, vídeos, links, entre outros |
-|**Impacto**|<li>Os usuários se comunicam através de mensagens.</li><li>O usuário pode mandar, em uma mensagem, um link de um vídeo.</li>|
+|**Impacto**|<li>Os usuários se comunicam através de mensagens.</li><li>O usuário pode mandar, em uma mensagem, um link de um vídeo.</li><li>O usuário exclui uma mensagem</li>|
 
 ## Mensagem direta
 |         |        |
@@ -670,7 +670,7 @@
 |**Classificação**| Verbo|
 |**Sinônimo**| Silenciar|
 |**Noção**| Silenciar canal de voz ou texto; O usuário silencia um canal voz ou texto escolhendo a opção de mutar o canal.|
-|**Impacto**|<li>O canal passa a ser um canal “mutado”.</li>|
+|**Impacto**|<li>O canal passa a ser um canal “mutado”.</li><li>Um usuário muta outro usuário em uma conversa em grupo</li>|
 
 ## Não perturbar
 |         |        |
@@ -751,7 +751,7 @@
 |**Classificação**| Objeto|
 |**Sinônimo**| Nitro, plano premium, premium|
 |**Noção**|Plano pago mensalmente, no qual o usuário adquire mais benefícios que usuários comuns.|
-|**Impacto**| <li>Usuário adquire plano Nitro;</li><li>Plano Nitro libera benefícios ao usuário;</li>|
+|**Impacto**| <li>Usuário adquire plano Nitro</li><li>Plano Nitro libera benefícios ao usuário</li><li>Plano Nitro possui um pagamento mensal ou anual</li>|
 
 ## Reação
 |         |        |
@@ -760,7 +760,7 @@
 |**Classificação**| Objeto|
 |**Sinônimo**| Adicionar emoji|
 |**Noção**|Emojis que são anexados a uma mensagem.|
-|**Impacto**| <li>O usuário adiciona uma reação à uma mensagem;</li><li>O usuário visualiza reações de uma mensagem;</li>|
+|**Impacto**| <li>O usuário adiciona uma reação à uma mensagem</li><li>O usuário visualiza reações de uma mensagem</li>|
 
 ## Recolher categoria
 |         |        |

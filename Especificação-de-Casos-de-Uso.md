@@ -112,7 +112,7 @@ Senha|De 6 até 218 caracteres|Sim|
 
 **Fluxo de Exceção**
 **FE01:** 
-1. Usuário Bloqueado
+1. Usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)
 2 .Usuário deseja enviar a mensagem a um outro usuário.
 3. Usuário não consegue enviar a mensagem para pessoas bloqueadas. 	
 
@@ -156,7 +156,7 @@ Senha|De 6 até 218 caracteres|Sim|
 3. Usuário procura seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) pelo campo de usuários.
 
 **Fluxo de Exceção**<br/>
-**FE01:** Usuário Bloqueado
+**FE01:** Usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)
 1. Usuário clica no campo de pesquisa de usuários.
 2. Usuário digita o nome do seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).
 3. Nenhum resultado da pesquisa é retornado.
@@ -215,7 +215,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Pré-Requisito**  | Estar logado no discord |
 |**Fluxo Principal**  | <ol><li>Usuário abre lista de amigos</li><li>Usuário abre conversa com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) que deseja inciar uma chamada</li><li>Usuário escolhe entre chamada de vídeo/áudio</li><li>Clica no botão  para iniciar o tipo de chamada escolhido</li></ol> |
 |**Fluxo Alternativo**  | **FA01** <ol><li>Usuário abre lista de [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário clica com botão direito no [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) em que deseja inciar chamada</li><li>Usuário clica na opção iniciar chamada</li></ol> |
-|**Fluxo de Exceção**  | **FE01 - Usuário bloqueado** <ol><li>Usuário tenta iniciar chamada com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Discord abre um mensagem de erro</li><li>Usuário volta à lista de amigos</li></ol>|
+|**Fluxo de Exceção**  | **FE01 - Usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)** <ol><li>Usuário tenta iniciar chamada com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Discord abre um mensagem de erro</li><li>Usuário volta à lista de amigos</li></ol>|
 |**Pós-condições**  | Usuário está dentro da chamada com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) que iniciou a chamada |
 
 ### UC10 - Inicializar jogos
@@ -294,13 +294,13 @@ Senha|De 6 até 218 caracteres|Sim|
 
 | | |
 | ------| ------|
-|**Descrição**| Este caso de uso permite ao usuário bloquear outro usuário no Discord. |
+|**Descrição**| Este caso de uso permite ao usuário [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) outro usuário no Discord. |
 |**Ator(es)**| Usuário.|
-|**Pré-condições**|Estar logado no Discord, ter o usuário que será bloqueado, como [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou estar no mesmo servidor.|
-|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja bloquear um outro usuário: <ol><li> O usuário clica em um servidor.</li><li>O Usuário clica com o botão direito no perfil que deseja bloquear.</li><li> O Usuário clicar na opção “Bloquear”.</li><li> O Usuário confirma que deseja bloquear o perfil.</li></ol>|
-|**Fluxo alternativo**| **[FA01]** Bloquear pelo Direct <ol><li> O usuário abre as mensagens diretas.</li><li> O Usuário clica com o botão direito no perfil que deseja bloquear.</li><li> O Usuário clicar na opção “Bloquear”.</li><li> O Usuário confirma que deseja bloquear o perfil.</li></ol>|
+|**Pré-condições**|Estar logado no Discord, ter o usuário que será [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear), como [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou estar no mesmo servidor.|
+|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) um outro usuário: <ol><li> O usuário clica em um servidor.</li><li>O Usuário clica com o botão direito no perfil que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li><li> O Usuário clicar na opção “[Bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)”.</li><li> O Usuário confirma que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) o perfil.</li></ol>|
+|**Fluxo alternativo**| **[FA01]** [Bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) pelo Direct <ol><li> O usuário abre as mensagens diretas.</li><li> O Usuário clica com o botão direito no perfil que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li><li> O Usuário clicar na opção “[Bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)”.</li><li> O Usuário confirma que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) o perfil.</li></ol>|
 |**Fluxo de Exceção**| **[FE01]** Verificação de conexão à internet <br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário bloqueie outro usuário|
-|**Pós-condições**|O usuário bloqueado não pode enviar mensagens diretas e nem convidar para servidores, o usuário que executou a ação.|
+|**Pós-condições**|O usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) não pode enviar mensagens diretas e nem convidar para servidores, o usuário que executou a ação.|
 
 ## UC17 - Alterar avatar
 
@@ -309,7 +309,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Descrição**| Este caso de uso permite ao usuário alterar seu [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar) no Discord. |
 |**Ator(es)**| Usuário.|
 |**Pré-condições**|Estar logado no Discord.|
-|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja alterar o seu [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar): <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica com o botão direito no perfil que deseja bloquear.</li><li> O Usuário clicar na opção “Bloquear”.</li><li> O Usuário confirma que deseja bloquear o perfil.</li></ol>|
+|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja alterar o seu [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar): <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica com o botão direito no perfil que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li><li> O Usuário clicar na opção “[Bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)”.</li><li> O Usuário confirma que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) o perfil.</li></ol>|
 |**Fluxo de Exceção**| **[FE01]** Usuário não tem arquivo para submeter. <ol><li> O Usuário clica na opção "Configuração do usuário". </li><li> O Usuário clica na opção “Editar”, que está na área "Minha conta".</li><li> O Usuário clica na opção "Mudar [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar)".</li><li> O usuário não tem arquivo para submeter, então retorna para o passo 1 do **[FP01]**.</li></ol>|
 |**Pós-condições**|O [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar) é alterado.|
 
