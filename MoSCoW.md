@@ -69,7 +69,7 @@
 |RF38|O sistema deve permitir a geração de convites para os canais|MUST|
 |RF39|O sistema deve exibir o nome de usuário de quem manda a mensagem no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|MUST|
 |RF40|O sistema deve permitir a categorização dos canais|SHOULD|
-|RF41|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou categoria|SHOULD|
+|RF41|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria)|SHOULD|
 |RF42|O sistema deve permitir que o usuário inicie uma chamada por vídeo|SHOULD|
 |RF43|O sistema deve permitir que o usuário compartilhe a tela|SHOULD|
 |RF44|O sistema deve permitir o usuário visualizar as menções em um canal|SHOULD|
@@ -93,7 +93,7 @@
 |RF58|O sistema deve permitir ao usuário a criação de [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)|MUST|
 |RF59|O sistema deve permitir que o usuário se conecte a um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) disponível|MUST|
 |RF60|O sistema deve permitir ao usuário enviar as mensagens ao [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)|MUST|
-|RF61|O sistema deve permitir a diferenciação dos usuários por meio de cargos e permissões|MUST|
+|RF61|O sistema deve permitir a diferenciação dos usuários por meio de [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) e permissões|MUST|
 |RF62|O sistema deve permitir que o usuário entre em um servidor|MUST|
 |RF63|O sistema deve permitir que o usuário saia de um servidor|MUST|
 |RF64|O sistema deve permitir a adição de bots ao servidor|SHOULD|
@@ -102,10 +102,10 @@
 |RF67|O sistema deve permitir desativar o áudio do servidor para um usuário|SHOULD|
 |RF68|O sistema deve permitir a categorização dos canais|SHOULD|
 |RF69|O sistema deve permitir a escolha da região do servidor utilizado|SHOULD|
-|RF70|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou categoria|SHOULD|
+|RF70|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria)|SHOULD|
 |RF71|O sistema deve permitir silenciar servidor|SHOULD|
 |RF72|O sistema deve guardar um log com o histórico de alterações do servidor|SHOULD|
-|RF73|O sistema deve permitir que o usuário tranque ou restrinja os usuários do canal ou categoria|COULD|
+|RF73|O sistema deve permitir que o usuário tranque ou restrinja os usuários do canal ou [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria)|COULD|
 
 #### Integração com Jogos
 | ID | Descrição | Prioridade |
@@ -122,7 +122,7 @@
 | RNF4 | O sistema deve proporcionar uma interface intuitiva | MUST |
 | RNF5 | O sistema deve proporcionar baixa latência nas conversas de voz e vídeo | SHOULD |
 | RNF6 | O sistema deve ser multiplataforma (Android, iOS, Windows, macOS e Linux) | SHOULD |
-| RNF7 | O sistema deve proporcionar qualidade no compartilhamento de tela | COULD |
+| RNF7 | O sistema deve proporcionar qualidade no [compartilhamento de tela](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-tela) | COULD |
 | RNF8 | O sistema deve transmitir as alterações do sistema de forma informal | COULD |
 
 -------

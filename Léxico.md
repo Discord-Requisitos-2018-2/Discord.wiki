@@ -6,7 +6,7 @@
 |08/11/2018| Matheus Rodrigues | Adicionando léxicos: Cargo, Mensagem direta|0.4|
 |12/11/2018| Caio César Beleza | Adicionando léxicos: Cadastrar, Logar, encerrar sessão, mudar status, ficar disponível, não perturbar, invisível, ausente, sair de um servidor, baixar Discord|0.5|
 |12/11/2018| Igor Veludo | Adicionando léxicos: Fixar, Compartilhar arquivos, Mencionar, Buscar amigos, Editar canal, Idioma, Nota, Ícone|0.6|
-|13/11/2018| William Almeida | Adicionando léxicos: [Ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) , Reação, Central de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) , Copiar mensagem, Pesquisar no Google, Excluir mensagem, Recolher categoria, Corretor ortográfico, Categoria e Ocultar canais silenciados|0.7|
+|13/11/2018| William Almeida | Adicionando léxicos: [Ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) , Reação, Central de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) , Copiar mensagem, Pesquisar no Google, Excluir mensagem, Recolher categoria, Corretor ortográfico, [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) e Ocultar canais silenciados|0.7|
 |13/11/2018 | João Pedro Mota | Adicionando léxicos: Inicializador rápido,  Jogos integrados, Menções, Informações da conexão, Offline, Desfazer amizade, Modo Steamer, Sobreposição, Contas Sincronizadas | 0.8 |
 |13/11/2018 | Miguel Alves | Adição dos léxicos: Apelido, Auditoria, Bot, Chat, Lista de membros, Membros, Notificação, Permissão, Pesquisar mensagem, Servidor| 0.9|
 |13/11/2018 | Caio Oliveira | Adição dos léxicos: [Atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade), Convidar pessoas, Desativar áudio, Desativar conta, Desativar microfone, Desbloquear, Editar perfil, Excluir conta, Lista de amigos, Registro de operações  | 0.9.1|
@@ -274,7 +274,7 @@
 |**Classificação**| Estado|
 |**Sinônimo**| Canal mudo, canal em silêncio, canal silenciado|
 |**Noção**| O canal permanece em silêncio; Usuário silenciou o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).|
-|**Impacto**| <li>Usuário silencia canal e este torna-se um “canal mutado”;</li><li>Canal mutado não emite notificações de mensagem;</li><li>Canal mutado não emite som.</li>|
+|**Impacto**| <li>Usuário silencia canal e este torna-se um “[Canal mutado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-mutado)”;</li><li>[Canal mutado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-mutado) não emite notificações de mensagem;</li><li>[Canal mutado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-mutado) não emite som.</li>|
 
 ## Cargo
 |         |        |
@@ -282,8 +282,8 @@
 |**Nome**| **Cargo**|
 |**Classificação**| Estado |
 |**Sinônimo**| Cargos |
-|**Noção**| Cargo é o nível de permissão de um determinado usuário no servidor.|
-|**Impacto**|<li>Dependendo do nível do cargo, o usuário remove outro usuário do servidor.</li><li>Dependendo do nível do cargo, o usuário pode silenciar um usuário para o servidor</li><li>Um usuário administrador altera o nome ou região do servidor.</li><li>Dependendo do nível do cargo, o usuário cria canais de voz</li><li>Dependendo do nível do cargo, o usuário exclui canais de texto</li><li>Dependendo do nível do cargo, o usuário atribui cargo a um membro do servidor</li><li>Dependendo do nível do cargo, o usuário expulsa participante do servidor</li>|
+|**Noção**| [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) é o nível de permissão de um determinado usuário no servidor.|
+|**Impacto**|<li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário remove outro usuário do servidor.</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário pode silenciar um usuário para o servidor</li><li>Um usuário administrador altera o nome ou região do servidor.</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário cria canais de voz</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário exclui canais de texto</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário atribui [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) a um membro do servidor</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário expulsa participante do servidor</li>|
 
 ## Categoria
 |         |        |
@@ -292,7 +292,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Seção, divisão, separação de canais |
 |**Noção**| Área onde os [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) e voz são divididos e listados. |
-|**Impacto**| <li>O usuário visualiza a lista de categorias de um servidor.</li><li>Em uma categoria os canais pertencentes a ela são listados abaixo da mesma.</li><li>O usuário pode editar as categorias.</li><li>O usuário pode escolher as permissões das categorias.</li>|
+|**Impacto**| <li>O usuário visualiza a lista de [categorias](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) de um servidor.</li><li>Em uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) os canais pertencentes a ela são listados abaixo da mesma.</li><li>O usuário pode editar as [categorias](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria).</li><li>O usuário pode escolher as permissões das [categorias](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria).</li>|
 
 ## Central de ajuda 
 |         |        |
@@ -310,7 +310,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Conversa por vídeo |
 |**Noção**| Espaço reservaado para uma conversa audiovisual entre 2 ou mais usuários do Discord |
-|**Impacto**|<li>O usuário compartilha tela em uma chamada de vídeo.</li><li>O usuário pode mutar o microfone em uma chamada de vídeo.</li><li>O usuário tem uma conversa audiovisual privada com um usuário na chamada de vídeo.</li><li>O usuário tem uma conversa audiovisual privada com um grupo de usuários na chamada de vídeo.</li>|
+|**Impacto**|<li>O usuário [compartilha tela](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-tela) em uma [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li><li>O usuário pode mutar o microfone em uma [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li><li>O usuário tem uma conversa audiovisual privada com um usuário na [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li><li>O usuário tem uma conversa audiovisual privada com um grupo de usuários na [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li>|
 
 ## Chamada de voz
 |         |        |
@@ -319,7 +319,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Voice chat |
 |**Noção**| Diálogo privado no Discord entre um ou mais usuários.|
-|**Impacto**|<li>O usuário tem um diálogo privado com outro usuário na chamada de voz.</li><li>O usuário tem um diálogo privado com um grupo de usuários na chamda de voz.</li><li>O usuário não pode iniciar uma chamada de voz com um usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li><li>O usuário pode mutar o microfone em uma chamada de voz.</li>|
+|**Impacto**|<li>O usuário tem um diálogo privado com outro usuário na [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz).</li><li>O usuário tem um diálogo privado com um grupo de usuários na chamda de voz.</li><li>O usuário não pode iniciar uma [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz) com um usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li><li>O usuário pode mutar o microfone em uma [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz).</li>|
 
 ## Chat
 |         |        |
@@ -346,7 +346,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| Compartilhamento de tela, compartilha tela |
 |**Noção**| Compartilhando tela, o usuário reflete a visualização da tela do seu dispositivo.|
-|**Impacto**|<li>O usuário compartilha tela na chamada de vídeo.</li><li>O usuário ativa o compartilhamento de tela na conversa em grupo.</li><li>O usuário não compartilha tela em um servidor.</li>|
+|**Impacto**|<li>O usuário [compartilha tela](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-tela) na [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li><li>O usuário ativa o [compartilhamento de tela](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-tela) na conversa em grupo.</li><li>O usuário não [compartilha tela](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-tela) em um servidor.</li>|
 
 ## Contas sincronizadas
 |         |        |
@@ -562,7 +562,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Relação de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) |
 |**Noção**| Pode mudar informações no perfil do usuário |
-|**Impacto**| <li>Usuário pode ver [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) online</li><li>Usuário pode ver servidores em comum com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário pode iniciar chamada de voz com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Iniciar chamada de vídeo com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário pode desfazer amizade com usuários</li>|
+|**Impacto**| <li>Usuário pode ver [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) online</li><li>Usuário pode ver servidores em comum com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário pode iniciar [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz) com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Iniciar [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo) com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário pode desfazer amizade com usuários</li>|
 
 ## Lista de membros
 |         |        |
@@ -598,7 +598,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| - |
 |**Noção**| Usuário menciona outro usuário no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.|
-|**Impacto**|<li>Usuário mencionado pode visualizar onde foi mencionado no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.</li><li>Usuário pode mencionar outro usuário pelo seu cargo no servidor</li>|
+|**Impacto**|<li>Usuário mencionado pode visualizar onde foi mencionado no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.</li><li>Usuário pode mencionar outro usuário pelo seu [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) no servidor</li>|
 
 ## Menções
 |         |        |
@@ -696,7 +696,7 @@
 |**Nome:**| **Notificação**|
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Aviso|
-|**Noção:**| Alerta sobre atualizações nos [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor, categoria ou acontecimentos específicos.|
+|**Noção:**| Alerta sobre atualizações nos [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor, [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) ou acontecimentos específicos.|
 |**Impacto:**|<li>O Discord avisa com notificação quando novas mensagens de texto são enviadas ao canal;</li><li>O Discord envia uma notificação quando um usuário entra no [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);</li><li>O Discord envia uma notificação quando um usuário sai do [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);</li><li>O Discord manda notificação quando desliga-se o áudio;</li><li>O Discord envia notificação de chamada recebida;</li>|
 
 ## Ocultar canais silenciados
@@ -724,7 +724,7 @@
 |**Classificação:**| Verbo|
 |**Sinônimo:**|Permission|
 |**Noção:**| Série de ações específicas que podem ser realizadas pelos usuários conforme concedidas à eles;|
-|**Impacto:**|<li>Permissão para gerenciar servidor;</li><li>Permissão para atribuir cargo a um membro do servidor;</li><li>Permissão para mover membro de canal;</li><li>Permissão para gerar convite;</li><li>Permissão para convidar participante;</li><li>Permissão para expulsar participante;</li><li>Permissão para silenciar membro para o canal;</li>|
+|**Impacto:**|<li>Permissão para gerenciar servidor;</li><li>Permissão para atribuir [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) a um membro do servidor;</li><li>Permissão para mover membro de canal;</li><li>Permissão para gerar convite;</li><li>Permissão para convidar participante;</li><li>Permissão para expulsar participante;</li><li>Permissão para silenciar membro para o canal;</li>|
 
 ## Pesquisar Mensagem
 |         |        |
@@ -768,8 +768,8 @@
 |**Nome**| **Recolher categoria**|
 |**Classificação**| Verbo|
 |**Sinônimo**| Encurtar, esconder |
-|**Noção**|O usuário encurta uma categoria de canais do Discord.|
-|**Impacto**| <li>O usuário escolhe recolher uma categoria;</li><li>Apenas os canais ativos ficam com nomes visíveis;</li><li>Os demais canais são escondidos enquanto a categoria permanecer recolhida;</li>|
+|**Noção**|O usuário encurta uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) de canais do Discord.|
+|**Impacto**| <li>O usuário escolhe recolher uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria);</li><li>Apenas os canais ativos ficam com nomes visíveis;</li><li>Os demais canais são escondidos enquanto a [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) permanecer recolhida;</li>|
 
 ## Registro de operações
 |         |        |
@@ -796,7 +796,7 @@
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Server|
 |**Noção:**| É o local destinado à interação em grupo e construção da comunidade; Elemento maior de comunicação do Discord; Possui canal(is) de texto e canal(is) de voz;|
-|**Impacto:**|<li>O usuário envia mensagem em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) pertencente ao servidor;</li><li>O usuário convida [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) para um servidor;</li><li>O usuário pode adicionar [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) ao servidor;</li><li>O usuário pode interagir com os [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) dentro do servidor;</li><li>O administrador do servidor pode definir cargos e permissões;</li>|
+|**Impacto:**|<li>O usuário envia mensagem em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) pertencente ao servidor;</li><li>O usuário convida [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) para um servidor;</li><li>O usuário pode adicionar [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) ao servidor;</li><li>O usuário pode interagir com os [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) dentro do servidor;</li><li>O administrador do servidor pode definir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) e permissões;</li>|
 
 ## Sobreposição
 |         |        |
@@ -822,8 +822,8 @@
 |**Nome**| **Usuário**|
 |**Classificação**:| Sujeito|
 |**Sinônimo**| Usuários, gamer, gamers |
-|**Noção**| Possui conta e acessa o Discord para utilizar serviços como chamada de voz, chamada de vídeo e [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) e alterar dados.|
-|**Impacto**| <li>O usuário utiliza os serviços (chamada de vídeo, chamada de voz e [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)).</li><li>O usuário cria servidores.</li><li>O usuário compartilha tela.</li><li>O usuário adiciona e exclui [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li><li>O usuário pode alterar seus dados pessoais.</li>|
+|**Noção**| Possui conta e acessa o Discord para utilizar serviços como [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz), [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo) e [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) e alterar dados.|
+|**Impacto**| <li>O usuário utiliza os serviços ([chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo), [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz) e [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)).</li><li>O usuário cria servidores.</li><li>O usuário [compartilha tela](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-tela).</li><li>O usuário adiciona e exclui [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li><li>O usuário pode alterar seus dados pessoais.</li>|
 
 ## Usuário Nitro
 |         |        |
@@ -832,4 +832,4 @@
 |**Classificação**:| Sujeito|
 |**Sinônimo**| Usuário Nitro, usuário premium|
 |**Noção**| Usuário que assina Plano Nitro e possui mais benefícios que usuários comuns|
-|**Impacto**| <li>Usuário Nitro compartilha tela com maior resolução;</li><li>Usuário Nitro personaliza avatares</li><li>Usuário Nitro escolhe Tag personalizada.</li>|
+|**Impacto**| <li>Usuário Nitro [compartilha tela](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-tela) com maior resolução;</li><li>Usuário Nitro personaliza avatares</li><li>Usuário Nitro escolhe Tag personalizada.</li>|

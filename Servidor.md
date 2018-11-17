@@ -39,7 +39,7 @@ A análise de protocolo em questão foi identificada como AnaProServ01 e pode se
 |RF58|O sistema deve permitir ao usuário a criação de canais de texto|
 |RF59|O sistema deve permitir que o usuário se conecte a um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) disponível|
 |RF60|O sistema deve permitir ao usuário enviar as mensagens ao canal de texto|
-|RF61|O sistema deve permitir a diferenciação dos usuários por meio de cargos e permissões|
+|RF61|O sistema deve permitir a diferenciação dos usuários por meio de [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) e permissões|
 |RF62|O sistema deve permitir que o usuário entre em um servidor|
 |RF63|O sistema deve permitir que o usuário saia de um servidor|
 |RF64|O sistema deve permitir a adição de bots ao servidor|
@@ -48,8 +48,8 @@ A análise de protocolo em questão foi identificada como AnaProServ01 e pode se
 |RF67|O sistema deve permitir desativar o áudio do servidor para um usuário|
 |RF68|O sistema deve permitir a categorização dos canais|
 |RF69|O sistema deve permitir a escolha da região do servidor utilizado|
-|RF70|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou categoria|
+|RF70|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria)|
 |RF71|O sistema deve permitir silenciar servidor|
 |RF72|O sistema deve guardar um log com o histórico de alterações do servidor|
-|RF73|O sistema deve permitir que o usuário tranque ou restrinja os usuários do canal ou categoria|
+|RF73|O sistema deve permitir que o usuário tranque ou restrinja os usuários do canal ou [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria)|
 

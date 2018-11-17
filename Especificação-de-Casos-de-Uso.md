@@ -213,7 +213,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Descrição**  | Nesse caso o usuário incia chamada |
 |**Ator(res)**  | Usuário |
 |**Pré-Requisito**  | Estar logado no discord |
-|**Fluxo Principal**  | <ol><li>Usuário abre lista de amigos</li><li>Usuário abre conversa com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) que deseja inciar uma chamada</li><li>Usuário escolhe entre chamada de vídeo/áudio</li><li>Clica no botão  para iniciar o tipo de chamada escolhido</li></ol> |
+|**Fluxo Principal**  | <ol><li>Usuário abre lista de amigos</li><li>Usuário abre conversa com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) que deseja inciar uma chamada</li><li>Usuário escolhe entre [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo)/áudio</li><li>Clica no botão  para iniciar o tipo de chamada escolhido</li></ol> |
 |**Fluxo Alternativo**  | **FA01** <ol><li>Usuário abre lista de [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário clica com botão direito no [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) em que deseja inciar chamada</li><li>Usuário clica na opção iniciar chamada</li></ol> |
 |**Fluxo de Exceção**  | **FE01 - Usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)** <ol><li>Usuário tenta iniciar chamada com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Discord abre um mensagem de erro</li><li>Usuário volta à lista de amigos</li></ol>|
 |**Pós-condições**  | Usuário está dentro da chamada com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) que iniciou a chamada |
@@ -271,13 +271,13 @@ Senha|De 6 até 218 caracteres|Sim|
 
 |  |  |
 |--|--|
-| **Descrição** |  Atribuir um cargo contendo permissões e restrições a um conjunto de membros de um servidor |
+| **Descrição** |  Atribuir um [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) contendo permissões e restrições a um conjunto de membros de um servidor |
 | **Ator(es)**  | Usuário, Discord |
-| **Pré-Requisitos** |Possuir permissão de atribuir cargos em um servidor, possuir cargos criados no servidor e possuir membros no servidor |
-| **Fluxo Principal** |Usuário abre o Discord<br/>Usuário seleciona o servidor desejado no qual possui permissão de atribuir cargos<br/>Usuário seleciona um membro do servidor na lista de membros<br/>Usuário seleciona os cargos que o membro terá<br/>Discord atribui o cargo ao membro dentro do servidor <br/>|
+| **Pré-Requisitos** |Possuir permissão de atribuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) em um servidor, possuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) criados no servidor e possuir membros no servidor |
+| **Fluxo Principal** |Usuário abre o Discord<br/>Usuário seleciona o servidor desejado no qual possui permissão de atribuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo)<br/>Usuário seleciona um membro do servidor na lista de membros<br/>Usuário seleciona os [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) que o membro terá<br/>Discord atribui o [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) ao membro dentro do servidor <br/>|
 | **Fluxo Alternativo** | |
-| **Fluxo de Exceção** | Usuário não possui permissão para atribuir cargo (A opção não aparece)<br/> Usuário perdeu a permissão para atribuir cargo durante a realização do ato.|
-| **Pós-condições** | Membros com cargos devidamente atribuídos |
+| **Fluxo de Exceção** | Usuário não possui permissão para atribuir [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) (A opção não aparece)<br/> Usuário perdeu a permissão para atribuir [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) durante a realização do ato.|
+| **Pós-condições** | Membros com [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) devidamente atribuídos |
 
 ## UC15 - Consultar suporte
 |   |   |
@@ -285,7 +285,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Descrição:**| Encontrar [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda)  em questões relacionadas ao Discord|
 |**Ator(es):**|<li> Usuário<li> Atendende do Discord|
 | **Pré-Requisitos:** | Acesso à plataforma discord.gg |
-| **Fluxo Principal**| **[FP01]**<ol><li>O usuário acessa a plataforma discord.gg<li>O usuário acessa a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de assistência.<li>O usuário seleciona a categoria “[Ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda)  e assistência”<li>O usuário escolhe o tema no qual ele procura [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) <li>O usuário seleciona algum tópico dentro do tema <li>O Discord lista solução para o tópico **[FA01]** </li></ol> |
+| **Fluxo Principal**| **[FP01]**<ol><li>O usuário acessa a plataforma discord.gg<li>O usuário acessa a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de assistência.<li>O usuário seleciona a [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) “[Ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda)  e assistência”<li>O usuário escolhe o tema no qual ele procura [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) <li>O usuário seleciona algum tópico dentro do tema <li>O Discord lista solução para o tópico **[FA01]** </li></ol> |
 |**Fluxo Alternativo** | **[FA01]** - O usuário não encontra solução nos problemas recorrents<ol><li>Os tópicos não atendem o usuário<li>O usuário acessa a opção “Enviar solicitação”<li>O usuário seleciona o motivo do contato.<li>O Discord dispõe os campos de email, descrição do problema, assunto e campo para anexos.<li>O usuário seleciona a plataforma em que teve o problema.<li>O usuário preenche o captcha.<li>O usuário seleciona o botão de enviar.<li>O Discord envia um email informando o recebimento do pedido.</li></ol>
 |**Fluxo de Exceção**|**[FE01]** - Dado obrigatório não inserido.<ol><li>O Discord disponibiliza os campos da solicitação.<li>O Discord destaca os itens obrigatórios.<li>O usuário deixa de preencher um dos campos obrigatórios.<li> O usuário envia a solicitação.<li>O Discord identifica os campos vazios.<li> O Discord retorna para a etapa 4 do **[FA01]**</li></ol>**[FE02]** - Email inválido <ol><li>O Discord disponibiliza os campos da solicitação.<li>O usuário preenche os campos.<li>O usuário preenche o email com o formato incorreto.<li>O usuário envia a solicitação.<li>O Discord identifica que a formatação do email é inválida.<li>O Discord retorna para a etapa 4 do **[FA01]**</li></ol>|
 |**Pós-condições:**| O usuário é esclarecido sobre seu problema.

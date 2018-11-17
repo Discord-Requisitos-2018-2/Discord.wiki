@@ -155,12 +155,12 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Atribuir permissões e restrições a um conjunto de membros de um servidor.|
-|**Contexto**| **Pré-condições** <br/>Estar logado no Discord;<br/>Possuir permissão de atribuir cargos em um servidor;<br/>  Possuir cargos criados no servidor;<br/>Possuir membros no servidor;<br/><br/>**Pós-condições**<br/>Membros com cargos devidamente atribuídos.|
+|**Contexto**| **Pré-condições** <br/>Estar logado no Discord;<br/>Possuir permissão de atribuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) em um servidor;<br/>  Possuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) criados no servidor;<br/>Possuir membros no servidor;<br/><br/>**Pós-condições**<br/>Membros com [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) devidamente atribuídos.|
 |**Atores**| Usuário e Discord.|
 |**Recursos**|Conexão com internet e servidor.|
-|**Episódios**| <li>Usuário abre o Discord</li><li> Usuário seleciona o servidor desejado no qual possui permissão de atribuir cargos.</li><li>Usuário seleciona um membro do servidor na lista de membros.</li><li>Usuário seleciona os cargos que o membro terá</li><li>Discord atribui o cargo ao membro dentro do servidor</li>|
-|**Restrição**| Usuário não possuir um servidor<br/>Usuário não possuir permissões de delegação de cargos.|
-|**Exceção**| Usuário ter privilégios revogados por um membro de cargo superior.<br>Membro deixar o servidor.|
+|**Episódios**| <li>Usuário abre o Discord</li><li> Usuário seleciona o servidor desejado no qual possui permissão de atribuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo).</li><li>Usuário seleciona um membro do servidor na lista de membros.</li><li>Usuário seleciona os [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) que o membro terá</li><li>Discord atribui o [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) ao membro dentro do servidor</li>|
+|**Restrição**| Usuário não possuir um servidor<br/>Usuário não possuir permissões de delegação de [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo).|
+|**Exceção**| Usuário ter privilégios revogados por um membro de [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) superior.<br>Membro deixar o servidor.|
 
 ## Buscar amigos:
 | | |
@@ -209,11 +209,11 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Criar Categoria de canais no Servidor.|
-|**Contexto**|**Pré-condições**<br/> Ser membro de um servidor.<br/>Ter a permissão para criar uma categoria.<br/><br/>**Pós-condições**<br/>A categoria é criada no Servidor.|
+|**Contexto**|**Pré-condições**<br/> Ser membro de um servidor.<br/>Ter a permissão para criar uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria).<br/><br/>**Pós-condições**<br/>A [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) é criada no Servidor.|
 |**Atores**| Usuário e Discord|
-|**Recursos**| Servidor, Categoria e Permissão|
-|**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário clica sobre a opção de mostrar o menu do servidor.<br/>O usuário clica na opção “Criar categoria”. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário digita o nome da categoria.<br/>O usuário clica sobre o botão “Criar categoria”.<br/>A categoria é criada. [EXCEÇÃO: A categoria não é criada caso nenhum nome seja digitado pelo usuário.]|
-|**Exceção**| Categoria não é criada.<br/>Categoria sem nome.|
+|**Recursos**| Servidor, [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) e Permissão|
+|**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário clica sobre a opção de mostrar o menu do servidor.<br/>O usuário clica na opção “Criar categoria”. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário digita o nome da [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria).<br/>O usuário clica sobre o botão “Criar categoria”.<br/>A [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) é criada. [EXCEÇÃO: A [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) não é criada caso nenhum nome seja digitado pelo usuário.]|
+|**Exceção**| [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) não é criada.<br/>[categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) sem nome.|
 
 ## Criar canal de texto
 |||
@@ -222,7 +222,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto:**|**Pré condições:**<br/> Ser membro de um servidor;<br/>Ter a permissão para criar um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto);<br/>**Pós condições:**<br/> Um novo [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado;|
 |**Atores:**| Usuário, Discord;|
 |**Recursos:**| Servidor, Canal de texto e Permissão;|
-|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à categoria a qual deseja que o canal criado seja parte.[EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>O usuário clica sobre o botão “Criar canal”.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado.|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) a qual deseja que o canal criado seja parte.[EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>O usuário clica sobre o botão “Criar canal”.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado.|
 |**Exceção:**| [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) não é criado;<br/> [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado sem nome;|
 |**Restrição:**|-|
 
@@ -234,14 +234,14 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto:**| **Pré condições:**<br/>Ser membro de um servidor;<br/>Ter a permissão para criar um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);<br/>**Pós condições:**<br/>Um novo [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado;|	
 |**Atores:**| Usuário, Discord;|
 |**Recursos:**| Servidor, [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) e Permissão;|
-|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à categoria a qual deseja que o canal criado seja parte. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz).<br/>O usuário clica sobre o botão “Criar canal”.<br/>O [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado.|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) a qual deseja que o canal criado seja parte. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz).<br/>O usuário clica sobre o botão “Criar canal”.<br/>O [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado.|
 |**Exceção:**| [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) não é criado; Criar [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) sem nome;|
 |**Restrição:**|-|
 
 ## Criar Servidor
 | | |
 | ------| ------|
-|**Objetivo**| Ter acesso ao [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) e chamada de voz com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).|
+|**Objetivo**| Ter acesso ao [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) e [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz) com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).|
 |**Contexto**|**Pré-condições**<br/> Ter acesso à internet<br/>Conta no Discord<br/><br/>**Pós-condições**<br/>Servidor criado.|
 |**Atores**| Usuário e Discord|
 |**Recursos**| Internet</br>Discord|
@@ -418,12 +418,12 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Recolher categoria:
 | | |
 | ------| ------|
-|**Objetivo**| Tornar listagem de canais de uma categoria mais simples;|
-|**Contexto**|**Pré-condições** <br/>Ser membro de um servidor; <br/> Existir ao menos uma categoria; <br/> **Pós-condições**<br/>[canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) da categoria não ativos se tornam invisíveis; <br/> O nome dos [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) que o ator da ação são ocultados; <br/> [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) que possuem usuários ativos são listados sem nome mas com os avatares dos usuários alinhados;||
+|**Objetivo**| Tornar listagem de canais de uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) mais simples;|
+|**Contexto**|**Pré-condições** <br/>Ser membro de um servidor; <br/> Existir ao menos uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria); <br/> **Pós-condições**<br/>[canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) da [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) não ativos se tornam invisíveis; <br/> O nome dos [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) que o ator da ação são ocultados; <br/> [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) que possuem usuários ativos são listados sem nome mas com os avatares dos usuários alinhados;||
 |**Atores**| Usuário|
 |**Recursos**| Discord|
-|**Episódios**| <li>O usuário faz login na aplicação;</li><li> O usuário escolhe algum servidor que seja membro; </li><li> O usuário pressiona a seta ao lado do nome de uma categoria;</li><li> Os canais não ativos se tornam invisíveis;</li>|
-|**Exceção**| Categoria sem canais;<br>  Usuário não pertence a nenhum servidor;|
+|**Episódios**| <li>O usuário faz login na aplicação;</li><li> O usuário escolhe algum servidor que seja membro; </li><li> O usuário pressiona a seta ao lado do nome de uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria);</li><li> Os canais não ativos se tornam invisíveis;</li>|
+|**Exceção**| [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) sem canais;<br>  Usuário não pertence a nenhum servidor;|
 
 ## Sair de Chamada Privada:
 | | |

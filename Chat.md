@@ -38,7 +38,7 @@ Abaixo estão os requisitos elicitados:
 |RF38|O sistema deve permitir a geração de convites para os canais|
 |RF39|O sistema deve exibir o nome de usuário de quem manda a mensagem no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
 |RF40|O sistema deve permitir a categorização dos canais|
-|RF41|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou categoria|
+|RF41|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria)|
 |RF42|O sistema deve permitir que o usuário inicie uma chamada por vídeo|
 |RF43|O sistema deve permitir que o usuário compartilhe a tela|
 |RF44|O sistema deve permitir o usuário visualizar as menções em um canal|
