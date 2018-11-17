@@ -22,7 +22,7 @@ Com o foco na utilização para comunicações em jogos digitais, é de grande i
 Para que o usuário se sinta mais confortável durante a utilização do Discord, as transmissões tanto de status quanto notas de atualização são feitas de forma informal, deixando tudo de forma mais fácil e engraçada.
 
 #### Requisito de Usabilidade 3
-Na versão web, o sistema deve permitir que o usuário use parcialmente as funcionalidades, sem a necessidade um cadastro prévio.
+Na versão web, o sistema deve permitir que o usuário use parcialmente as funcionalidades, sem a necessidade um [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) prévio.
 
 #### Requisito de Usabilidade 4
 O sistema deve ser intuitivo, isto é, deve apresentar informações ou símbolos evidentes para que assim o usuário tenha facilidade e simplicidade ao utilizar as funcionalidades do sistema.

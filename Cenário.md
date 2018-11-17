@@ -84,7 +84,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**|**Pré-condições** <br/>Ter acesso à internet;<br/>Estar logado no Discord;<br/>Estar em um servidor.<br/><br/>**Pós-condições**<br/>Bot adicionado com sucesso.|
 |**Atores**| Usuário|
 |**Recursos**| Internet<br/>Discord.|
-|**Episódios**| Usuário acessa lista de bots;<br/>Usuário procura por bot (por nome ou categoria);<br/>Usuário clica no bot;<br/>Usuário convida bot para servidor;<br/>Usuário escolhe em qual servidor adicionará o bot.|
+|**Episódios**| Usuário acessa lista de [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot);<br/>Usuário procura por bot (por nome ou categoria);<br/>Usuário clica no bot;<br/>Usuário convida bot para servidor;<br/>Usuário escolhe em qual servidor adicionará o bot.|
 |**Restrição**| - |
 |**Exceção**| Perda de conexão por parte do usuário ou do Discord durante o processo.|
 
@@ -187,12 +187,12 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Ter acesso ao Discord e permanecer com os dados de usuário salvos.|
-|**Contexto**|Uma pessoa quer conversar com seus [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) enquanto joga online, então ela fará um cadastro no Discord|
+|**Contexto**|Uma pessoa quer conversar com seus [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) enquanto joga online, então ela fará um [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) no Discord|
 |**Pré-condições**|<br/> Ter acesso à internet;<br/>Ter E-mail<br/><br/>
-|**Pós-condições**| <br/>Usuário agora possui um cadastro do Discord.
+|**Pós-condições**| <br/>Usuário agora possui um [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) do Discord.
 |**Atores**| Usuário;<br/>Discord<br/>
-|**Episódios**| A pessoa liga o computador;<br/>A pessoa clica no ícone do Discord para abrí-lo;<br/>A pessoa se depara com a tela inicial, onde pode fazer o login, cadastrar uma conta, ou relembrar a senha;<br/>A pessoa clica no botão "Registre-se";<br/>A tela de criação de conta aparece;<br/>A pessoa digita seu e-mail, nome de usuário e senha nos campos correspondentes;<br/>A pessoa clica no botão "continuar";<br/>A pessoa entra em seu e-mail e abre o e-mail enviado à ela pelo Discord;<br/>A pessoa clica no link de ativação de conta e é redirecionada ao Discord;<br/>A pessoa agora é um usuário cadastrado no Discord.
-|**Restrição**| Digitar corretamente os dados de cadastro.
+|**Episódios**| A pessoa liga o computador;<br/>A pessoa clica no ícone do Discord para abrí-lo;<br/>A pessoa se depara com a tela inicial, onde pode fazer o login, [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) uma conta, ou relembrar a senha;<br/>A pessoa clica no botão "Registre-se";<br/>A tela de criação de conta aparece;<br/>A pessoa digita seu e-mail, nome de usuário e senha nos campos correspondentes;<br/>A pessoa clica no botão "continuar";<br/>A pessoa entra em seu e-mail e abre o e-mail enviado à ela pelo Discord;<br/>A pessoa clica no link de ativação de conta e é redirecionada ao Discord;<br/>A pessoa agora é um usuário [cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) no Discord.
+|**Restrição**| Digitar corretamente os dados de [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).
 |**Exceção**| <ul><li>Perda de conexão por parte do usuário ou do Discord.</li><li>O usuário digita algum dado inválido.</li></ul>|
 
 ## Convidar para servidor
@@ -327,7 +327,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Autenticar o usuário e permitir seu acesso ao Discord.|
-|**Contexto**|**Pré-condições**<br/> Possuir cadastro no Discord<br/>Não estar logado<br/>Ter acesso à internet<br/><br/>**Pós-condições** <br/>Acessar com sucesso e ir para a página incial do Discord.|
+|**Contexto**|**Pré-condições**<br/> Possuir [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) no Discord<br/>Não estar logado<br/>Ter acesso à internet<br/><br/>**Pós-condições** <br/>Acessar com sucesso e ir para a página incial do Discord.|
 |**Atores**| Usuário|
 |**Recursos**|Discord<br/>Internet<br/>Email<br/>Senha|
 |**Episódios**| Usuário abre a aplicação.<br/>Usuário insere email.<br/>Usuário insere senha.<br/>Usuário clica em "Entrar" para acessar o Discord.|<br/>
@@ -368,13 +368,13 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Interagir com Bot
 | | |
 | ------| ------|
-|**Objetivo**| Interação com Bot para conversar e/ou realização de [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) (Ex tocar música, tocar vídeo, etc).|
-|**Contexto**|**Pré-condições** <br/>Ter acesso à internet;<br/>Estar logado no Discord;<br/>Estar em um servidor;<br/>Ter pelo menos um bot adicionado no servidor.<br/><br/>**Pós-condições**<br/>Usuário interagiu com o bot.|
+|**Objetivo**| Interação com [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) para conversar e/ou realização de [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) (Ex tocar música, tocar vídeo, etc).|
+|**Contexto**|**Pré-condições** <br/>Ter acesso à internet;<br/>Estar logado no Discord;<br/>Estar em um servidor;<br/>Ter pelo menos um [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) adicionado no servidor.<br/><br/>**Pós-condições**<br/>Usuário interagiu com o [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot).|
 |**Atores**|Usuário e Discord|
-|**Recursos**| Internet;<br/>Discord;<br/>Servidor;<br/>Bot.|
-|**Episódios**|Usuário entra no servidor;<br/>Se usuário não sabe comandos do bot, pesquisa por ajuda;<br/>Usuário inicia bot;<br/>Usuário usa comandos do bot para conversar e/ou realizar [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade).<br/>Discord retorna respostas ao comandos através do bot.|
-|**Restrição**| Escrever corretamente os comandos do bot.|
-|**Exceção**| Perda de conexão por parte do usuário ou do Discord durante o processo.<br/>Exclusão do bot por parte de outro usuário do servidor.|
+|**Recursos**| Internet;<br/>Discord;<br/>Servidor;<br/>[bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot).|
+|**Episódios**|Usuário entra no servidor;<br/>Se usuário não sabe comandos do [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot), pesquisa por ajuda;<br/>Usuário inicia [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot);<br/>Usuário usa comandos do [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) para conversar e/ou realizar [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade).<br/>Discord retorna respostas ao comandos através do [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot).|
+|**Restrição**| Escrever corretamente os comandos do [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot).|
+|**Exceção**| Perda de conexão por parte do usuário ou do Discord durante o processo.<br/>Exclusão do [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) por parte de outro usuário do servidor.|
 
 ## Ir para Início
 | | |

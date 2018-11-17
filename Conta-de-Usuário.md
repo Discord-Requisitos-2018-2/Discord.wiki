@@ -39,8 +39,8 @@ Nesta técnica pede-se à uma pessoa realizar uma tarefa específica e, ao mesmo
 ## 3. Resultados
 | ID | Descrição |
 |--|--|
-|RF19|O sistema deve ser capaz de realizar o cadastro de usuário|
-|RF20|O sistema deve permitir o login do usuário cadastrado|
+|RF19|O sistema deve ser capaz de realizar o [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) de usuário|
+|RF20|O sistema deve permitir o login do usuário [cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar)|
 |RF21|O sistema deve permitir ao usuário alterar seus dados|
 |RF22|O sistema deve permitir ao usuário desativar sua conta|
 |RF23|O sistema deve permitir ao usuário recuperar sua conta|

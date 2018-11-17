@@ -119,7 +119,7 @@
 | ------- | ------ |
 |**Nome**| **Adicionar atalho**|
 |**Classificação**| Verbo |
-|**Sinônimo**| Criar atalho, gravar atalho, cadastrar atalho |
+|**Sinônimo**| Criar atalho, gravar atalho, [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) atalho |
 |**Noção**| O usuário atribui ações que serão realizadas ao apertar determinado conjunto de teclas |
 |**Impacto**|<li>O usuário utiliza um [atalho do teclado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atalho-do-teclado) para realizar uma ação.</li><li>O usuário poupa tempo ao utilizar o [atalho do teclado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atalho-do-teclado).</li>|
 
@@ -229,7 +229,7 @@
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Bots|
 |**Noção:**| Software externo com comportamento específico no Discord; Elemento de criação da comunidade para incrementar a experiência no Discord;|
-|**Impacto:**| <li>O Bot realiza as tarefas, para as quais foi programado, dentro do servidor (Toca músicas, toca áudios específicos, realiza pesquisas);</li><li>O Bot envia seus comandos por mensagem privada conforme solicitação;</li><li>O Bot envia sua documentação por mensagem privada conforme solicitação;</li>|
+|**Impacto:**| <li>O [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) realiza as tarefas, para as quais foi programado, dentro do servidor (Toca músicas, toca áudios específicos, realiza pesquisas);</li><li>O [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) envia seus comandos por mensagem privada conforme solicitação;</li><li>O [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) envia sua documentação por mensagem privada conforme solicitação;</li>|
 
 ## Buscar amigos
 |         |        |
@@ -247,7 +247,7 @@
 |**Classificação**:| Verbo|
 |**Sinônimo**| Registrar, criar conta|
 |**Noção**| Criar conta para acesso ao discord|
-|**Impacto**|<li>O usuário que se cadastra, pode acessar sua conta</li><li>Usuário passa a ter o estado "cadastrado"</li><li>As informações do usuário cadastrado ficam salvas.</li>|
+|**Impacto**|<li>O usuário que se [cadastra](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar), pode acessar sua conta</li><li>Usuário passa a ter o estado "[cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar)"</li><li>As informações do usuário [cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) ficam salvas.</li>|
 
 ## Canal de texto
 |         |        |
@@ -256,7 +256,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Canais de texto |
 |**Noção**| Local reservado em um servidor para usuários se comunicarem por texto|
-|**Impacto**|<li>O usuário executa tarefas de um bot no canal de texto.</li><li>O usuário envia emoji para os participantes do servidor em um canal de texto</li><li>O usuário compartilha links no canal de texto.</li><li>O usuário pode mencionar outro usuário no canal de texto.</li><li>O usuário pode fixar uma mensagem no canal de texto.</li><li>O usuário pode compartilhar arquivos no canal de texto.</li><li>O usuário pode reagir à uma mensagem do canal de texto.</li>|
+|**Impacto**|<li>O usuário executa tarefas de um [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) no canal de texto.</li><li>O usuário envia emoji para os participantes do servidor em um canal de texto</li><li>O usuário compartilha links no canal de texto.</li><li>O usuário pode mencionar outro usuário no canal de texto.</li><li>O usuário pode fixar uma mensagem no canal de texto.</li><li>O usuário pode compartilhar arquivos no canal de texto.</li><li>O usuário pode reagir à uma mensagem do canal de texto.</li>|
 
 ## Canal de voz
 |         |        |
@@ -570,7 +570,7 @@
 |**Nome:**| **Lista de membros**|
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Lista de participantes |
-|**Noção:**| Relação de usuários e bots adicionados ao servidor; Mostra-se o status dos usuários participantes do servidor;|
+|**Noção:**| Relação de usuários e [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) adicionados ao servidor; Mostra-se o status dos usuários participantes do servidor;|
 |**Impacto:**|<li>O usuário menciona outro usuário pela lista de membros;</li><li>O usuário adiciona outro usuário pela lista de membros;</li><li>O usuário silencia outro usuário pela lista de membros;</li><li>O usuário vê o status dos participantes do servidor pela lista de membros;</li><li>O usuário apelida outro pela lista de membros;</li>|
 
 ## Logar
@@ -796,7 +796,7 @@
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Server|
 |**Noção:**| É o local destinado à interação em grupo e construção da comunidade; Elemento maior de comunicação do Discord; Possui canal(is) de texto e canal(is) de voz;|
-|**Impacto:**|<li>O usuário envia mensagem em um canal de texto pertencente ao servidor;</li><li>O usuário convida [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) para um servidor;</li><li>O usuário pode adicionar bots ao servidor;</li><li>O usuário pode interagir com os bots dentro do servidor;</li><li>O administrador do servidor pode definir cargos e permissões;</li>|
+|**Impacto:**|<li>O usuário envia mensagem em um canal de texto pertencente ao servidor;</li><li>O usuário convida [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) para um servidor;</li><li>O usuário pode adicionar [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) ao servidor;</li><li>O usuário pode interagir com os [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) dentro do servidor;</li><li>O administrador do servidor pode definir cargos e permissões;</li>|
 
 ## Sobreposição
 |         |        |

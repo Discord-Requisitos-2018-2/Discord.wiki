@@ -43,8 +43,8 @@
 #### Conta do Usuário
 | ID | Descrição | Prioridade |
 |--|--|--|
-|RF19|O sistema deve ser capaz de realizar o cadastro de usuário|MUST|
-|RF20|O sistema deve permitir o login do usuário cadastrado|MUST|
+|RF19|O sistema deve ser capaz de realizar o [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) de usuário|MUST|
+|RF20|O sistema deve permitir o login do usuário [cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar)|MUST|
 |RF21|O sistema deve permitir ao usuário alterar seus dados|MUST|
 |RF22|O sistema deve permitir ao usuário desativar sua conta|MUST|
 |RF23|O sistema deve permitir ao usuário recuperar sua conta|MUST|
@@ -116,7 +116,7 @@
 ## Requisitos Não-Funcionais:
 | ID | Descrição | Prioridade |
 |--|--|--|
-| RNF1 | O sistema deve permitir o uso parcial do software, pela versão web, ao usuário não cadastrado | MUST |
+| RNF1 | O sistema deve permitir o uso parcial do software, pela versão web, ao usuário não [cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) | MUST |
 | RNF2 | O sistema deve proporcionar mais segurança nas conexões | MUST |
 | RNF3 | O sistema deve permitir fácil interação entre o aplicativo e os jogos instalados | MUST |
 | RNF4 | O sistema deve proporcionar uma interface intuitiva | MUST |

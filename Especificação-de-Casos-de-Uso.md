@@ -16,7 +16,7 @@
 ## UC01 - Fazer Login
 **Descrição:** Autenticar o usuário e permitir seu acesso ao Discord <br/>
 **Ator(es):** Usuário e Discord <br/>
-**Pré-Requisitos:** Possuir cadastro no Discord e não estar logado.
+**Pré-Requisitos:** Possuir [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) no Discord e não estar logado.
   
 **Fluxo Principal**
 1. Usuário abre o Discord.
@@ -55,13 +55,13 @@
 | Nome | Formato | Obrigatoriedade | Valor |
 | ----- | ------ | ----- | ------ |
 |E-mail|Padrão|Sim|O e-mail deve ser igual a um e-mail já registrado|
-|Senha|Mínimo 8 caracteres|Sim|A senha deve ser igual a senha fornecida no cadastro|
+|Senha|Mínimo 8 caracteres|Sim|A senha deve ser igual a senha fornecida no [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar)|
 
 
 ## UC02 - Cadastrar Usuário
-**Descrição:** Este caso de uso permite ao usuário se cadastrar na aplicação.
+**Descrição:** Este caso de uso permite ao usuário se [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) na aplicação.
 
-**Ator principal:** Usuário que ainda não possui cadastro.
+**Ator principal:** Usuário que ainda não possui [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).
 
 **Pré-requisitos:** O usuário deve ter acesso à internet. 
 
@@ -72,12 +72,12 @@ O usuário acessa o Discord<br/>
 3. O usuário preenche os campos com as informações necessárias. <br/>
 4. O usuário clica em “Continuar”.<br/>
 5. O usuário é direcionado para a tela inicial do Discord.<br/>
-6. O usuário recebe um email com um link de confirmação de cadastro.<br/>
+6. O usuário recebe um email com um link de confirmação de [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).<br/>
 7. O usuário clica no link e é redirecionado para a uma tela de confirmação.<br/>
 
 **Fluxo de exceção** 
 **FE01:** Dados inválidos 
-1. O usuário seleciona a opção de cadastrar. 
+1. O usuário seleciona a opção de [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar). 
 2. O sistema disponibiliza uma tela com os campos que precisam ser inseridos.
 3. O usuário preenche os campos com as informações necessárias. 
 4. O usuário clica em “Continuar”.
@@ -85,7 +85,7 @@ O usuário acessa o Discord<br/>
 6. O sistema retorna ao passo 2 do fluxo principal.
 7. O sistema indica os campos que foram preenchidos incorretamente
 
-**Pós condições:** O usuário foi cadastrado com sucesso.
+**Pós condições:** O usuário foi [cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) com sucesso.
 
 **Regras de negócio 01: Campos a serem preenchidos:**
 
