@@ -29,7 +29,7 @@
 |RF8|O sistema deve permitir que o usuário selecione a forma como quer utilizar o microfone (sempre ligado ou pressionando para falar)|COULD|
 |RF9|O sistema permite ao usuário escolher o dispositivo de entrada de vídeo|COULD|
 |RF10|O sistema deve permitir que o usuário configure suas notificações|COULD|
-|RF11|O sistema deve permitir a visualização da atividade de amigos nos jogos|COULD|
+|RF11|O sistema deve permitir a visualização da [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) de amigos nos jogos|COULD|
 |RF12|O sistema deve permitir que o usuário edite ou exclua mensagens|COULD|
 |RF13|O sistema deve permitir que o usuário alterne para o modo daltônico|COULD|
 |RF14|O sistema deve permitir que o usuário crie atalhos de teclado|WANT|

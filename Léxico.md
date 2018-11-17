@@ -9,7 +9,7 @@
 |13/11/2018| William Almeida | Adicionando léxicos: [Ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) , Reação, Central de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) , Copiar mensagem, Pesquisar no Google, Excluir mensagem, Recolher categoria, Corretor ortográfico, Categoria e Ocultar canais silenciados|0.7|
 |13/11/2018 | João Pedro Mota | Adicionando léxicos: Inicializador rápido,  Jogos integrados, Menções, Informações da conexão, Offline, Desfazer amizade, Modo Steamer, Sobreposição, Contas Sincronizadas | 0.8 |
 |13/11/2018 | Miguel Alves | Adição dos léxicos: Apelido, Auditoria, Bot, Chat, Lista de membros, Membros, Notificação, Permissão, Pesquisar mensagem, Servidor| 0.9|
-|13/11/2018 | Caio Oliveira | Adição dos léxicos: Atividade, Convidar pessoas, Desativar áudio, Desativar conta, Desativar microfone, Desbloquear, Editar perfil, Excluir conta, Lista de amigos, Registro de operações  | 0.9.1|
+|13/11/2018 | Caio Oliveira | Adição dos léxicos: [Atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade), Convidar pessoas, Desativar áudio, Desativar conta, Desativar microfone, Desbloquear, Editar perfil, Excluir conta, Lista de amigos, Registro de operações  | 0.9.1|
 |13/11/2018 | Igor Aragão | Adição dos léxicos: Início, Atalho do teclado, Aba, Adicionar atalho, Mensagem, Mensagem lida, Mensagem não lida, Aparência |0.9.2|
 |16/11/2018| Matheus Rodrigues | Linkando léxicos  | 1.0
 
@@ -121,7 +121,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| Criar atalho, gravar atalho, cadastrar atalho |
 |**Noção**| O usuário atribui ações que serão realizadas ao apertar determinado conjunto de teclas |
-|**Impacto**|<li>O usuário utiliza um atalho do teclado para realizar uma ação.</li><li>O usuário poupa tempo ao utilizar o atalho do teclado.</li>|
+|**Impacto**|<li>O usuário utiliza um [atalho do teclado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atalho-do-teclado) para realizar uma ação.</li><li>O usuário poupa tempo ao utilizar o [atalho do teclado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atalho-do-teclado).</li>|
 
 ## Ajuda 
 |         |        |
@@ -147,7 +147,7 @@
 |**Nome:**| **Aparência**|
 |**Classificação:**|Objeto|
 |**Sinônimo:**| Customização de telas, tema|
-|**Noção:**| Configuração do usuário relativa à customização da aparência da interface gráfica do Discord|
+|**Noção:**| Configuração do usuário relativa à customização da [aparência](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aparência) da interface gráfica do Discord|
 |**Impacto:**| <li>O usuário escolhe o tema do Discord.</li><li>O usuário escolhe a forma de exibição das mensagens.</li><li>O usuário escolhe a escala da fonte e o nível de zoom.</li><li>O usuário escolhe o modo para daltônicos.</li>|
 
 ## Apelido
@@ -156,8 +156,8 @@
 |**Nome:**| **Apelido**|
 |**Classificação:**|Objeto|
 |**Sinônimo:**| Nick|
-|**Noção:**| Apelido ou nome personalizado atribuído a um usuário por outro; Apelido é pessoal e é referido da relação de 2 usuários específicos;|
-|**Impacto:**| <li>O usuário atribui um apelido personalizado para outro usuário</li><li>O usuário apelidado passa a ser referido pelo apelido;</li><li>O apelido escolhido aparece somente para o usuário que executa a ação</li>|
+|**Noção:**| [Apelido](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#apelido) ou nome personalizado atribuído a um usuário por outro; [Apelido](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#apelido) é pessoal e é referido da relação de 2 usuários específicos;|
+|**Impacto:**| <li>O usuário atribui um [apelido](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#apelido) personalizado para outro usuário</li><li>O usuário apelidado passa a ser referido pelo [apelido](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#apelido);</li><li>O [apelido](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#apelido) escolhido aparece somente para o usuário que executa a ação</li>|
 
 ## Atalho do teclado
 |         |        |
@@ -174,7 +174,7 @@
 |**Nome**| **Atividade** |
 |**Classificação**| Objeto |
 |**Sinônimo**| Feed, Atividades recentes |
-|**Noção**| Usuário vê notícias e atividades dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)| 
+|**Noção**| Usuário vê notícias e [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)| 
 |**Impacto**| <li>Usuário pode acompanhar notícias dos jogos</li>|
 
 ## Auditoria
@@ -182,9 +182,9 @@
 | ------- | ------ |
 |**Nome:**| **Auditoria** |
 |**Classificação:**| Objeto |
-|**Sinônimo:**| Log, registro de auditoria, histórico de alteração do servidor|
+|**Sinônimo:**| Log, registro de [auditoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#auditoria), histórico de alteração do servidor|
 |**Noção:** |Registro de alterações importantes referentes ao servidor; Guarda-se um histórico das interações relacionadas ao servidor;|
-|**Impacto:**| <li>O Discord registra na auditoria quem excluiu mensagens de outro usuário, qual usuário, em qual canal e a hora.</li><li>O Discord registra na auditoria a geração de convites, autor e o rastro do convite específico;</li><li>O Discord guarda registro de auditoria da criação, exclusão e edição de canais</li>|
+|**Impacto:**| <li>O Discord registra na [auditoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#auditoria) quem excluiu mensagens de outro usuário, qual usuário, em qual canal e a hora.</li><li>O Discord registra na [auditoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#auditoria) a geração de convites, autor e o rastro do convite específico;</li><li>O Discord guarda registro de [auditoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#auditoria) da criação, exclusão e edição de canais</li>|
 
 ## Ausente
 |         |        |
@@ -193,7 +193,7 @@
 |**Classificação**:| Estado|
 |**Sinônimo**| - |
 |**Noção**|O usuário ficou inativo por algum tempo.|
-|**Impacto**|<li>O usuário passa a ter o estado ausente;</li><li>Outros usuários percebem que esse usuário está com status ausente;</li><li>O usuário com status ausente recebe notificações normalmente.</li> |
+|**Impacto**|<li>O usuário passa a ter o estado [ausente](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ausente);</li><li>Outros usuários percebem que esse usuário está com status [ausente](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ausente);</li><li>O usuário com status [ausente](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ausente) recebe notificações normalmente.</li> |
 
 ## Avatar
 |         |        |
@@ -201,8 +201,8 @@
 |**Nome**| **Avatar**|
 |**Classificação**| Objeto |
 |**Sinônimo**| - |
-|**Noção**| O avatar é a imagem que referência o perfil de um usuário.|
-|**Impacto**|<li>O usuário nitro coloca um avatar animado.</li><li>O usuário muda de avatar.</li><li>O usuário visualiza o avatar de outro usuário.</li><li>O usuário remove seu avatar.</li>|
+|**Noção**| O [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar) é a imagem que referência o perfil de um usuário.|
+|**Impacto**|<li>O usuário nitro coloca um [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar) animado.</li><li>O usuário muda de [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar).</li><li>O usuário visualiza o [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar) de outro usuário.</li><li>O usuário remove seu [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar).</li>|
 
 ## Baixar Discord
 |         |        |
@@ -220,7 +220,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| Bloqueado, bloqueados |
 |**Noção**| Bloquear impede a comunicação direta com o usuário bloqueado.|
-|**Impacto**|<li>O usuário bloqueado não tem acesso às atividades do usuário executor da ação.</li><li>O usuário bloqueado não consegue enviar mensagens diretas ao usuário executor da ação.</li><li>O usuário bloqueado não consegue visualizar o perfil do usuário executor da ação.</li>|
+|**Impacto**|<li>O usuário bloqueado não tem acesso às [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) do usuário executor da ação.</li><li>O usuário bloqueado não consegue enviar mensagens diretas ao usuário executor da ação.</li><li>O usuário bloqueado não consegue visualizar o perfil do usuário executor da ação.</li>|
 
 ## Bot
 |         |        |
@@ -418,7 +418,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| Liberar comunicação |
 |**Noção**| Restaura comunicação com usuário bloqueado |
-|**Impacto**| <li>Usuários podem voltar se comunicar no Discord</li><li>Usuário desbloqueado pode voltar a ver atividades de quem o bloqueou</li>|
+|**Impacto**| <li>Usuários podem voltar se comunicar no Discord</li><li>Usuário desbloqueado pode voltar a ver [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) de quem o bloqueou</li>|
 
 ## Desfazer amizade
 |         |        |
@@ -445,7 +445,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| Redefinir perfil |
 |**Noção**| Pode mudar informações do perfil do usuário |
-|**Impacto**| <li>Usuário pode editar avatar</li><li>Usuário pode editar nome</li><li>Usuário pode editar email</li><li>Usuário pode editar senha</li>|
+|**Impacto**| <li>Usuário pode editar [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar)</li><li>Usuário pode editar nome</li><li>Usuário pode editar email</li><li>Usuário pode editar senha</li>|
 
 ## Emoji
 |         |        |
@@ -535,7 +535,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de início, começo, primeira tela, tela inicial |
 |**Noção**| A tela que aparece assim que o usuário entra no Discord|
-|**Impacto**|<li>O usuário pode visualizar a quantidade de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) online.</li><li>O usuário visualiza a atividade recente.</li><li>O usuário visualiza a lista de mensagens diretas</li>|
+|**Impacto**|<li>O usuário pode visualizar a quantidade de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) online.</li><li>O usuário visualiza a [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) recente.</li><li>O usuário visualiza a lista de mensagens diretas</li>|
 
 ## Invisível
 |         |        |
@@ -553,7 +553,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Jogos, jogo, jogo integrado, jogo sincronizado, jogos sincronizados, jogo vinculado |
 |**Noção**| Qualquer jogo na máquina que seja reconhecido pelo Discord.|
-|**Impacto**|<li>Usuário inicia um jogo integrado pelo Inicializador rápido;</li><li>Usuário visualiza atividade dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) nos jogos;</li><li>Usuário recebe novidades sobre os jogos na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de atividades.</li>|
+|**Impacto**|<li>Usuário inicia um jogo integrado pelo Inicializador rápido;</li><li>Usuário visualiza [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) nos jogos;</li><li>Usuário recebe novidades sobre os jogos na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade).</li>|
 
 ## Lista de amigos 	
 |         |        |
@@ -661,7 +661,7 @@
 |**Classificação**:| Verbo|
 |**Sinônimo**| Alterar status, trocar status|
 |**Noção**| O usuário muda seu status atual|
-|**Impacto**|<li>O usuário pode escolher o status disponível</li><li>O usuário pode escolher o status ausente</li><li>O usuário pode escolher o status invisível</li><li>O usuário pode escolher o status não ser perturbado</li>|
+|**Impacto**|<li>O usuário pode escolher o status disponível</li><li>O usuário pode escolher o status [ausente](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ausente)</li><li>O usuário pode escolher o status invisível</li><li>O usuário pode escolher o status não ser perturbado</li>|
 
 ## Mutar
 |         |        |

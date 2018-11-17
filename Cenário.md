@@ -111,11 +111,11 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Alterar Avatar:
 | | |
 | ------| ------|
-|**Objetivo**| Descrever a ação de alterar o avatar no Discord.|
-|**Contexto**|**Pré-condições:** Estar logado no Discord.<br>**Pós-condições:** O avatar é alterado.|
+|**Objetivo**| Descrever a ação de alterar o [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar) no Discord.|
+|**Contexto**|**Pré-condições:** Estar logado no Discord.<br>**Pós-condições:** O [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar) é alterado.|
 |**Atores**| Usuário|
 |**Recursos**| Dispositivo que possibilite a utilização do Discord e que esteja conectado à internet.|
-|**Episódios**| <li>O usuário clica na opção "Configuração do usuário".</li><li>O usuário clica na opção “Editar”, que está na área "Minha conta".</li><li>O usuário clica na opção "Mudar avatar".</li><li>O usuário escolhe o arquivo.</li><li>O usuário clica em "Salvar".</li>|
+|**Episódios**| <li>O usuário clica na opção "Configuração do usuário".</li><li>O usuário clica na opção “Editar”, que está na área "Minha conta".</li><li>O usuário clica na opção "Mudar [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar)".</li><li>O usuário escolhe o arquivo.</li><li>O usuário clica em "Salvar".</li>|
 |**Restrição**| - |
 |**Exceção**| <li>A internet parar de funcionar no meio da ação.</li><li>O usuário fechar o aplicativo antes de terminar a ação.</li><li>O usuário não ter arquivo para submeter.</li>|
 
@@ -133,10 +133,10 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Alterar tema
 | | |
 | ------| ------|
-|**Objetivo**| Trocar aparência do Discord |
-|**Contexto**| **Pré-condições:** <ul><li>Estar logado no Discord</li></ul>**Pós-condições:** <ul><li>Aparência do Discord trocada</li> |
+|**Objetivo**| Trocar [aparência](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aparência) do Discord |
+|**Contexto**| **Pré-condições:** <ul><li>Estar logado no Discord</li></ul>**Pós-condições:** <ul><li>[Aparência](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aparência) do Discord trocada</li> |
 |**Atores**| <ul><li>Usuário<li>Discord</ul> |
-|**Episódios**|<ol><li>Usuário entra nas configurações de usuários<li>Usuário seleciona aparência<li>Seleciona tema que deseja usar</ol>|
+|**Episódios**|<ol><li>Usuário entra nas configurações de usuários<li>Usuário seleciona [aparência](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aparência)<li>Seleciona tema que deseja usar</ol>|
 |**Restrição**|- |
 |**Exceção**|-|
 
@@ -361,18 +361,18 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**| **Pré-condições** <br/>Possuir o Discord instalado na máquina;<br/>Possuir jogos integrados ao Discord na máquina;<br/>Estar conectado ao Discord;<br/><br/>**Pós-condições**<br/>Jogo integrado iniciado pelo Discord.|
 |**Atores**| Usuário e Discord.|
 |**Recursos**|Internet e jogo integrado.|
-|**Episódios**| <li>Usuário clica em Início</li><li> Usuário entra em atividade.</li><li>Usuário clica em Jogar ao lado do ícone do jogo escolhido.</li>|
+|**Episódios**| <li>Usuário clica em Início</li><li> Usuário entra em [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade).</li><li>Usuário clica em Jogar ao lado do ícone do jogo escolhido.</li>|
 |**Restrição**| Usuário não possuir conexão com a internet<br/>Usuário não possuir jogos instalados na máquina.|
 |**Exceção**| Queda de conexão.<br>Arquivos do jogo corrompidos.<br> Jogo ter sido desinstalado|
 
 ## Interagir com Bot
 | | |
 | ------| ------|
-|**Objetivo**| Interação com Bot para conversar e/ou realização de atividades (Ex tocar música, tocar vídeo, etc).|
+|**Objetivo**| Interação com Bot para conversar e/ou realização de [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) (Ex tocar música, tocar vídeo, etc).|
 |**Contexto**|**Pré-condições** <br/>Ter acesso à internet;<br/>Estar logado no Discord;<br/>Estar em um servidor;<br/>Ter pelo menos um bot adicionado no servidor.<br/><br/>**Pós-condições**<br/>Usuário interagiu com o bot.|
 |**Atores**|Usuário e Discord|
 |**Recursos**| Internet;<br/>Discord;<br/>Servidor;<br/>Bot.|
-|**Episódios**|Usuário entra no servidor;<br/>Se usuário não sabe comandos do bot, pesquisa por ajuda;<br/>Usuário inicia bot;<br/>Usuário usa comandos do bot para conversar e/ou realizar atividades.<br/>Discord retorna respostas ao comandos através do bot.|
+|**Episódios**|Usuário entra no servidor;<br/>Se usuário não sabe comandos do bot, pesquisa por ajuda;<br/>Usuário inicia bot;<br/>Usuário usa comandos do bot para conversar e/ou realizar [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade).<br/>Discord retorna respostas ao comandos através do bot.|
 |**Restrição**| Escrever corretamente os comandos do bot.|
 |**Exceção**| Perda de conexão por parte do usuário ou do Discord durante o processo.<br/>Exclusão do bot por parte de outro usuário do servidor.|
 

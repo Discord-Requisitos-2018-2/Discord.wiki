@@ -30,7 +30,7 @@
 
 ## Observação participativa
 
-O observador se insere no ambiente e observa suas atividades naturais. Com isso em mente, os integrantes responsáveis pelo módulo de configuração de usuário passaram a utilizar o Discord para conhecer suas funcionalidades e ter a experiência de um usuário. Assim, puderam ter uma ideia de como as pessoas se comportam quando utilizam o ambiente de configuração do Discord.
+O observador se insere no ambiente e observa suas [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) naturais. Com isso em mente, os integrantes responsáveis pelo módulo de configuração de usuário passaram a utilizar o Discord para conhecer suas funcionalidades e ter a experiência de um usuário. Assim, puderam ter uma ideia de como as pessoas se comportam quando utilizam o ambiente de configuração do Discord.
 
 ## Introspecção
 
@@ -57,7 +57,7 @@ Os responsáveis pelo módulo se colocaram no lugar de um usuário no ambiente d
 |RF10|O sistema deve permitir que o usuário selecione a forma como quer utilizar o microfone (sempre ligado ou pressionando para falar)|Analise de protocolo|
 |RF11|O sistema permite ao usuário escolher o dispositivo de entrada de vídeo|Analise de protocolo|
 |RF12|O sistema deve permitir que o usuário configure suas notificações|Análise de protocolo|
-|RF13|O sistema deve permitir a visualização da atividade de amigos nos jogos|Instrospecção|
+|RF13|O sistema deve permitir a visualização da [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) de amigos nos jogos|Instrospecção|
 |RF14|O sistema deve permitir que o usuário alterne para o modo daltônico|Observação participativa|
 |RF15|O sistema deve permitir que o usuário crie atalhos de teclado|Observação participativa|
 |RF16|O sistema deve permitir que o usuário escolha o tamanho das fontes de texto|Observação participativa|

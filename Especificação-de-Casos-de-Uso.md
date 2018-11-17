@@ -225,9 +225,9 @@ Senha|De 6 até 218 caracteres|Sim|
 | **Descrição** | Inicializar um jogo desejado através do Discord |
 | **Ator(es)**  |  Usuário e Discord  |
 | **Pré-Requisitos** |Possuir o Discord instalado na máquina, possuir jogos integrados ao Discord na máquina e estar conectado ao Discord |
-| **Fluxo Principal** |Usuário clica em Início<br/>Usuário entra em atividade<br/>Usuário clica em Jogar ao lado do ícone do jogo escolhido no inicializador rápido<br/>O Discord abre o jogo |
-| **Fluxo Alternativo** |Usuário clica em Início<br/>Usuário clica em atividade<br/>Usuário visualiza atividade dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou notícia relacionada<br/>Usuário inicia o jogo pela foto na atividade ou notícia<br/>O discord abre o jogo<br/> |
-| **Fluxo de Exceção** | **FE01:** <br/>Usuário não possui o jogo instalado<br/>Usuário clica em Início<br/>Usuário clica em atividade<br/>Usuário visualiza atividade dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou notícia relacionada<br/>Usuário tenta clicar para jogar<br/>O Discord mostra a mensagem que o jogo não foi detectado<br/> |
+| **Fluxo Principal** |Usuário clica em Início<br/>Usuário entra em [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade)<br/>Usuário clica em Jogar ao lado do ícone do jogo escolhido no inicializador rápido<br/>O Discord abre o jogo |
+| **Fluxo Alternativo** |Usuário clica em Início<br/>Usuário clica em [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade)<br/>Usuário visualiza [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou notícia relacionada<br/>Usuário inicia o jogo pela foto na [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) ou notícia<br/>O discord abre o jogo<br/> |
+| **Fluxo de Exceção** | **FE01:** <br/>Usuário não possui o jogo instalado<br/>Usuário clica em Início<br/>Usuário clica em [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade)<br/>Usuário visualiza [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou notícia relacionada<br/>Usuário tenta clicar para jogar<br/>O Discord mostra a mensagem que o jogo não foi detectado<br/> |
 | **Pós-condições** | O jogo escolhido é inicializado |
 
 ### UC11 - Utilizar o Modo Streamer
@@ -306,12 +306,12 @@ Senha|De 6 até 218 caracteres|Sim|
 
 | | |
 | ------| ------|
-|**Descrição**| Este caso de uso permite ao usuário alterar seu avatar no Discord. |
+|**Descrição**| Este caso de uso permite ao usuário alterar seu [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar) no Discord. |
 |**Ator(es)**| Usuário.|
 |**Pré-condições**|Estar logado no Discord.|
-|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja alterar o seu avatar: <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica com o botão direito no perfil que deseja bloquear.</li><li> O Usuário clicar na opção “Bloquear”.</li><li> O Usuário confirma que deseja bloquear o perfil.</li></ol>|
-|**Fluxo de Exceção**| **[FE01]** Usuário não tem arquivo para submeter. <ol><li> O Usuário clica na opção "Configuração do usuário". </li><li> O Usuário clica na opção “Editar”, que está na área "Minha conta".</li><li> O Usuário clica na opção "Mudar avatar".</li><li> O usuário não tem arquivo para submeter, então retorna para o passo 1 do **[FP01]**.</li></ol>|
-|**Pós-condições**|O avatar é alterado.|
+|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja alterar o seu [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar): <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica com o botão direito no perfil que deseja bloquear.</li><li> O Usuário clicar na opção “Bloquear”.</li><li> O Usuário confirma que deseja bloquear o perfil.</li></ol>|
+|**Fluxo de Exceção**| **[FE01]** Usuário não tem arquivo para submeter. <ol><li> O Usuário clica na opção "Configuração do usuário". </li><li> O Usuário clica na opção “Editar”, que está na área "Minha conta".</li><li> O Usuário clica na opção "Mudar [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar)".</li><li> O usuário não tem arquivo para submeter, então retorna para o passo 1 do **[FP01]**.</li></ol>|
+|**Pós-condições**|O [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar) é alterado.|
 
 ## UC18 - Alterar idioma
 
