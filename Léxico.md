@@ -119,7 +119,7 @@
 | ------- | ------ |
 |**Nome**| **Adicionar atalho**|
 |**Classificação**| Verbo |
-|**Sinônimo**| Criar atalho, gravar atalho, [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) atalho |
+|**Sinônimo**| Criar atalho, gravar atalho, cadastrar [atalho](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atalho-do-teclado)|
 |**Noção**| O usuário atribui ações que serão realizadas ao apertar determinado conjunto de teclas |
 |**Impacto**|<li>O usuário utiliza um [atalho do teclado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atalho-do-teclado) para realizar uma ação.</li><li>O usuário poupa tempo ao utilizar o [atalho do teclado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atalho-do-teclado).</li>|
 
@@ -130,7 +130,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Suporte, contato |
 |**Noção**| Lista com tópicos recorrentes de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda)  sobre o Discord;|
-|**Impacto**|<li>O usuário visualiza os problemas mais comuns;</li><li>O usuário é redirecionado até o tópico da Central de [Ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda)  do Discord;</li><li>O usuário envia uma solicitação de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda)  para o Discord.</li>|
+|**Impacto**|<li>O usuário visualiza os problemas mais comuns;</li><li>O usuário é redirecionado até o tópico da Central de [Ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) do Discord;</li><li>O usuário envia uma solicitação de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda)  para o Discord.</li>|
 
 ## Amigo
 |         |        |
@@ -256,7 +256,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Canais de texto |
 |**Noção**| Local reservado em um servidor para usuários se comunicarem por texto|
-|**Impacto**|<li>O usuário executa tarefas de um [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário envia emoji para os participantes do servidor em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)</li><li>O usuário compartilha links no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode mencionar outro usuário no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode fixar uma mensagem no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode compartilhar arquivos no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode reagir à uma mensagem do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li>|
+|**Impacto**|<li>O usuário executa tarefas de um [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário envia emoji para os participantes do servidor em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)</li><li>O usuário compartilha links no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode mencionar outro usuário no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode fixar uma mensagem no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode [compartilhar arquivos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-arquivos) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode reagir à uma mensagem do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li>|
 
 ## Canal de voz
 |         |        |
@@ -328,7 +328,7 @@
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Conversa |
 |**Noção:**| Objeto maior de comunicação do Discord; Engloba as diferentes formas de se comunicar dentro do Discord; Se ramifica em suas especificações;
-|**Impacto:**| <li>O usuário se comunica com outros pelo chat;</li><li>O usuário escolhe como deseja se comunica pelas opções de chat;</li><li>O usuário recebe mensagem de texto, uma das formas do chat;</li><li>O usuário envia arquivos pelo chat por meio do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto);</li>|
+|**Impacto:**| <li>O usuário se comunica com outros pelo [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat);</li><li>O usuário escolhe como deseja se comunica pelas opções de [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat);</li><li>O usuário recebe mensagem de texto, uma das formas do [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat);</li><li>O usuário envia arquivos pelo [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) por meio do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto);</li>|
 
 ## Compartilhar arquivos
 |         |        |
@@ -336,8 +336,8 @@
 |**Nome**| **Compartilhar arquivos**|
 |**Classificação**| Verbo |
 |**Sinônimo**| - |
-|**Noção**| Usuário compartilhar arquivos com outros usuários.|
-|**Impacto**|<li>Usuário pode fazer upload de arquivos no chat privado.</li><li>O usuário pode fazer upload de arquivos no servidor.</li><li>O usuário pode excluir o arquivo enviado.</li><li>O usuário pode adicionar um comentário ao arquivo.</li><li>O usuário pode adicionar um emoji ao arquivo</li>|
+|**Noção**| Usuário [compartilhar arquivos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-arquivos) com outros usuários.|
+|**Impacto**|<li>Usuário pode fazer upload de arquivos no [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta).</li><li>O usuário pode fazer upload de arquivos no servidor.</li><li>O usuário pode excluir o arquivo enviado.</li><li>O usuário pode adicionar um comentário ao arquivo.</li><li>O usuário pode adicionar um emoji ao arquivo</li>|
 
 ## Compartilhar tela
 |         |        |
@@ -382,7 +382,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| - |
 |**Noção**| O usuário tem a opção de ter as mensagens corrigidas de acordo com o idioma escolhido.|
-|**Impacto**|<li>O usuário ativa o corretor ortográfico no chat.</li><li>As palavras escritas em um formato considerado errado ficarão sublinhadas.</li><li>Com o corretor ortográfico desativado as palavras não são corrigidas.</li>|
+|**Impacto**|<li>O usuário ativa o corretor ortográfico no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).</li><li>As palavras escritas em um formato considerado errado ficarão sublinhadas.</li><li>Com o corretor ortográfico desativado as palavras não são corrigidas.</li>|
 
 ## Desativar áudio
 |         |        |
@@ -490,7 +490,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| - |
 |**Noção**| Usuário fixa as mensagens desejada.|
-|**Impacto**|<li>O usuário pode visualizar as mensagens fixadas no chat privado.</li><li>O usuário pode visualizar as mensagens fixadas no servidor.</li><li>O usuário pode remover mensagens fixadas.</li>|
+|**Impacto**|<li>O usuário pode visualizar as mensagens fixadas no [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta).</li><li>O usuário pode visualizar as mensagens fixadas no servidor.</li><li>O usuário pode remover mensagens fixadas.</li>|
 
 ## Ícone
 |         |        |
@@ -597,8 +597,8 @@
 |**Nome**| **Mencionar**|
 |**Classificação**| Verbo |
 |**Sinônimo**| - |
-|**Noção**| Usuário menciona outro usuário no chat de texto.|
-|**Impacto**|<li>Usuário mencionado pode visualizar onde foi mencionado no chat de texto.</li><li>Usuário pode mencionar outro usuário pelo seu cargo no servidor</li>|
+|**Noção**| Usuário menciona outro usuário no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.|
+|**Impacto**|<li>Usuário mencionado pode visualizar onde foi mencionado no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.</li><li>Usuário pode mencionar outro usuário pelo seu cargo no servidor</li>|
 
 ## Menções
 |         |        |
@@ -607,7 +607,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de menções, menção |
 |**Noção**| Lista contendo todas as menções do usuário.|
-|**Impacto**|<li>Usuário visualiza todas as menções a partir da mais recente;</li><li>Usuário pode visualizar menções em servidores específicos;</li><li>Usuário vai até onde foi mencionado no chat.</li>|
+|**Impacto**|<li>Usuário visualiza todas as menções a partir da mais recente;</li><li>Usuário pode visualizar menções em servidores específicos;</li><li>Usuário vai até onde foi mencionado no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).</li>|
 
 ## Mensagem
 |         |        |
@@ -623,9 +623,9 @@
 | ------- | ------ |
 |**Nome**| **Mensagem direta**|
 |**Classificação**| Objeto |
-|**Sinônimo**| Mensagem privada, direct, chat privado, conversa privada |
+|**Sinônimo**| Mensagem privada, direct, [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta), conversa privada |
 |**Noção**| O usuário tem uma conversa privada com outro usuário; O usuário tem uma conversa privada em grupo;|
-|**Impacto**|<li>O usuário inicia um direct por voz.</li><li>O usuário inicia um direct por vídeo.</li><li>O usuário envia um arquivo pelo chat privado.</li><li>O usuário envia emoji no chat privado</li>|
+|**Impacto**|<li>O usuário inicia um direct por voz.</li><li>O usuário inicia um direct por vídeo.</li><li>O usuário envia um arquivo pelo [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta).</li><li>O usuário envia emoji no [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta)</li>|
 
 ## Mensagem lida
 |         |        |
@@ -822,8 +822,8 @@
 |**Nome**| **Usuário**|
 |**Classificação**:| Sujeito|
 |**Sinônimo**| Usuários, gamer, gamers |
-|**Noção**| Possui conta e acessa o Discord para utilizar serviços como chamada de voz, chamada de vídeo e chat e alterar dados.|
-|**Impacto**| <li>O usuário utiliza os serviços (chamada de vídeo, chamada de voz e chat).</li><li>O usuário cria servidores.</li><li>O usuário compartilha tela.</li><li>O usuário adiciona e exclui [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li><li>O usuário pode alterar seus dados pessoais.</li>|
+|**Noção**| Possui conta e acessa o Discord para utilizar serviços como chamada de voz, chamada de vídeo e [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) e alterar dados.|
+|**Impacto**| <li>O usuário utiliza os serviços (chamada de vídeo, chamada de voz e [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)).</li><li>O usuário cria servidores.</li><li>O usuário compartilha tela.</li><li>O usuário adiciona e exclui [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li><li>O usuário pode alterar seus dados pessoais.</li>|
 
 ## Usuário Nitro
 |         |        |

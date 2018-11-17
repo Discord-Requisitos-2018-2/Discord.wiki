@@ -121,11 +121,11 @@ Senha|De 6 até 218 caracteres|Sim|
 ## UC04- Fixar Mensagens
 **Descrição:** Fixar mensagens relevantes.<br/>
 **Ator(es):** Usuário<br/>
-**Pré-Requisitos:** Ter enviado ou recebido mensagem de texto no chat do servidor.
+**Pré-Requisitos:** Ter enviado ou recebido mensagem de texto no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) do servidor.
 
 **Fluxo Principal**
 1. Usuário entra na tela inicial do Discord.
-2. Usuário entra em um chat de texto.
+2. Usuário entra em um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.
 3. Usuário clica nas opções do lado do comentário
 4. Usuário fixa a mensagem. 	
 
@@ -190,8 +190,8 @@ Senha|De 6 até 218 caracteres|Sim|
 | **Descrição** | Esse caso permite que o usário envie para um [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou servidor um arquivo.  |
 | **Ator(es)** | Usuário |
 | **Pré-Requisitos** | <ul><li>Estar logado no discord</li><li>Possuir arquivos que deseja enviar</li></ul> |
-| **Fluxo Principal** | <ol><li>O usuário entra no chat privado/servidor que deseja enviar o arquivo</li><li>Clica no botão de enviar arquivos na barra de mensagem.</li><li>Escolhe o arquivo que deseja enviar</li><li>Adiciona um comentário ao arquivo</li><li>Clica no botão enviar</li></ol>|
-| **Fluxo Alternativo** | <ol><li>Usuário arrasta arquivo que deseja enviar no chat privado/servidor que deseja enviar arquivo</li><li>Adiciona um comentário ao arquivo</li><li>Clica no botão enviar</li></ol> |
+| **Fluxo Principal** | <ol><li>O usuário entra no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) privado/servidor que deseja enviar o arquivo</li><li>Clica no botão de enviar arquivos na barra de mensagem.</li><li>Escolhe o arquivo que deseja enviar</li><li>Adiciona um comentário ao arquivo</li><li>Clica no botão enviar</li></ol>|
+| **Fluxo Alternativo** | <ol><li>Usuário arrasta arquivo que deseja enviar no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) privado/servidor que deseja enviar arquivo</li><li>Adiciona um comentário ao arquivo</li><li>Clica no botão enviar</li></ol> |
 | **Fluxo de Exceção** | - |
 | **Pós-condições** | Usuários que receberam o arquivo podem baixar o arquivo. |
 
@@ -259,10 +259,10 @@ Senha|De 6 até 218 caracteres|Sim|
 
 |  |  |
 |--|--|
-| **Descrição** | ativar sobreposição do chat do discord em relação aos jogos para facilitar na comunicação |
+| **Descrição** | ativar sobreposição do [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) do discord em relação aos jogos para facilitar na comunicação |
 | **Ator(es)**  | Usuário |
-| **Pré-Requisitos** |Estar conectado ao discord, estar em um chat de voz e estar jogando algum jogo vinculado |
-| **Fluxo Principal** | Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em sobreposição<br/>Usuário seleciona ativa sobreposição<br/>Usuário entra em um chat de voz com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)<br/>Usuário inicia um jogo vinculado<br/>Discord se sobrepõe ao jogo<br/> |
+| **Pré-Requisitos** |Estar conectado ao discord, estar em um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de voz e estar jogando algum jogo vinculado |
+| **Fluxo Principal** | Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em sobreposição<br/>Usuário seleciona ativa sobreposição<br/>Usuário entra em um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de voz com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)<br/>Usuário inicia um jogo vinculado<br/>Discord se sobrepõe ao jogo<br/> |
 | **Fluxo Alternativo** | |
 | **Fluxo de Exceção** | Discord não detecta o jogo como um vinculado<br/>Discord não realiza a sobreposição |
 | **Pós-condições** | Sobreposição ativa sob o jogo durante a jogatina |
@@ -341,7 +341,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Descrição**| Este caso de uso permite ao usuário excluir mensagem no Discord. |
 |**Ator(es)**| Usuário.|
 |**Pré-condições**| Estar logado no Discord.|
-|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja excluir uma mensagem no Discord: <ol><li> O usuário abre o chat de texto.</li><li> O Usuário clica no ícone no canto superior direito da mensagem (três pontinhos). </li><li> O Usuário clica na opção "Excluir".</li><li> O usuário confirma a exclusão da mensagem.</li></ol>|
+|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja excluir uma mensagem no Discord: <ol><li> O usuário abre o [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.</li><li> O Usuário clica no ícone no canto superior direito da mensagem (três pontinhos). </li><li> O Usuário clica na opção "Excluir".</li><li> O usuário confirma a exclusão da mensagem.</li></ol>|
 |**Fluxo de excessão**| **[FE01]** O usuário cancela a ação <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica na opção “Editar”.</li><li> O Usuário clica na opção "Excluir conta". </li><li> O usuário cancela a exclusão da mensagem. </li></ol>|
 |**Pós-condições**|A mensagem é excluida.|
 

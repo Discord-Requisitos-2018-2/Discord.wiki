@@ -102,10 +102,10 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Expressar reação a uma mensagem por meio de um emoji.|
-|**Contexto**|**Pré-condições** <br/>Estar adicionado a um chat de texto ou servidor; <br/> Possuir ao menos uma mensagem em algum dos chats; <br/> Estar logado; <br/> No caso do chat do servidor possuir a permissão para adicionar reação; <br/> **Pós-condições**<br/>Mensagem ficar com emojis anexados;||
+|**Contexto**|**Pré-condições** <br/>Estar adicionado a um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto ou servidor; <br/> Possuir ao menos uma mensagem em algum dos [chats](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat); <br/> Estar logado; <br/> No caso do [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) do servidor possuir a permissão para adicionar reação; <br/> **Pós-condições**<br/>Mensagem ficar com emojis anexados;||
 |**Atores**| Usuário|
 |**Recursos**| Discord|
-|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um chat privado ou um chat de servidor;</li><li>O usuário escolhe alguma mensagem;</li><li>O usuário clica no botão de adicionar reação;</li><li>O usuário seleciona um emoji na lista que é exibida na tela;</li><li>O emoji fica visível embaixo da mensagem selecionada;</li>|
+|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta) ou um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de servidor;</li><li>O usuário escolhe alguma mensagem;</li><li>O usuário clica no botão de adicionar reação;</li><li>O usuário seleciona um emoji na lista que é exibida na tela;</li><li>O emoji fica visível embaixo da mensagem selecionada;</li>|
 |**Exceção**| Mensagem excluída anteriormente;<br> Reações desabilitadas em um canal; <br> Emoji indisponível no servidor ou canal;|
 
 ## Alterar Avatar:
@@ -144,10 +144,10 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Corrigir ortograficamente as palavras digitadas no campo de texto.|
-|**Contexto**|**Pré-condições** <br/>Ter acesso a um chat de texto dentro do Discord; <br/> **Pós-condições**<br/>Palavras digitadas consideradas incorretas pela ferramenta são sublinhadas;||
+|**Contexto**|**Pré-condições** <br/>Ter acesso a um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto dentro do Discord; <br/> **Pós-condições**<br/>Palavras digitadas consideradas incorretas pela ferramenta são sublinhadas;||
 |**Atores**| Usuário|
 |**Recursos**| Discord|
-|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um chat privado ou um chat de servidor;</li><li>No campo de texto ele clica com o botão direito e ativa o corretor ortográfico;</li>|
+|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta) ou um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de servidor;</li><li>No campo de texto ele clica com o botão direito e ativa o corretor ortográfico;</li>|
 |**Exceção**| Falhas na ferramenta que identifica a semântica das frases;<br>Palavra apesar de ser comum não pertence ao acervo da ferramenta;|
 
 
@@ -241,7 +241,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Criar Servidor
 | | |
 | ------| ------|
-|**Objetivo**| Ter acesso ao chat e chamada de voz com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).|
+|**Objetivo**| Ter acesso ao [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) e chamada de voz com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).|
 |**Contexto**|**Pré-condições**<br/> Ter acesso à internet<br/>Conta no Discord<br/><br/>**Pós-condições**<br/>Servidor criado.|
 |**Atores**| Usuário e Discord|
 |**Recursos**| Internet</br>Discord|
@@ -320,7 +320,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**| Usuário deseja excluir uma mensagem |
 |**Atores**| Usuário.|
 |**Recursos**| Dispositivo que possibilite a utilização do Discord e que esteja conectado à internet.|
-|**Episódios**| <li>O usuário entra no chat de text.</li><li>O usuário clica no ícone no canto superior diretiro da mensagem(três pontinhos).</li><li>O usuário clica na opção "Excluir".</li><li>O usuário confirma a exclusão.</li> |
+|**Episódios**| <li>O usuário entra no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.</li><li>O usuário clica no ícone no canto superior diretiro da mensagem(três pontinhos).</li><li>O usuário clica na opção "Excluir".</li><li>O usuário confirma a exclusão.</li> |
 |**Exceção**| O usuário fechar o aplicativo antes de confirmar a ação|
 
 ## Fazer login
@@ -338,10 +338,10 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Fixar mensagens relevantes.|
-|**Contexto**| Conexão com a internet.<br>Ter enviado ou recebido mensagem de texto no chat do servidor.<br>A mensagem é fixada.|
+|**Contexto**| Conexão com a internet.<br>Ter enviado ou recebido mensagem de texto no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) do servidor.<br>A mensagem é fixada.|
 |**Atores**| Usuário.|
 |**Recursos**|Internet e Discord.|
-|**Episódios**| <li>Usuário entra na tela inicial do Discord.</li><li>usuário entra em um chat de texto e fixa uma mensagem.</li><li>Usuário busca as mensagens fixadas no ícone de mensagens fixadas.</li><li>Usuário visualiza as mensagens que foram fixadas.</li> |
+|**Episódios**| <li>Usuário entra na tela inicial do Discord.</li><li>usuário entra em um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto e fixa uma mensagem.</li><li>Usuário busca as mensagens fixadas no ícone de mensagens fixadas.</li><li>Usuário visualiza as mensagens que foram fixadas.</li> |
 |**Exceção**| Queda da internet.<br>Comentário apagado.|
 
 ## Inciar chamada
@@ -398,21 +398,21 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Mencionar Usuário
 | | |
 | ------| ------|
-|**Objetivo**| Marcar um usuário em uma mensagem do chat, para que o mesmo receba notificação.|
-|**Contexto**|**Pré-condições**<br/>O usuário que menciona e o usuário mencionado devem estar no mesmo chat.<br/><br/>**Pós-condições**<br/>O usuário é mencionado.|
+|**Objetivo**| Marcar um usuário em uma mensagem do [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat), para que o mesmo receba notificação.|
+|**Contexto**|**Pré-condições**<br/>O usuário que menciona e o usuário mencionado devem estar no mesmo [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).<br/><br/>**Pós-condições**<br/>O usuário é mencionado.|
 |**Atores**| Usuários (que menciona e o mencionado), Discord|
-|**Recursos**| Chat, Discord|
-|**Episódios**|O usuário entra no chat de sua escolha.<br/>O usuário clica na caixa de texto.<br/>O usuário digita o caractere ‘@’, o nome de usuário, o caractere ‘#’ e a tag do usuário que ele deseja mencionar.<br/>O usuário foi mencionado. [EXCEÇÃO: O usuário mencionado não existe][EXCEÇÃO: O usuário mencionado não se encontra no mesmo chat.]|
-|**Exceção**|O usuário mencionado não existe.<br/>O usuário mencionado não se encontra no mesmo chat.|
+|**Recursos**| [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat), Discord|
+|**Episódios**|O usuário entra no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de sua escolha.<br/>O usuário clica na caixa de texto.<br/>O usuário digita o caractere ‘@’, o nome de usuário, o caractere ‘#’ e a tag do usuário que ele deseja mencionar.<br/>O usuário foi mencionado. [EXCEÇÃO: O usuário mencionado não existe][EXCEÇÃO: O usuário mencionado não se encontra no mesmo [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).]|
+|**Exceção**|O usuário mencionado não existe.<br/>O usuário mencionado não se encontra no mesmo [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).|
 
 ## Pesquisar no Google:
 | | |
 | ------| ------|
 |**Objetivo**| Esclarecimento sobre algum termo por meio de uma busca na plataforma Google;|
-|**Contexto**|**Pré-condições** <br/>Possuir ao menos uma mensagem em algum dos chats; <br/> Possuir conexão com o google; <br/> Selecionar um trecho de uma mensagem; <br/> **Pós-condições**<br/>O browser definido como padrão é aberto em uma página do google com o termo selecionado;||
+|**Contexto**|**Pré-condições** <br/>Possuir ao menos uma mensagem em algum dos [chats](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat); <br/> Possuir conexão com o google; <br/> Selecionar um trecho de uma mensagem; <br/> **Pós-condições**<br/>O browser definido como padrão é aberto em uma página do google com o termo selecionado;||
 |**Atores**| Usuário|
 |**Recursos**| Discord, Google|
-|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um chat privado ou um chat de servidor;</li><li>O usuário seleciona um trecho em alguma mensagem;</li><li>Com o cursor em cima da mensagem selecionada o usuário clica com o botão direito e clica em “Pesquisa no Google”;</li><li>Uma [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) é aberta no browser padrão contendo o trecho selecionado em uma pesquisa no Google;</li>|
+|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta) ou um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de servidor;</li><li>O usuário seleciona um trecho em alguma mensagem;</li><li>Com o cursor em cima da mensagem selecionada o usuário clica com o botão direito e clica em “Pesquisa no Google”;</li><li>Uma [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) é aberta no browser padrão contendo o trecho selecionado em uma pesquisa no Google;</li>|
 |**Exceção**| O usuário não possui conexão com o Google;<br>  O trecho selecionado não possui texto;|
 
 ## Recolher categoria:
@@ -429,7 +429,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Sair de uma conversa privada.|
-|**Contexto**|Possuir conversa privada com outro usuário.<br> Conexão com a internet.<br>Sair do chat privado.|
+|**Contexto**|Possuir conversa privada com outro usuário.<br> Conexão com a internet.<br>Sair do [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta).|
 |**Atores**| Usuário |
 |**Recursos**|Internet e Discord.|
 |**Episódios**| <li>Usuário inicia uma chamada privada com outra pessoa.</li><li>Usuário envia mensagem de texto.</li><li>Usuário inicia uma chamada por voz.</li><li>Usuário sai da chamada privada.</li>|
