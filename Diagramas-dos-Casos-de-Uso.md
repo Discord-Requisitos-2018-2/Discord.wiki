@@ -5,6 +5,7 @@
 | 13/11/2018 | William Almeida | Adição do Diagrama de Suporte | 0.2 |
 | 13/11/2018 | Igor Veludo | Adição do Diagrama de Conversar com Amigo | 0.3 |
 | 13/11/2018 | João Pedro Mota| Adição do Diagrama 2.3 e 2.4 | 0.4 |
+| 18/11/2018 | Matheus Rodrigues| Adição do Diagrama 2.5 | 0.5 |
 
 # Sumário
 1. [Introdução](#1introdução)  
@@ -13,7 +14,7 @@
   2.2 [Conversar com Amigo](#22-conversar-com-amigo)<br>
   2.3 [Inicializar Jogos](#23-inicializar-jogos)<br>
   2.4 [Atribuir Cargos](#24-atribuir-cargos)<br>
-
+  2.6 [Excluir conta](#26-excluir-conta)<br>
 ## 1.Introdução
 
 
@@ -40,3 +41,6 @@
 https://uploaddeimagens.com.br/images/001/726/086/full/Discord_Nitro.png?1542162795)
 >Autor: Caio Oliveira
 
+### 2.6 Excluir conta
+![Excluir conta](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/excluir-conta.png)
+>Autor: Matheus Rodrigues
