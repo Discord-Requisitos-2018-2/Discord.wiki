@@ -21,7 +21,7 @@
 |--|--|--|
 | RF1 | O sistema deve permitir a integração com plataformas de jogos | MUST |
 | RF2 | O sistema deve permitir que o usuário possa desativar e ativar o microfone nas chamadas por voz |MUST|
-|RF3|O sistema deve permitir ao usuário escolher se permite receber ou enviar mensagens de usuários não adicionados|MUST|
+|RF3|O sistema deve permitir ao usuário escolher se permite receber ou enviar mensagens de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não adicionados|MUST|
 |RF4|O sistema permite ao usuário escolher o dispositivo de entrada|SHOULD|
 |RF5|O sistema permite ao usuário escolher o dispositivo de saída|SHOULD|
 |RF6|O sistema deve fazer o processamento de voz, inibindo eco e ruído.|SHOULD|
@@ -49,12 +49,12 @@
 |RF22|O sistema deve permitir ao usuário desativar sua conta|MUST|
 |RF23|O sistema deve permitir ao usuário recuperar sua conta|MUST|
 |RF24|O sistema deve permitir ao usuário excluir sua conta|MUST|
-|RF25|O sistema deve permitir que o usuário visualize o perfil de outros usuários|MUST|
+|RF25|O sistema deve permitir que o usuário visualize o perfil de outros [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)|MUST|
 |RF26|O sistema deve permitir que o usuário seja capaz de adicionar e remover amigos|MUST|
 |RF27|O sistema deve permitir que o usuário veja sua [lista de amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-amigos)|MUST|
-|RF28|O sistema deve permitir ao usuário [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) usuários indesejados|MUST|
+|RF28|O sistema deve permitir ao usuário [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) indesejados|MUST|
 |RF29|O sistema deve permitir que o usuário vincule contas de outras plataformas à sua conta no Discord|SHOULD|
-|RF30|O sistema deve permitir que o usuário crie notas de outros usuários|COULD|
+|RF30|O sistema deve permitir que o usuário crie notas de outros [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)|COULD|
 
 #### Chat
 | ID | Descrição | Prioridade |
@@ -73,7 +73,7 @@
 |RF42|O sistema deve permitir que o usuário inicie uma chamada por vídeo|SHOULD|
 |RF43|O sistema deve permitir que o usuário compartilhe a tela|SHOULD|
 |RF44|O sistema deve permitir o usuário visualizar as [menções](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#menções) em um canal|SHOULD|
-|RF45|O sistema deve permitir que o usuário possa [mencionar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) outros usuários no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|SHOULD|
+|RF45|O sistema deve permitir que o usuário possa [mencionar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) outros [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|SHOULD|
 |RF46|O sistema deve permitir que o usuário possa mandar arquivos no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|SHOULD|
 |RF47|O sistema deve permitir que o usuário visualize a data e hora em que ele enviou a mensagem|SHOULD|
 |RF48|O sistema deve permitir [reagir](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#reação) a mensagens com [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji)|COULD|
@@ -86,26 +86,26 @@
 #### Servidor
 | ID | Descrição | Prioridade |
 |--|--|--|
-|RF54|O sistema deve permitir ao usuário a criação de servidores|MUST|
-|RF55|O sistema deve permitir adição e exclusão de pessoas ao servidor|MUST|
-|RF56|O sistema deve permitir o banimento de um usuário do servidor|MUST|
+|RF54|O sistema deve permitir ao usuário a criação de [servidores](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|MUST|
+|RF55|O sistema deve permitir adição e exclusão de pessoas ao [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|MUST|
+|RF56|O sistema deve permitir o banimento de um usuário do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|MUST|
 |RF57|O sistema deve permitir ao usuário a criação de canais de voz|MUST|
 |RF58|O sistema deve permitir ao usuário a criação de [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)|MUST|
 |RF59|O sistema deve permitir que o usuário se conecte a um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) disponível|MUST|
 |RF60|O sistema deve permitir ao usuário enviar as mensagens ao [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)|MUST|
-|RF61|O sistema deve permitir a diferenciação dos usuários por meio de [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) e [permissões](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão)|MUST|
-|RF62|O sistema deve permitir que o usuário entre em um servidor|MUST|
-|RF63|O sistema deve permitir que o usuário saia de um servidor|MUST|
-|RF64|O sistema deve permitir a adição de bots ao servidor|SHOULD|
-|RF65|O sistema deve permitir a exclusão de bots do servidor|SHOULD|
-|RF66|O sistema deve permitir o silenciamento de um usuário para o servidor|SHOULD|
-|RF67|O sistema deve permitir desativar o áudio do servidor para um usuário|SHOULD|
+|RF61|O sistema deve permitir a diferenciação dos [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) por meio de [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) e [permissões](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão)|MUST|
+|RF62|O sistema deve permitir que o usuário entre em um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|MUST|
+|RF63|O sistema deve permitir que o usuário saia de um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|MUST|
+|RF64|O sistema deve permitir a adição de bots ao [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|SHOULD|
+|RF65|O sistema deve permitir a exclusão de bots do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|SHOULD|
+|RF66|O sistema deve permitir o silenciamento de um usuário para o [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|SHOULD|
+|RF67|O sistema deve permitir desativar o áudio do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor) para um usuário|SHOULD|
 |RF68|O sistema deve permitir a categorização dos canais|SHOULD|
-|RF69|O sistema deve permitir a escolha da região do servidor utilizado|SHOULD|
+|RF69|O sistema deve permitir a escolha da região do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor) utilizado|SHOULD|
 |RF70|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria)|SHOULD|
-|RF71|O sistema deve permitir silenciar servidor|SHOULD|
-|RF72|O sistema deve guardar um log com o histórico de alterações do servidor|SHOULD|
-|RF73|O sistema deve permitir que o usuário tranque ou restrinja os usuários do canal ou [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria)|COULD|
+|RF71|O sistema deve permitir silenciar [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|SHOULD|
+|RF72|O sistema deve guardar um log com o histórico de alterações do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|SHOULD|
+|RF73|O sistema deve permitir que o usuário tranque ou restrinja os [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) do canal ou [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria)|COULD|
 
 #### Integração com Jogos
 | ID | Descrição | Prioridade |

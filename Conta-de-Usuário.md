@@ -16,7 +16,7 @@
 
 
 ## 1. Introdução
-Nesta parte são mostrados os requisitos, relacionados à Conta de Usuário, elicitados a partir de 3 técnicas de elicitação de requisitos(Tópico 2).
+Nesta parte são mostrados os requisitos, relacionados à Conta de [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário), elicitados a partir de 3 técnicas de elicitação de requisitos(Tópico 2).
 
 ## 2. Técnicas
 ### 2.1 Storytelling
@@ -39,15 +39,15 @@ Nesta técnica pede-se à uma pessoa realizar uma tarefa específica e, ao mesmo
 ## 3. Resultados
 | ID | Descrição |
 |--|--|
-|RF19|O sistema deve ser capaz de realizar o [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) de usuário|
-|RF20|O sistema deve permitir o login do usuário [cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar)|
-|RF21|O sistema deve permitir ao usuário alterar seus dados|
-|RF22|O sistema deve permitir ao usuário desativar sua conta|
-|RF23|O sistema deve permitir ao usuário recuperar sua conta|
-|RF24|O sistema deve permitir ao usuário excluir sua conta|
-|RF25|O sistema deve permitir que o usuário visualize o perfil de outros usuários|
-|RF26|O sistema deve permitir que o usuário seja capaz de adicionar e remover amigos|
-|RF27|O sistema deve permitir que o usuário veja sua [lista de amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-amigos)|
-|RF28|O sistema deve permitir ao usuário [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) usuários indesejados|
-|RF29|O sistema deve permitir que o usuário vincule contas de outras plataformas à sua conta no Discord|
-|RF30|O sistema deve permitir que o usuário crie notas de outros usuários|
+|RF19|O sistema deve ser capaz de realizar o [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) de [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)|
+|RF20|O sistema deve permitir o login do [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) [cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar)|
+|RF21|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) alterar seus dados|
+|RF22|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) desativar sua conta|
+|RF23|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) recuperar sua conta|
+|RF24|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) excluir sua conta|
+|RF25|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) visualize o perfil de outros [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)|
+|RF26|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seja capaz de adicionar e remover amigos|
+|RF27|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) veja sua [lista de amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-amigos)|
+|RF28|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) indesejados|
+|RF29|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) vincule contas de outras plataformas à sua conta no Discord|
+|RF30|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) crie notas de outros [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)|

@@ -36,7 +36,7 @@ ACE é um framework utilizado para verificar e estruturar a validade dos argumen
 ![Bot-argumentação](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Bot-argumenta%C3%A7%C3%A3o.jpg)
 >Autor: Byron Kamal
 
-### 2.3 "Por que usar um servidor?"
+### 2.3 "Por que usar um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)?"
 [[Argumentacao/ArgumentacaoDiscordServidorMiguel.jpg]]
 >Autor: Miguel Alves
 
