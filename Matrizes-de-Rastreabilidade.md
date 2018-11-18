@@ -2,7 +2,8 @@
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
 | 12/11/2018 | Miguel Alves | Criação do documento| 0.1 |
-|18/11/2018|Matheus Rodrigues|Adição da matrix de rastreabilidade| 0.2|
+|18/11/2018|Matheus Rodrigues|Adição da matriz de rastreabilidade| 0.2|
+|18/11/2018|Matheus Rodrigues|Atualizando da matriz de rastreabilidade| 0.3|
 
 
 ## Sumário
