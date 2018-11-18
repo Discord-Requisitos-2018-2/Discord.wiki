@@ -1,5 +1,5 @@
 ## SD Contas de usuário
-[](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/iStar/Contas2.0.png)
+![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/iStar/Contas2.0.png)
 >Autor: Matheus Rodrigues
 
 ## SR Usuário Nitro
