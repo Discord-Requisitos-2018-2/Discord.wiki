@@ -33,5 +33,5 @@ Este documento tem como objetivo apresentar o NFR Framework, dividido em metas g
 >Autor: Caio Oliveira 
 
 ## 2.6 Usabilidade do servidor
-![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/usabilidade-servidor-discord.jpg)
+![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/usabilidade_servidor_discord.jpg)
 >Autor: Matheus Rodrigues
