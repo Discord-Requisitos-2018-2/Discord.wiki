@@ -7,6 +7,7 @@
 |13/11/2018 | Igor Veludo, João Mota | Adição dos SR Usuário Nitro | 0.2.2|
 |14/11/2018 | William Almeida e Igor Aragão | Adição do SR Suporte | 0.2.3|
 |14/11/2018 | Byron Kamal, Igor Veludo | Adição SD e SR Conversa Privada| 0.2.4 |
+|18/11/2018 | Matheus Rodrigues | Adição SD de Conta| 0.3 |
 |--|--|--|
 
 
