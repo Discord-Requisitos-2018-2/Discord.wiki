@@ -5,7 +5,8 @@
 | 13/11/2018 | William Almeida | Adição do Diagrama de Suporte | 0.2 |
 | 13/11/2018 | Igor Veludo | Adição do Diagrama de Conversar com Amigo | 0.3 |
 | 13/11/2018 | João Pedro Mota| Adição do Diagrama 2.3 e 2.4 | 0.4 |
-| 18/11/2018 | Matheus Rodrigues| Adição do Diagrama 2.5 | 0.5 |
+| 13/11/2018 | Caio Oliveira| Adição do Diagrama 2.5 | 0.5 |
+| 18/11/2018 | Matheus Rodrigues| Adição do Diagrama 2.6 | 0.6 |
 
 # Sumário
 1. [Introdução](#1introdução)  
