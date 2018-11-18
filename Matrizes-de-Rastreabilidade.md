@@ -13,7 +13,7 @@
 
 
 | MÓDULO    | ID    | DESCRIÇÃO     | RICH PICTURE  | ARGUMENTAÇÃO  | ELICITAÇÃO    | CENÁRIO   | LÉXICO    | DIAGRAMA DE CASO DE USO   | ESPECIFICAÇÃO DE CASO DE USO  | ESPECIFICAÇÃO SUPLEMENTAR     | PRODUCT BACKLOG   | NFR FRAMEWORK     | ISTAR     |   |
-|----------------------------   |-------    |-----------------------------------------------------------------------------------------------------------------------------------    |---------------------  |-------------------    |------------   |-------------- |-------------------------------    |-------------------------  |------------------------------ |---------------------------    |---------------------  |------------------ |-------------------------- |-------------------------------    |
+|:--------------------------:   |:-----:    |:---------------------------------------------------------------------------------------------------------------------------------:    |:-------------------:  |:-----------------:    |:----------:   |:------------: |:-----------------------------:    |:-----------------------:  |:----------------------------: |:-------------------------:    |:-------------------:  |:----------------: |:------------------------: |:-----------------------------:    |
 | CONFIGURAÇÃO DE APLICATIVO    | RF1   | O sistema deve permitir a integração com plataformas de jogos     | RP05/RP06/RP09    | ARG01     | X     |   | LEX48/LEX50   |   |   |   | US14  |   |   |   |
 |   | RF2   | O sistema deve permitir que o usuário possa desativar e ativar o microfone nas chamadas por voz   | RP08/RP03     |   | X     |   | LEX80/LEX63   |   |   |   | US61  |   |   |   |
 |   | RF3   | O sistema deve permitir ao usuário escolher se permite receber ou enviar mensagens de usuários não adicionados    | RP03  |   | X     | CEN19     |   |   |   |   |   |   |   |   |
@@ -113,14 +113,3 @@
 |   | RNF8  | O sistema deve transmitir as alterações do sistema de forma informal  |   |   |   |   |   |   |   | RU2   |   | NFRUS01   |   |   |
 |   | RNF9  | O sistema deve preservar os dados do usuário  |   |   |   |   |   |   |   |   |   | NFRSEG01  |   |   |
 |   | RNF10     | O sistema deve proteger os dados de compra do usuário     |   |   |   |   |   |   |   |   |   | NFRSEG01  |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
