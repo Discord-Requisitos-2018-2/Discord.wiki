@@ -14,6 +14,7 @@
   2.2 [Conversar com Amigo](#22-conversar-com-amigo)<br>
   2.3 [Inicializar Jogos](#23-inicializar-jogos)<br>
   2.4 [Atribuir Cargos](#24-atribuir-cargos)<br>
+  2.5 [Discord Nitro](#25-discord-nitro)<br>
   2.6 [Excluir conta](#26-excluir-conta)<br>
 ## 1.Introdução
 
@@ -42,5 +43,5 @@ https://uploaddeimagens.com.br/images/001/726/086/full/Discord_Nitro.png?1542162
 >Autor: Caio Oliveira
 
 ### 2.6 Excluir conta
-![Excluir conta](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/excluir-conta.png)
+![Excluir conta](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/Excluir-conta.png)
 >Autor: Matheus Rodrigues
