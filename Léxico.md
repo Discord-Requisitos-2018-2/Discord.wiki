@@ -256,7 +256,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Canais de texto |
 |**Noção**| Local reservado em um servidor para usuários se comunicarem por texto|
-|**Impacto**|<li>O usuário executa tarefas de um [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário envia [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) para os [participantes](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)</li><li>O usuário compartilha links no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode [mencionar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) outro usuário no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode fixar uma mensagem no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode [compartilhar arquivos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-arquivos) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode reagir à uma mensagem do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li>|
+|**Impacto**|<li>O usuário executa tarefas de um [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário envia [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) para os [participantes](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)</li><li>O usuário compartilha links no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode [mencionar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) outro usuário no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode fixar uma mensagem no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode [compartilhar arquivos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-arquivos) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode [reagir](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#reação) à uma mensagem do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li>|
 
 ## Canal de voz
 |         |        |
@@ -282,7 +282,7 @@
 |**Nome**| **Cargo**|
 |**Classificação**| Estado |
 |**Sinônimo**| Cargos |
-|**Noção**| [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) é o nível de permissão de um determinado usuário no servidor.|
+|**Noção**| [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) é o nível de [permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) de um determinado usuário no servidor.|
 |**Impacto**|<li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário remove outro usuário do servidor.</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário pode silenciar um usuário para o servidor</li><li>Um usuário administrador altera o nome ou região do servidor.</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário cria canais de voz</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário exclui canais de texto</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário atribui [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) a um [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário expulsa [participante](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor</li>|
 
 ## Categoria
@@ -292,7 +292,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Seção, divisão, separação de canais |
 |**Noção**| Área onde os [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) e voz são divididos e listados. |
-|**Impacto**| <li>O usuário visualiza a lista de [categorias](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) de um servidor.</li><li>Em uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) os canais pertencentes a ela são listados abaixo da mesma.</li><li>O usuário pode editar as [categorias](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria).</li><li>O usuário pode escolher as permissões das [categorias](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria).</li>|
+|**Impacto**| <li>O usuário visualiza a lista de [categorias](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) de um servidor.</li><li>Em uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) os canais pertencentes a ela são listados abaixo da mesma.</li><li>O usuário pode editar as [categorias](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria).</li><li>O usuário pode escolher as [permissões](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) das [categorias](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria).</li>|
 
 ## Central de ajuda 
 |         |        |
@@ -454,7 +454,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Emoticon |
 |**Noção**| Ideogramas utilizados para representar conceitos abstratos, como expressões ou sentimentos |
-|**Impacto**|<li>O usuário envia [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) que expressa sentimento de alegria.</li><li>O usuário se mostra confuso e expressa isso através de um [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji).</li><li>O usuário envia [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor.</li><li>O usuário usa um [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) para reagir à um direct.</li>|
+|**Impacto**|<li>O usuário envia [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) que expressa sentimento de alegria.</li><li>O usuário se mostra confuso e expressa isso através de um [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji).</li><li>O usuário envia [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor.</li><li>O usuário usa um [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) para [reagir](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#reação) à um direct.</li>|
 
 ## Encerrar sessão
 |         |        |
@@ -715,7 +715,7 @@
 |**Classificação**| Estado |
 |**Sinônimo**| Desconectado |
 |**Noção**| Estado do Usuário onde ele não está conectado ao Discord.|
-|**Impacto**|<li>Usuário offline não pode se comunicar com outros usuários.;</li><li>Usuário offline não pode visualizar o estado dos outros usuários.</li>|
+|**Impacto**|<li>Usuário [offline](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#offline) não pode se comunicar com outros usuários.;</li><li>Usuário [offline](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#offline) não pode visualizar o estado dos outros usuários.</li>|
 
 ## Permissão
 |         |        |
@@ -724,7 +724,7 @@
 |**Classificação:**| Verbo|
 |**Sinônimo:**|Permission|
 |**Noção:**| Série de ações específicas que podem ser realizadas pelos usuários conforme concedidas à eles;|
-|**Impacto:**|<li>Permissão para gerenciar servidor;</li><li>Permissão para atribuir [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) a um [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor;</li><li>Permissão para mover [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de canal;</li><li>Permissão para gerar convite;</li><li>Permissão para [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) [participante](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro);</li><li>Permissão para expulsar [participante](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro);</li><li>Permissão para silenciar [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) para o canal;</li>|
+|**Impacto:**|<li>[permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) para gerenciar servidor;</li><li>[permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) para atribuir [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) a um [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor;</li><li>[permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) para mover [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de canal;</li><li>[permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) para gerar convite;</li><li>[permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) para [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) [participante](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro);</li><li>[permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) para expulsar [participante](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro);</li><li>[permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) para silenciar [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) para o canal;</li>|
 
 ## Pesquisar Mensagem
 |         |        |
@@ -741,7 +741,7 @@
 |**Nome**|**Pesquisar no Google**|
 |**Classificação**| Verbo|
 |**Sinônimo**| Procurar, buscar, “googlar” |
-|**Noção**| O usuário pesquisa no google trechos de mensagens selecionados.|
+|**Noção**| O usuário [pesquisa no google](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#pesquisar-no-google) trechos de mensagens selecionados.|
 |**Impacto**|<li>O usuário seleciona um trecho de mensagem.</li><li>O usuário é redirecionado ao google com uma pesquisa contendo os trechos selecionados.</li>|
 
 ## Plano Nitro
@@ -751,7 +751,7 @@
 |**Classificação**| Objeto|
 |**Sinônimo**| Nitro, plano premium, premium|
 |**Noção**|Plano pago mensalmente, no qual o usuário adquire mais benefícios que usuários comuns.|
-|**Impacto**| <li>Usuário adquire plano Nitro</li><li>Plano Nitro libera benefícios ao usuário</li><li>Plano Nitro possui um pagamento mensal ou anual</li>|
+|**Impacto**| <li>Usuário adquire [plano nitro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#plano-nitro)</li><li>[plano nitro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#plano-nitro) libera benefícios ao usuário</li><li>[plano nitro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#plano-nitro) possui um pagamento mensal ou anual</li>|
 
 ## Reação
 |         |        |
@@ -760,7 +760,7 @@
 |**Classificação**| Objeto|
 |**Sinônimo**| Adicionar [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji)|
 |**Noção**|[Emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) que são anexados a uma mensagem.|
-|**Impacto**| <li>O usuário adiciona uma reação à uma mensagem</li><li>O usuário visualiza reações de uma mensagem</li>|
+|**Impacto**| <li>O usuário adiciona uma [reação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#reação) à uma mensagem</li><li>O usuário visualiza reações de uma mensagem</li>|
 
 ## Recolher categoria
 |         |        |
@@ -796,7 +796,7 @@
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Server|
 |**Noção:**| É o local destinado à interação em grupo e construção da comunidade; Elemento maior de comunicação do Discord; Possui canal(is) de texto e canal(is) de voz;|
-|**Impacto:**|<li>O usuário envia mensagem em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) pertencente ao servidor;</li><li>O usuário convida [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) para um servidor;</li><li>O usuário pode adicionar [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) ao servidor;</li><li>O usuário pode interagir com os [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) dentro do servidor;</li><li>O administrador do servidor pode definir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) e permissões;</li>|
+|**Impacto:**|<li>O usuário envia mensagem em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) pertencente ao servidor;</li><li>O usuário convida [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) para um servidor;</li><li>O usuário pode adicionar [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) ao servidor;</li><li>O usuário pode interagir com os [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) dentro do servidor;</li><li>O administrador do servidor pode definir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) e [permissões](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão);</li>|
 
 ## Sobreposição
 |         |        |
@@ -831,5 +831,5 @@
 |**Nome**| **Usuário Nitro**|
 |**Classificação**:| Sujeito|
 |**Sinônimo**| Usuário Nitro, usuário premium|
-|**Noção**| Usuário que assina Plano Nitro e possui mais benefícios que usuários comuns|
+|**Noção**| Usuário que assina [plano nitro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#plano-nitro) e possui mais benefícios que usuários comuns|
 |**Impacto**| <li>Usuário Nitro [compartilha tela](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-tela) com maior resolução;</li><li>Usuário Nitro personaliza avatares</li><li>Usuário Nitro escolhe Tag personalizada.</li>|

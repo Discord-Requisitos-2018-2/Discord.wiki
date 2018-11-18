@@ -39,7 +39,7 @@ A análise de protocolo em questão foi identificada como AnaProServ01 e pode se
 |RF58|O sistema deve permitir ao usuário a criação de canais de texto|
 |RF59|O sistema deve permitir que o usuário se conecte a um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) disponível|
 |RF60|O sistema deve permitir ao usuário enviar as mensagens ao canal de texto|
-|RF61|O sistema deve permitir a diferenciação dos usuários por meio de [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) e permissões|
+|RF61|O sistema deve permitir a diferenciação dos usuários por meio de [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) e [permissões](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão)|
 |RF62|O sistema deve permitir que o usuário entre em um servidor|
 |RF63|O sistema deve permitir que o usuário saia de um servidor|
 |RF64|O sistema deve permitir a adição de bots ao servidor|

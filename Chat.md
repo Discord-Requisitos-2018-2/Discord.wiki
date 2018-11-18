@@ -45,7 +45,7 @@ Abaixo estão os requisitos elicitados:
 |RF45|O sistema deve permitir que o usuário possa [mencionar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) outros usuários no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
 |RF46|O sistema deve permitir que o usuário possa mandar arquivos no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
 |RF47|O sistema deve permitir que o usuário visualize a data e hora em que ele enviou a mensagem|
-|RF48|O sistema deve permitir reagir a mensagens com [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji)|
+|RF48|O sistema deve permitir [reagir](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#reação) a mensagens com [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji)|
 |RF49|O sistema deve permitir o usuário visualizar a lista de mensagens fixadas|
 |RF50|O sistema deve permitir que o usuário envie [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
 |RF51|O sistema deve permitir que o usuário fixe mensagens no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|

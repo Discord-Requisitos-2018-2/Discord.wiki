@@ -76,7 +76,7 @@
 |RF45|O sistema deve permitir que o usuário possa [mencionar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) outros usuários no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|SHOULD|
 |RF46|O sistema deve permitir que o usuário possa mandar arquivos no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|SHOULD|
 |RF47|O sistema deve permitir que o usuário visualize a data e hora em que ele enviou a mensagem|SHOULD|
-|RF48|O sistema deve permitir reagir a mensagens com [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji)|COULD|
+|RF48|O sistema deve permitir [reagir](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#reação) a mensagens com [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji)|COULD|
 |RF49|O sistema deve permitir o usuário visualizar a lista de mensagens fixadas|COULD|
 |RF50|O sistema deve permitir que o usuário envie [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|COULD|
 |RF51|O sistema deve permitir que o usuário fixe mensagens no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|COULD|
@@ -93,7 +93,7 @@
 |RF58|O sistema deve permitir ao usuário a criação de [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)|MUST|
 |RF59|O sistema deve permitir que o usuário se conecte a um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) disponível|MUST|
 |RF60|O sistema deve permitir ao usuário enviar as mensagens ao [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)|MUST|
-|RF61|O sistema deve permitir a diferenciação dos usuários por meio de [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) e permissões|MUST|
+|RF61|O sistema deve permitir a diferenciação dos usuários por meio de [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) e [permissões](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão)|MUST|
 |RF62|O sistema deve permitir que o usuário entre em um servidor|MUST|
 |RF63|O sistema deve permitir que o usuário saia de um servidor|MUST|
 |RF64|O sistema deve permitir a adição de bots ao servidor|SHOULD|
