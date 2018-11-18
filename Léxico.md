@@ -578,7 +578,7 @@
 | ------- | ------ |
 |**Nome**| **Logar**|
 |**Classificação**:| Verbo|
-|**Sinônimo**| Entrar, fazer login, sign in|
+|**Sinônimo**| Entrar, [fazer login](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Cenário#fazer-login), sign in|
 |**Noção**| O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra em sua conta Discord|
 |**Impacto**|<li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) passa a ter o estado "Logado"</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) logado utiliza as funcionalidades do Discord sem perder suas informações após encerrar a sessão</li>|
 
