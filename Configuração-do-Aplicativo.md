@@ -53,10 +53,10 @@ Os responsáveis pelo módulo se colocaram no lugar de um usuário no ambiente d
 |RF06|O sistema permite ao usuário escolher o dispositivo de entrada|Análise de protocolo|
 |RF07|O sistema permite ao usuário escolher o dispositivo de saída|Análise de protocolo|
 |RF08|O sistema deve fazer o processamento de voz, inibindo eco e ruído.|Storytelling|
-|RF09|O sistema deve permitir que o usuário escolha o idioma da aplicação|Análise de protocolo|
+|RF09|O sistema deve permitir que o usuário escolha o [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) da aplicação|Análise de protocolo|
 |RF10|O sistema deve permitir que o usuário selecione a forma como quer utilizar o microfone (sempre ligado ou pressionando para falar)|Analise de protocolo|
 |RF11|O sistema permite ao usuário escolher o dispositivo de entrada de vídeo|Analise de protocolo|
-|RF12|O sistema deve permitir que o usuário configure suas notificações|Análise de protocolo|
+|RF12|O sistema deve permitir que o usuário configure suas [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação)|Análise de protocolo|
 |RF13|O sistema deve permitir a visualização da [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) de amigos nos jogos|Instrospecção|
 |RF14|O sistema deve permitir que o usuário alterne para o modo daltônico|Observação participativa|
 |RF15|O sistema deve permitir que o usuário crie atalhos de teclado|Observação participativa|
@@ -66,6 +66,6 @@ Os responsáveis pelo módulo se colocaram no lugar de um usuário no ambiente d
 |RF19|O sistema deve permitir que o usuário escolha que o Discord seja iniciado junto com o sistema operacional|Observação participativa|
 |RF20|O sistema deve permitir ao usuário escolher se permite receber ou enviar mensagens de usuários não adicionados.|Observação participativa|
 |RF21|O sistema deve permitir ao usuário escolher pré-visualizar links|Observação participativa|
-|RF22|O sistema deve permitir ao usuário escolher converter automaticamente emoticons para emoji, nas mensagens|Observação participativa|
+|RF22|O sistema deve permitir ao usuário escolher converter automaticamente emoticons para [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji), nas mensagens|Observação participativa|
 |RF77|O sistema deve permitir ao usuário entrar em contato com a assistência do Discord|Instrospecção|
 |RF78|O sistema deve permitir que o usuário tenha acesso às dúvidas recorrentes do aplicativo|Introspecção|

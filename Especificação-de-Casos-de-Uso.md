@@ -23,7 +23,7 @@
 2. O Discord exibe uma tela de login.
 3. Usuário insere email.
 4. Usuário insere senha. **[FA01]**
-5. Usuário clica em "Entrar" para acessar o Discord. 
+5. Usuário clica em "[Entrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#entrar)" para acessar o Discord. 
 7. O sistema autentica o usuário. **[FE01]** **[FE02]**
 
 **Fluxo Alternativo**<br/>
@@ -174,12 +174,12 @@ Senha|De 6 até 218 caracteres|Sim|
 ## UC06 -  Convidar para servidor
 ||  |
 |--|--|
-|**Descrição**  | Esse caso permite o usuário convidar algum usuário para participar de um servidor. |
+|**Descrição**  | Esse caso permite o usuário [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) algum usuário para participar de um servidor. |
 |**Ator(es)**  | Usuário. |
 |**Pré-Requisito**  |<ul> <li>Estar logado no discord</li> <li>Ter permissão</li></ul>  |
-|**Fluxo Principal**  | <ol><li>Usuário entra no servidor.</li><li>Usuário abre [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) opções do servidor.</li><li>Usuário</li><li>Usuário envia link para quem deseja convidar.</li></ol>|
-|**Fluxo Alternativo**  | **FA01**  <ol><li>Usuário vai na lista de amigos</li><li>Clica em qual [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) deseja convidar para servidor</li><li>Escolhe qual para servidor deseja convidar </li></ol> **FA02** <ol><li>Usuário entra no servidor</li><li>Usuário entra na opção de convite instantâneo</li><li>Usuário envia link para quem deseja convidar.</li></ol>|
-|**Fluxo Exceção**  | **FE01 - Usuário perde permissão de enviar convites** <ol><li>Usuário abre na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de opção de servidor</li><li>Usuário não possui mais a opção de convidar usuários </li></ol>|
+|**Fluxo Principal**  | <ol><li>Usuário entra no servidor.</li><li>Usuário abre [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) opções do servidor.</li><li>Usuário</li><li>Usuário envia link para quem deseja [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas).</li></ol>|
+|**Fluxo Alternativo**  | **FA01**  <ol><li>Usuário vai na [lista de amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-amigos)</li><li>Clica em qual [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) deseja [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) para servidor</li><li>Escolhe qual para servidor deseja [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) </li></ol> **FA02** <ol><li>Usuário entra no servidor</li><li>Usuário entra na opção de convite instantâneo</li><li>Usuário envia link para quem deseja [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas).</li></ol>|
+|**Fluxo Exceção**  | **FE01 - Usuário perde permissão de enviar convites** <ol><li>Usuário abre na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de opção de servidor</li><li>Usuário não possui mais a opção de [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) usuários </li></ol>|
 |**Pós-Condições**  | Usuário que recebeu convite pode acessar servidor. 
 
 
@@ -213,9 +213,9 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Descrição**  | Nesse caso o usuário incia chamada |
 |**Ator(res)**  | Usuário |
 |**Pré-Requisito**  | Estar logado no discord |
-|**Fluxo Principal**  | <ol><li>Usuário abre lista de amigos</li><li>Usuário abre conversa com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) que deseja inciar uma chamada</li><li>Usuário escolhe entre [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo)/áudio</li><li>Clica no botão  para iniciar o tipo de chamada escolhido</li></ol> |
+|**Fluxo Principal**  | <ol><li>Usuário abre [lista de amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-amigos)</li><li>Usuário abre conversa com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) que deseja inciar uma chamada</li><li>Usuário escolhe entre [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo)/áudio</li><li>Clica no botão  para iniciar o tipo de chamada escolhido</li></ol> |
 |**Fluxo Alternativo**  | **FA01** <ol><li>Usuário abre lista de [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário clica com botão direito no [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) em que deseja inciar chamada</li><li>Usuário clica na opção iniciar chamada</li></ol> |
-|**Fluxo de Exceção**  | **FE01 - Usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)** <ol><li>Usuário tenta iniciar chamada com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Discord abre um mensagem de erro</li><li>Usuário volta à lista de amigos</li></ol>|
+|**Fluxo de Exceção**  | **FE01 - Usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)** <ol><li>Usuário tenta iniciar chamada com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Discord abre um mensagem de erro</li><li>Usuário volta à [lista de amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-amigos)</li></ol>|
 |**Pós-condições**  | Usuário está dentro da chamada com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) que iniciou a chamada |
 
 ### UC10 - Inicializar jogos
@@ -224,10 +224,10 @@ Senha|De 6 até 218 caracteres|Sim|
 |--|--|
 | **Descrição** | Inicializar um jogo desejado através do Discord |
 | **Ator(es)**  |  Usuário e Discord  |
-| **Pré-Requisitos** |Possuir o Discord instalado na máquina, possuir jogos integrados ao Discord na máquina e estar conectado ao Discord |
-| **Fluxo Principal** |Usuário clica em Início<br/>Usuário entra em [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade)<br/>Usuário clica em Jogar ao lado do ícone do jogo escolhido no inicializador rápido<br/>O Discord abre o jogo |
-| **Fluxo Alternativo** |Usuário clica em Início<br/>Usuário clica em [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade)<br/>Usuário visualiza [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou notícia relacionada<br/>Usuário inicia o jogo pela foto na [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) ou notícia<br/>O discord abre o jogo<br/> |
-| **Fluxo de Exceção** | **FE01:** <br/>Usuário não possui o jogo instalado<br/>Usuário clica em Início<br/>Usuário clica em [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade)<br/>Usuário visualiza [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou notícia relacionada<br/>Usuário tenta clicar para jogar<br/>O Discord mostra a mensagem que o jogo não foi detectado<br/> |
+| **Pré-Requisitos** |Possuir o Discord instalado na máquina, possuir [jogos integrados](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#jogos-integrados) ao Discord na máquina e estar conectado ao Discord |
+| **Fluxo Principal** |Usuário clica em [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início)<br/>Usuário entra em [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade)<br/>Usuário clica em Jogar ao lado do [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) do jogo escolhido no inicializador rápido<br/>O Discord abre o jogo |
+| **Fluxo Alternativo** |Usuário clica em [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início)<br/>Usuário clica em [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade)<br/>Usuário visualiza [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou notícia relacionada<br/>Usuário inicia o jogo pela foto na [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) ou notícia<br/>O discord abre o jogo<br/> |
+| **Fluxo de Exceção** | **FE01:** <br/>Usuário não possui o jogo instalado<br/>Usuário clica em [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início)<br/>Usuário clica em [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade)<br/>Usuário visualiza [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ou notícia relacionada<br/>Usuário tenta clicar para jogar<br/>O Discord mostra a mensagem que o jogo não foi detectado<br/> |
 | **Pós-condições** | O jogo escolhido é inicializado |
 
 ### UC11 - Utilizar o Modo Streamer
@@ -235,13 +235,13 @@ Senha|De 6 até 218 caracteres|Sim|
 
 |  |  |
 |--|--|
-| **Descrição** | Ativação do modo Streamer para ocultação de dados pessoais do usuário |
+| **Descrição** | Ativação do [Modo Streamer](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#modo-streamer) para ocultação de dados pessoais do usuário |
 | **Ator(es)**  | Usuário |
 | **Pré-Requisitos** | Usuário estar logado ao discord |
-| **Fluxo Principal** |Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em Modo Streamer<br/>Usuário clica em ativar modo Streamer<br/>Usuário escolhe quais dados quer ocultar<br/>|
+| **Fluxo Principal** |Usuário entra no Discord<br/>Usuário abre as configurações do usuário<br/>Usuário vai em [Modo Streamer](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#modo-streamer)<br/>Usuário clica em ativar [Modo Streamer](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#modo-streamer)<br/>Usuário escolhe quais dados quer ocultar<br/>|
 | **Fluxo Alternativo** | |
 | **Fluxo de Exceção** | |
-| **Pós-condições** |Modo Streamer estar ativo|
+| **Pós-condições** |[Modo Streamer](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#modo-streamer) estar ativo|
 
 ### UC12 - Sincronizar contas
 
@@ -271,13 +271,13 @@ Senha|De 6 até 218 caracteres|Sim|
 
 |  |  |
 |--|--|
-| **Descrição** |  Atribuir um [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) contendo permissões e restrições a um conjunto de membros de um servidor |
+| **Descrição** |  Atribuir um [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) contendo permissões e restrições a um conjunto de [membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de um servidor |
 | **Ator(es)**  | Usuário, Discord |
-| **Pré-Requisitos** |Possuir permissão de atribuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) em um servidor, possuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) criados no servidor e possuir membros no servidor |
-| **Fluxo Principal** |Usuário abre o Discord<br/>Usuário seleciona o servidor desejado no qual possui permissão de atribuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo)<br/>Usuário seleciona um membro do servidor na lista de membros<br/>Usuário seleciona os [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) que o membro terá<br/>Discord atribui o [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) ao membro dentro do servidor <br/>|
+| **Pré-Requisitos** |Possuir permissão de atribuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) em um servidor, possuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) criados no servidor e possuir [membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) no servidor |
+| **Fluxo Principal** |Usuário abre o Discord<br/>Usuário seleciona o servidor desejado no qual possui permissão de atribuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo)<br/>Usuário seleciona um [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor na [lista de membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-membros)<br/>Usuário seleciona os [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) que o [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) terá<br/>Discord atribui o [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) ao [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) dentro do servidor <br/>|
 | **Fluxo Alternativo** | |
 | **Fluxo de Exceção** | Usuário não possui permissão para atribuir [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) (A opção não aparece)<br/> Usuário perdeu a permissão para atribuir [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) durante a realização do ato.|
-| **Pós-condições** | Membros com [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) devidamente atribuídos |
+| **Pós-condições** | [Membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) com [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) devidamente atribuídos |
 
 ## UC15 - Consultar suporte
 |   |   |
@@ -300,7 +300,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) um outro usuário: <ol><li> O usuário clica em um servidor.</li><li>O Usuário clica com o botão direito no perfil que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li><li> O Usuário clicar na opção “[Bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)”.</li><li> O Usuário confirma que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) o perfil.</li></ol>|
 |**Fluxo alternativo**| **[FA01]** [Bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) pelo Direct <ol><li> O usuário abre as mensagens diretas.</li><li> O Usuário clica com o botão direito no perfil que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li><li> O Usuário clicar na opção “[Bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)”.</li><li> O Usuário confirma que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) o perfil.</li></ol>|
 |**Fluxo de Exceção**| **[FE01]** Verificação de conexão à internet <br>No passo 3 do fluxo principal, a aplicação verificará se o usuário está conectado a internet, se não, o sistema não permitirá que um usuário bloqueie outro usuário|
-|**Pós-condições**|O usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) não pode enviar mensagens diretas e nem convidar para servidores, o usuário que executou a ação.|
+|**Pós-condições**|O usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) não pode enviar mensagens diretas e nem [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) para servidores, o usuário que executou a ação.|
 
 ## UC17 - Alterar avatar
 
@@ -317,11 +317,11 @@ Senha|De 6 até 218 caracteres|Sim|
 
 | | |
 | ------| ------|
-|**Descrição**| Este caso de uso permite ao usuário alterar o idioma do Discord. |
+|**Descrição**| Este caso de uso permite ao usuário alterar o [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) do Discord. |
 |**Ator(es)**| Usuário.|
 |**Pré-condições**|Estar logado no Discord.|
-|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja alterar o idioma do Discord: <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica na opção “idioma”.</li><li> O Usuário seleciona um idioma.</li></ol>|
-|**Pós-condições**|O idioma é alterado.|
+|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja alterar o [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) do Discord: <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica na opção “[idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma)”.</li><li> O Usuário seleciona um [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma).</li></ol>|
+|**Pós-condições**|O [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) é alterado.|
 
 ## UC19 - Excluir conta	
 
@@ -338,10 +338,10 @@ Senha|De 6 até 218 caracteres|Sim|
 
 | | |
 | ------| ------|
-|**Descrição**| Este caso de uso permite ao usuário excluir mensagem no Discord. |
+|**Descrição**| Este caso de uso permite ao usuário [excluir mensagem](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#excluir-mensagem) no Discord. |
 |**Ator(es)**| Usuário.|
 |**Pré-condições**| Estar logado no Discord.|
-|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja excluir uma mensagem no Discord: <ol><li> O usuário abre o [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.</li><li> O Usuário clica no ícone no canto superior direito da mensagem (três pontinhos). </li><li> O Usuário clica na opção "Excluir".</li><li> O usuário confirma a exclusão da mensagem.</li></ol>|
+|**Fluxo principal**| **[FP01]** Este caso se inicia quando o usuário deseja excluir uma mensagem no Discord: <ol><li> O usuário abre o [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.</li><li> O Usuário clica no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) no canto superior direito da mensagem (três pontinhos). </li><li> O Usuário clica na opção "Excluir".</li><li> O usuário confirma a exclusão da mensagem.</li></ol>|
 |**Fluxo de excessão**| **[FE01]** O usuário cancela a ação <ol><li> O Usuário clica na opção "Configuração do usuário".</li><li> O Usuário clica na opção “Editar”.</li><li> O Usuário clica na opção "Excluir conta". </li><li> O usuário cancela a exclusão da mensagem. </li></ol>|
 |**Pós-condições**|A mensagem é excluida.|
 
@@ -352,7 +352,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Ator(es):**| Usuário|
 |**Pré-Requisitos:**| Participar de um servidor; Ter as permissão para excluir [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto);|
 |**Fluxo Principal**| Usuário abre Discord.<br/>Usuário seleciona o servidor o qual deseja editar.<br/>Usuário clica com o botão direito sobre o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) a ser excluído. [FA01]<br/>Usuário seleciona a opção “Excluir canal”.[FE01]<br/>Na confirmação, o usuário clica no botão “Excluir canal”.<br/>O sistema exclui o canal.|
-|**Fluxo Alternativo**|**FA01:**<br/>O usuário clica no ícone de “Editar canal”.<br/>O usuário seleciona a opção “Excluir canal”.<br/>Na confirmação, o usuário seleciona “Sim”.<br/>O sistema exclui o canal.|
+|**Fluxo Alternativo**|**FA01:**<br/>O usuário clica no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) de “[Editar canal](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#editar-canal)”.<br/>O usuário seleciona a opção “Excluir canal”.<br/>Na confirmação, o usuário seleciona “Sim”.<br/>O sistema exclui o canal.|
 |**Fluxo de Exceção**|**FE01:**<br/>A opção excluir canal é mostrada a um usuário com permissão.<br/>O usuário seleciona “Excluir canal”.<br/>Um administrador retira a permissão do usuário durante esse processo.<br/>Na confirmação, o usuário seleciona “Excluir canal”.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) não é excluído.|
 |**Pós-condições:**|O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) selecionado é excluído.|
 
@@ -363,8 +363,8 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Ator(es):**| Usuário|
 |**Pré-Requisitos:**|Participar de um Servidor|
 |**Fluxo Principal:**|Usuário abre o Discord;<br/>O Usuário clica com o botão direito sobre o servidor do qual deseja sair. [FA01][FE01]<br/>Usuário seleciona a opção “Sair do servidor”.<br/>Na confirmação, o usuário clica no botão “Sair do servidor”.<br/>O usuário é excluído do servidor.|
-|**Fluxo Alternativo:**|**FA01:**<br/>O usuário clica no ícone do servidor desejado.<br/>O usuário clica no ícone de menu do servidor.<br/>O usuário seleciona a opção “Sair do servidor”.<br/>Na confirmação, o usuário seleciona “Sair do Servidor”.<br/>O usuário é excluído do servidor.|
-|**Fluxo de Exceção:**|**FE01:**<br/>A opção “Sair do servidor” é mostrada ao usuário.<br/>O usuário seleciona “Sair do servidor”.<br/>Outros membros deixam o servidor e o ator se torna o único membro ou o usuário torna-se o dono do Servidor.<br/>Na confirmação, o usuário seleciona “Sair do servidor”.<br/>O usuário não deixa o servidor.|
+|**Fluxo Alternativo:**|**FA01:**<br/>O usuário clica no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) do servidor desejado.<br/>O usuário clica no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) de menu do servidor.<br/>O usuário seleciona a opção “Sair do servidor”.<br/>Na confirmação, o usuário seleciona “Sair do Servidor”.<br/>O usuário é excluído do servidor.|
+|**Fluxo de Exceção:**|**FE01:**<br/>A opção “Sair do servidor” é mostrada ao usuário.<br/>O usuário seleciona “Sair do servidor”.<br/>Outros [membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) deixam o servidor e o ator se torna o único [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) ou o usuário torna-se o dono do Servidor.<br/>Na confirmação, o usuário seleciona “Sair do servidor”.<br/>O usuário não deixa o servidor.|
 |**Pós-Condições:**|O usuário deixa o servidor|
 
 ## UC23 - Criar canal de voz
@@ -374,7 +374,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Ator(es):**| Usuário |
 |**Pré-Requisitos:**|Participar de um Servidor; Ter as permissões para criar [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);
 |**Fluxo Principal:**|Usuário abre Discord.<br/>Usuário seleciona o servidor o qual deseja editar.<br/>Usuário clica com o botão direito sobre o espaço de canais [FA01]<br/>Usuário seleciona a opção “Criar canal”.[FE01]<br/>O usuário insere o nome e seleciona [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
-|Fluxo Alternativo:|**FA01:**<br/>O usuário clica no ícone de menu do servidor.<br/>O usuário seleciona a opção “Criar canal”.<br/>O usuário insere o nome e seleciona [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
+|Fluxo Alternativo:|**FA01:**<br/>O usuário clica no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) de menu do servidor.<br/>O usuário seleciona a opção “Criar canal”.<br/>O usuário insere o nome e seleciona [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
 |**Fluxo de Exceção:**|**FE01:**<br/>A opção criar canal é mostrada a um usuário com permissão.<br/>O usuário seleciona “Criar canal”.<br/>Um administrador retira a permissão do usuário durante esse processo.<br/>Na confirmação, o usuário seleciona “Criar canal”.<br/>O [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) não é criado.|
 |**Pós-Condições:**|O [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado.|
 
@@ -385,7 +385,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Ator(es):**| Usuário|
 |**Pré-Requisitos:**| Participar de um Servidor; Ter as permissões para criar [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto);|
 |**Fluxo Principal:**| Usuário abre Discord.<br/>Usuário seleciona o servidor o qual deseja editar.<br/>Usuário clica com o botão direito sobre o espaço de canais [FA01].<br/>Usuário seleciona a opção “Criar canal”.[FE01]<br/>O usuário insere o nome e seleciona [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
-|**Fluxo Alternativo:**|**FA01:**<br/>O usuário clica no ícone de menu do servidor.<br/>O usuário seleciona a opção “Criar canal”.<br/>O usuário insere o nome e seleciona [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
+|**Fluxo Alternativo:**|**FA01:**<br/>O usuário clica no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) de menu do servidor.<br/>O usuário seleciona a opção “Criar canal”.<br/>O usuário insere o nome e seleciona [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>Na confirmação, o usuário clica no botão “Criar canal”.<br/>O sistema cria o canal.|
 |**Fluxo de Exceção:**|**FE01:**<br/>A opção criar canal é mostrada a um usuário com permissão.<br/>O usuário seleciona “Criar canal”.<br/>O usuário insere nome e escolhe [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>Um administrador retira a permissão do usuário durante esse processo.<br/>Na confirmação, o usuário seleciona “Criar canal”.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) não é criado.|
 |**Pós-Condições:**|O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado.|
 

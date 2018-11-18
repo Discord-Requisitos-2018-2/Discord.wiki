@@ -70,7 +70,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 ## Adicionar amigo
 | | |
 | ------| ------|
-|**Objetivo**| Convidar outro usuário para ser seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) no Discord.|
+|**Objetivo**| [Convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) outro usuário para ser seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) no Discord.|
 |**Contexto**|**Pré-condições**<br/> Ter acesso à internet<br/>Estar logado no Discord<br/><br/>**Pós-condições** <br/>Ter a solicitação de amizade aceita.
 |**Atores**| Usuário<br/>Recursos <br/>Conta no Discord<br/>Internet<br/>
 Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “Adicionar amigo”;<br/>Usuário vai até o campo de buscar usuário;<br/>Usuário digita o nome de usuário e a Tag do usuário para qual a solicitação será enviada;<br/>Usuário envia solicitação de amizade;<br/>Usuário aguarda a resposta da solicitação.
@@ -101,12 +101,12 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Adicionar reação:
 | | |
 | ------| ------|
-|**Objetivo**| Expressar reação a uma mensagem por meio de um emoji.|
-|**Contexto**|**Pré-condições** <br/>Estar adicionado a um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto ou servidor; <br/> Possuir ao menos uma mensagem em algum dos [chats](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat); <br/> Estar logado; <br/> No caso do [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) do servidor possuir a permissão para adicionar reação; <br/> **Pós-condições**<br/>Mensagem ficar com emojis anexados;||
+|**Objetivo**| Expressar reação a uma mensagem por meio de um [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji).|
+|**Contexto**|**Pré-condições** <br/>Estar adicionado a um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto ou servidor; <br/> Possuir ao menos uma mensagem em algum dos [chats](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat); <br/> Estar logado; <br/> No caso do [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) do servidor possuir a permissão para adicionar reação; <br/> **Pós-condições**<br/>Mensagem ficar com [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) anexados;||
 |**Atores**| Usuário|
 |**Recursos**| Discord|
-|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta) ou um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de servidor;</li><li>O usuário escolhe alguma mensagem;</li><li>O usuário clica no botão de adicionar reação;</li><li>O usuário seleciona um emoji na lista que é exibida na tela;</li><li>O emoji fica visível embaixo da mensagem selecionada;</li>|
-|**Exceção**| Mensagem excluída anteriormente;<br> Reações desabilitadas em um canal; <br> Emoji indisponível no servidor ou canal;|
+|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta) ou um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de servidor;</li><li>O usuário escolhe alguma mensagem;</li><li>O usuário clica no botão de adicionar reação;</li><li>O usuário seleciona um [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) na lista que é exibida na tela;</li><li>O [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) fica visível embaixo da mensagem selecionada;</li>|
+|**Exceção**| Mensagem excluída anteriormente;<br> Reações desabilitadas em um canal; <br> [Emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) indisponível no servidor ou canal;|
 
 ## Alterar Avatar:
 | | |
@@ -122,11 +122,11 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Alterar idioma:
 | | |
 | ------| ------|
-|**Objetivo**| Descrever a ação de alterar o idioma no Discord.|
-|**Contexto**|Desejo de alterar o idioma do Discord.<br>Usuário familiarizado ou deseja se familiarizar com um idioma especifico.|
+|**Objetivo**| Descrever a ação de alterar o [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) no Discord.|
+|**Contexto**|Desejo de alterar o [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) do Discord.<br>Usuário familiarizado ou deseja se familiarizar com um [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) especifico.|
 |**Atores**| Usuário|
 |**Recursos**| Dispositivo que possibilite a utilização do Discord e que esteja conectado à internet.|
-|**Episódios**| <li>O usuário clica na opção "Configuração do usuário".</li><li>O usuário clica na opção “idioma”.</li><li>O usuário seleciona um idioma.</li>|
+|**Episódios**| <li>O usuário clica na opção "Configuração do usuário".</li><li>O usuário clica na opção “[idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma)”.</li><li>O usuário seleciona um [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma).</li>|
 |**Restrição**| - |
 |**Exceção**| <li>A internet parar de funcionar no meio da ação.</li><li>O usuário fechar o aplicativo antes de terminar a ação.</li>|
 
@@ -147,25 +147,25 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**|**Pré-condições** <br/>Ter acesso a um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto dentro do Discord; <br/> **Pós-condições**<br/>Palavras digitadas consideradas incorretas pela ferramenta são sublinhadas;||
 |**Atores**| Usuário|
 |**Recursos**| Discord|
-|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta) ou um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de servidor;</li><li>No campo de texto ele clica com o botão direito e ativa o corretor ortográfico;</li>|
+|**Episódios**| <li>O usuário abre a aplicação;</li><li>O usuário realiza o login; </li><li>O usuário seleciona um [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta) ou um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de servidor;</li><li>No campo de texto ele clica com o botão direito e ativa o [corretor ortográfico](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#corretor-ortográfico);</li>|
 |**Exceção**| Falhas na ferramenta que identifica a semântica das frases;<br>Palavra apesar de ser comum não pertence ao acervo da ferramenta;|
 
 
 ## Atribuir cargo:
 | | |
 | ------| ------|
-|**Objetivo**| Atribuir permissões e restrições a um conjunto de membros de um servidor.|
-|**Contexto**| **Pré-condições** <br/>Estar logado no Discord;<br/>Possuir permissão de atribuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) em um servidor;<br/>  Possuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) criados no servidor;<br/>Possuir membros no servidor;<br/><br/>**Pós-condições**<br/>Membros com [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) devidamente atribuídos.|
+|**Objetivo**| Atribuir permissões e restrições a um conjunto de [membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de um servidor.|
+|**Contexto**| **Pré-condições** <br/>Estar logado no Discord;<br/>Possuir permissão de atribuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) em um servidor;<br/>  Possuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) criados no servidor;<br/>Possuir [membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) no servidor;<br/><br/>**Pós-condições**<br/>[membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) com [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) devidamente atribuídos.|
 |**Atores**| Usuário e Discord.|
 |**Recursos**|Conexão com internet e servidor.|
-|**Episódios**| <li>Usuário abre o Discord</li><li> Usuário seleciona o servidor desejado no qual possui permissão de atribuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo).</li><li>Usuário seleciona um membro do servidor na lista de membros.</li><li>Usuário seleciona os [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) que o membro terá</li><li>Discord atribui o [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) ao membro dentro do servidor</li>|
+|**Episódios**| <li>Usuário abre o Discord</li><li> Usuário seleciona o servidor desejado no qual possui permissão de atribuir [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo).</li><li>Usuário seleciona um [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor na [lista de membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-membros).</li><li>Usuário seleciona os [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) que o [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) terá</li><li>Discord atribui o [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) ao [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) dentro do servidor</li>|
 |**Restrição**| Usuário não possuir um servidor<br/>Usuário não possuir permissões de delegação de [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo).|
-|**Exceção**| Usuário ter privilégios revogados por um membro de [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) superior.<br>Membro deixar o servidor.|
+|**Exceção**| Usuário ter privilégios revogados por um [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) superior.<br>[membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) deixar o servidor.|
 
 ## Buscar amigos:
 | | |
 | ------| ------|
-|**Objetivo**| Buscar amigos na lista de amigos.|
+|**Objetivo**| Buscar amigos na [lista de amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-amigos).|
 |**Contexto**|Possuir [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) adicionados ao Discord.|
 |**Atores**| Usuário |
 |**Recursos**|Internet e Discord.|
@@ -191,17 +191,17 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Pré-condições**|<br/> Ter acesso à internet;<br/>Ter E-mail<br/><br/>
 |**Pós-condições**| <br/>Usuário agora possui um [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) do Discord.
 |**Atores**| Usuário;<br/>Discord<br/>
-|**Episódios**| A pessoa liga o computador;<br/>A pessoa clica no ícone do Discord para abrí-lo;<br/>A pessoa se depara com a tela inicial, onde pode fazer o login, [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) uma conta, ou relembrar a senha;<br/>A pessoa clica no botão "Registre-se";<br/>A tela de criação de conta aparece;<br/>A pessoa digita seu e-mail, nome de usuário e senha nos campos correspondentes;<br/>A pessoa clica no botão "continuar";<br/>A pessoa entra em seu e-mail e abre o e-mail enviado à ela pelo Discord;<br/>A pessoa clica no link de ativação de conta e é redirecionada ao Discord;<br/>A pessoa agora é um usuário [cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) no Discord.
+|**Episódios**| A pessoa liga o computador;<br/>A pessoa clica no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) do Discord para abrí-lo;<br/>A pessoa se depara com a tela inicial, onde pode fazer o login, [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) uma conta, ou relembrar a senha;<br/>A pessoa clica no botão "Registre-se";<br/>A tela de criação de conta aparece;<br/>A pessoa digita seu e-mail, nome de usuário e senha nos campos correspondentes;<br/>A pessoa clica no botão "continuar";<br/>A pessoa entra em seu e-mail e abre o e-mail enviado à ela pelo Discord;<br/>A pessoa clica no link de ativação de conta e é redirecionada ao Discord;<br/>A pessoa agora é um usuário [cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) no Discord.
 |**Restrição**| Digitar corretamente os dados de [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).
 |**Exceção**| <ul><li>Perda de conexão por parte do usuário ou do Discord.</li><li>O usuário digita algum dado inválido.</li></ul>|
 
 ## Convidar para servidor
 | | |
 | ------| ------|
-|**Objetivo**| Convidar um usuário para o servidor |
+|**Objetivo**| [Convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) um usuário para o servidor |
 |**Contexto**| **Pré-condições:** <ul><li>Estar no servidor</li><li>Possuir permissão no servidor</li></ul>**Pós-condições:** <ul><li>Usuário convidado pode entrar no servidor</li> |
 |**Atores**| Usuário |
-|**Episódios**|<ol><li>Usuário está no servidor</li><li>Usuário pressiona "convidar pessoas"</li><li>Discord gera link para convite<li>Usuário envia convite para quem deseja convidar</ol>|
+|**Episódios**|<ol><li>Usuário está no servidor</li><li>Usuário pressiona "[Convidar pessoas](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas)"</li><li>Discord gera link para convite<li>Usuário envia convite para quem deseja [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas)</ol>|
 |**Restrição**|- |
 |**Exceção**|<ul><li>Usuário sem conexão a internet<li>Usuário sem permissão de enviar convites</ul>|
 
@@ -209,7 +209,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Criar Categoria de canais no Servidor.|
-|**Contexto**|**Pré-condições**<br/> Ser membro de um servidor.<br/>Ter a permissão para criar uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria).<br/><br/>**Pós-condições**<br/>A [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) é criada no Servidor.|
+|**Contexto**|**Pré-condições**<br/> Ser [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de um servidor.<br/>Ter a permissão para criar uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria).<br/><br/>**Pós-condições**<br/>A [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) é criada no Servidor.|
 |**Atores**| Usuário e Discord|
 |**Recursos**| Servidor, [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) e Permissão|
 |**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário clica sobre a opção de mostrar o menu do servidor.<br/>O usuário clica na opção “Criar categoria”. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário digita o nome da [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria).<br/>O usuário clica sobre o botão “Criar categoria”.<br/>A [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) é criada. [EXCEÇÃO: A [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) não é criada caso nenhum nome seja digitado pelo usuário.]|
@@ -219,10 +219,10 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |||
 |--|--|
 |**Objetivo:**| Criar um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) dentro de um servidor;|
-|**Contexto:**|**Pré condições:**<br/> Ser membro de um servidor;<br/>Ter a permissão para criar um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto);<br/>**Pós condições:**<br/> Um novo [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado;|
+|**Contexto:**|**Pré condições:**<br/> Ser [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de um servidor;<br/>Ter a permissão para criar um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto);<br/>**Pós condições:**<br/> Um novo [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado;|
 |**Atores:**| Usuário, Discord;|
 |**Recursos:**| Servidor, Canal de texto e Permissão;|
-|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) a qual deseja que o canal criado seja parte.[EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>O usuário clica sobre o botão “Criar canal”.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado.|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) “+” referente à [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) a qual deseja que o canal criado seja parte.[EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>O usuário clica sobre o botão “Criar canal”.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado.|
 |**Exceção:**| [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) não é criado;<br/> [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado sem nome;|
 |**Restrição:**|-|
 
@@ -231,10 +231,10 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |||
 |--|--|
 |**Objetivo:**| Criar um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) dentro de um servidor.|
-|**Contexto:**| **Pré condições:**<br/>Ser membro de um servidor;<br/>Ter a permissão para criar um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);<br/>**Pós condições:**<br/>Um novo [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado;|	
+|**Contexto:**| **Pré condições:**<br/>Ser [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de um servidor;<br/>Ter a permissão para criar um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);<br/>**Pós condições:**<br/>Um novo [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado;|	
 |**Atores:**| Usuário, Discord;|
 |**Recursos:**| Servidor, [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) e Permissão;|
-|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o ícone “+” referente à [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) a qual deseja que o canal criado seja parte. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz).<br/>O usuário clica sobre o botão “Criar canal”.<br/>O [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado.|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica sobre o [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) “+” referente à [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) a qual deseja que o canal criado seja parte. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O usuário insere o nome do [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz).<br/>O usuário clica sobre o botão “Criar canal”.<br/>O [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado.|
 |**Exceção:**| [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) não é criado; Criar [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) sem nome;|
 |**Restrição:**|-|
 
@@ -252,10 +252,10 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |||
 |--|--|
 |**Objetivo:**| Sair de um servidor que se tornou irrelevante|
-|**Contexto:**|**Pré condições:**<br/>Ser membro de um servidor;<br/>**Pós condições:**<br/>O usuário já não é mais membro do servidor;|
+|**Contexto:**|**Pré condições:**<br/>Ser [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de um servidor;<br/>**Pós condições:**<br/>O usuário já não é mais [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor;|
 |**Atores:**| Usuário;|
 |**Recursos:**| Servidor|
-|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica com o botão direito sobre o ícone do servidor. [EXCEÇÃO: A opção não é exibida ao membro que não é o único administrador]<br/>O usuário seleciona a opção “Sair do servidor”. <br/>O usuário seleciona o botão “Sair do servidor” na tela de confirmação aberta.<br>O usuário deixa o servidor.|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica com o botão direito sobre o [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) do servidor. [EXCEÇÃO: A opção não é exibida ao [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) que não é o único administrador]<br/>O usuário seleciona a opção “Sair do servidor”. <br/>O usuário seleciona o botão “Sair do servidor” na tela de confirmação aberta.<br>O usuário deixa o servidor.|
 |**Exceção:**| Não ser possível deixar o servidor;|
 |**Restrição:**|-|
 
@@ -276,7 +276,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**|Estar utilizando o Discord.<br>Conexão com a internet.<br>A mensagem é enviada.|
 |**Atores**| Usuário |
 |**Recursos**|Internet e Discord.|
-|**Episódios**| <li>O usuário entra na tela inicial do Discord.</li><li>Usuário busca [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) na lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li><li>usuário clica no ícone do [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) e escreve mensagem.</li><li>usuário envia mensagem.</li>|
+|**Episódios**| <li>O usuário entra na tela inicial do Discord.</li><li>Usuário busca [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) na lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li><li>usuário clica no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) do [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) e escreve mensagem.</li><li>usuário envia mensagem.</li>|
 |**Restrição**| - |
 |**Exceção**| <li>Queda da internet.</li><li>Usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li>|
 
@@ -294,7 +294,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |||
 |--|--|
 |**Objetivo:**| Excluir um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) de um servidor|
-|**Contexto:**|**Pré condições:**<br/>Ser membro de um servidor;<br/>Ter a permissão para excluir [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);<br/>Existir ao menos um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) no servidor;<br/>**Pós condições:**<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é excluído;|
+|**Contexto:**|**Pré condições:**<br/>Ser [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de um servidor;<br/>Ter a permissão para excluir [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);<br/>Existir ao menos um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) no servidor;<br/>**Pós condições:**<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é excluído;|
 |**Atores:**| Usuário e Discord;|
 |**Recursos:**| Servidor, Canal de Texto e Permissão;|
 |**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica com o botão direito sobre o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) que quer excluir.<br/>O usuário seleciona “excluir canal” entre as opções. [EXCEÇÃO: A opção é mostrada ao usuário que não possui a devida permissão concedida].<br/>O usuário seleciona o botão ”excluir canal” na tela de confirmação aberta.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é excluído.|
@@ -320,7 +320,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**| Usuário deseja excluir uma mensagem |
 |**Atores**| Usuário.|
 |**Recursos**| Dispositivo que possibilite a utilização do Discord e que esteja conectado à internet.|
-|**Episódios**| <li>O usuário entra no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.</li><li>O usuário clica no ícone no canto superior diretiro da mensagem(três pontinhos).</li><li>O usuário clica na opção "Excluir".</li><li>O usuário confirma a exclusão.</li> |
+|**Episódios**| <li>O usuário entra no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.</li><li>O usuário clica no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) no canto superior diretiro da mensagem(três pontinhos).</li><li>O usuário clica na opção "Excluir".</li><li>O usuário confirma a exclusão.</li> |
 |**Exceção**| O usuário fechar o aplicativo antes de confirmar a ação|
 
 ## Fazer login
@@ -330,7 +330,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**|**Pré-condições**<br/> Possuir [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) no Discord<br/>Não estar logado<br/>Ter acesso à internet<br/><br/>**Pós-condições** <br/>Acessar com sucesso e ir para a página incial do Discord.|
 |**Atores**| Usuário|
 |**Recursos**|Discord<br/>Internet<br/>Email<br/>Senha|
-|**Episódios**| Usuário abre a aplicação.<br/>Usuário insere email.<br/>Usuário insere senha.<br/>Usuário clica em "Entrar" para acessar o Discord.|<br/>
+|**Episódios**| Usuário abre a aplicação.<br/>Usuário insere email.<br/>Usuário insere senha.<br/>Usuário clica em "[Entrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#entrar)" para acessar o Discord.|<br/>
 |**Restrição**| Usuário inserir dados corretamente.|
 |**Exceção**| Perda de conexão por parte do usuário ou do Discord.|
 
@@ -341,7 +341,7 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |**Contexto**| Conexão com a internet.<br>Ter enviado ou recebido mensagem de texto no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) do servidor.<br>A mensagem é fixada.|
 |**Atores**| Usuário.|
 |**Recursos**|Internet e Discord.|
-|**Episódios**| <li>Usuário entra na tela inicial do Discord.</li><li>usuário entra em um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto e fixa uma mensagem.</li><li>Usuário busca as mensagens fixadas no ícone de mensagens fixadas.</li><li>Usuário visualiza as mensagens que foram fixadas.</li> |
+|**Episódios**| <li>Usuário entra na tela inicial do Discord.</li><li>usuário entra em um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto e fixa uma mensagem.</li><li>Usuário busca as mensagens fixadas no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) de mensagens fixadas.</li><li>Usuário visualiza as mensagens que foram fixadas.</li> |
 |**Exceção**| Queda da internet.<br>Comentário apagado.|
 
 ## Inciar chamada
@@ -358,10 +358,10 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Inicializar um jogo pelo Discord.|
-|**Contexto**| **Pré-condições** <br/>Possuir o Discord instalado na máquina;<br/>Possuir jogos integrados ao Discord na máquina;<br/>Estar conectado ao Discord;<br/><br/>**Pós-condições**<br/>Jogo integrado iniciado pelo Discord.|
+|**Contexto**| **Pré-condições** <br/>Possuir o Discord instalado na máquina;<br/>Possuir [jogos integrados](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#jogos-integrados) ao Discord na máquina;<br/>Estar conectado ao Discord;<br/><br/>**Pós-condições**<br/>[jogo integrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#jogos-integrados) iniciado pelo Discord.|
 |**Atores**| Usuário e Discord.|
-|**Recursos**|Internet e jogo integrado.|
-|**Episódios**| <li>Usuário clica em Início</li><li> Usuário entra em [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade).</li><li>Usuário clica em Jogar ao lado do ícone do jogo escolhido.</li>|
+|**Recursos**|Internet e [jogo integrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#jogos-integrados).|
+|**Episódios**| <li>Usuário clica em [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início)</li><li> Usuário entra em [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade).</li><li>Usuário clica em Jogar ao lado do [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) do jogo escolhido.</li>|
 |**Restrição**| Usuário não possuir conexão com a internet<br/>Usuário não possuir jogos instalados na máquina.|
 |**Exceção**| Queda de conexão.<br>Arquivos do jogo corrompidos.<br> Jogo ter sido desinstalado|
 
@@ -379,18 +379,18 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Ir para Início
 | | |
 | ------| ------|
-|**Objetivo**| Redirecionar o usuário para a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de Início.|
-|**Contexto**|**Pré-condições**<br/>Estar em outra [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) que não seja a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de Início.<br/><br/>**Pós-condições**<br/>Ser redirecionado para a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de Início.|
+|**Objetivo**| Redirecionar o usuário para a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início).|
+|**Contexto**|**Pré-condições**<br/>Estar em outra [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) que não seja a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início).<br/><br/>**Pós-condições**<br/>Ser redirecionado para a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início).|
 |**Atores**| Usuário e Discord|
-|**Recursos**| Início, Discord|
-|**Episódios**|O usuário clica na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) Início.<br/>O usuário se encontra na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) Início.|
+|**Recursos**| [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início), Discord|
+|**Episódios**|O usuário clica na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início).<br/>O usuário se encontra na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início).|
 
 ## Marcar como lido
 | | |
 | ------| ------|
 |**Objetivo**| Marcar todas as mensagens de um determinado canal como lidas.|
-|**Contexto**|**Pré-condições**<br/>Ser membro de um servidor.<br/>Estar em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/><br/>**Pós-condições**<br/>Todas as mensagens são marcadas como lidas.|
-|**Atores**| Usuários (que menciona e o mencionado), Discord|
+|**Contexto**|**Pré-condições**<br/>Ser [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de um servidor.<br/>Estar em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/><br/>**Pós-condições**<br/>Todas as mensagens são marcadas como lidas.|
+|**Atores**| Usuários (que [menciona](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) e o [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar)), Discord|
 |**Recursos**| Servidor, [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto), Discord|
 |**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário clica com o botão direito sobre o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) de sua escolha.<br/>O usuário clica na opção “Marcar como Lido”.[EXCEÇÃO: A opção não é selecionável caso todas as mensagens do canal já foram lidas.]<br/>As mensagens do canal foram marcadas como lidas.|
 |**Exceção**|Todas as mensagens já foram lidas.|
@@ -398,12 +398,12 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Mencionar Usuário
 | | |
 | ------| ------|
-|**Objetivo**| Marcar um usuário em uma mensagem do [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat), para que o mesmo receba notificação.|
-|**Contexto**|**Pré-condições**<br/>O usuário que menciona e o usuário mencionado devem estar no mesmo [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).<br/><br/>**Pós-condições**<br/>O usuário é mencionado.|
-|**Atores**| Usuários (que menciona e o mencionado), Discord|
+|**Objetivo**| Marcar um usuário em uma mensagem do [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat), para que o mesmo receba [notificação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação).|
+|**Contexto**|**Pré-condições**<br/>O usuário que [menciona](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) e o usuário [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) devem estar no mesmo [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).<br/><br/>**Pós-condições**<br/>O usuário é [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar).|
+|**Atores**| Usuários (que [menciona](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) e o [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar)), Discord|
 |**Recursos**| [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat), Discord|
-|**Episódios**|O usuário entra no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de sua escolha.<br/>O usuário clica na caixa de texto.<br/>O usuário digita o caractere ‘@’, o nome de usuário, o caractere ‘#’ e a tag do usuário que ele deseja mencionar.<br/>O usuário foi mencionado. [EXCEÇÃO: O usuário mencionado não existe][EXCEÇÃO: O usuário mencionado não se encontra no mesmo [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).]|
-|**Exceção**|O usuário mencionado não existe.<br/>O usuário mencionado não se encontra no mesmo [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).|
+|**Episódios**|O usuário entra no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de sua escolha.<br/>O usuário clica na caixa de texto.<br/>O usuário digita o caractere ‘@’, o nome de usuário, o caractere ‘#’ e a tag do usuário que ele deseja [mencionar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar).<br/>O usuário foi [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar). [EXCEÇÃO: O usuário mencionado não existe][EXCEÇÃO: O usuário [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) não se encontra no mesmo [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).]|
+|**Exceção**|O usuário [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) não existe.<br/>O usuário [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) não se encontra no mesmo [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).|
 
 ## Pesquisar no Google:
 | | |
@@ -419,10 +419,10 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**| Tornar listagem de canais de uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) mais simples;|
-|**Contexto**|**Pré-condições** <br/>Ser membro de um servidor; <br/> Existir ao menos uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria); <br/> **Pós-condições**<br/>[canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) da [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) não ativos se tornam invisíveis; <br/> O nome dos [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) que o ator da ação são ocultados; <br/> [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) que possuem usuários ativos são listados sem nome mas com os avatares dos usuários alinhados;||
+|**Contexto**|**Pré-condições** <br/>Ser [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de um servidor; <br/> Existir ao menos uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria); <br/> **Pós-condições**<br/>[canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) da [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) não ativos se tornam invisíveis; <br/> O nome dos [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) que o ator da ação são ocultados; <br/> [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) que possuem usuários ativos são listados sem nome mas com os avatares dos usuários alinhados;||
 |**Atores**| Usuário|
 |**Recursos**| Discord|
-|**Episódios**| <li>O usuário faz login na aplicação;</li><li> O usuário escolhe algum servidor que seja membro; </li><li> O usuário pressiona a seta ao lado do nome de uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria);</li><li> Os canais não ativos se tornam invisíveis;</li>|
+|**Episódios**| <li>O usuário faz login na aplicação;</li><li> O usuário escolhe algum servidor que seja [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro); </li><li> O usuário pressiona a seta ao lado do nome de uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria);</li><li> Os canais não ativos se tornam invisíveis;</li>|
 |**Exceção**| [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) sem canais;<br>  Usuário não pertence a nenhum servidor;|
 
 ## Sair de Chamada Privada:
@@ -439,8 +439,8 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 ## Silenciar Canal
 | | |
 | ------| ------|
-|**Objetivo**| Não receber notificações a respeito do canal em questão.|
-|**Contexto**|**Pré-condições**<br/>Ser membro de um servidor.<br/><br/>**Pós-condições**<br/>O canal é silenciado.|
+|**Objetivo**| Não receber [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) a respeito do canal em questão.|
+|**Contexto**|**Pré-condições**<br/>Ser [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de um servidor.<br/><br/>**Pós-condições**<br/>O canal é silenciado.|
 |**Atores**| Usuário e Discord|
 |**Recursos**| Servidor, Canal|
 |**Episódios**|O usuário entra no servidor de sua escolha.<br/>O usuário seleciona o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) de sua escolha.<br/>O usuário clica na opção “Silenciar canal”.<br/>O canal é silenciado.|
@@ -450,10 +450,10 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 |||
 |--|--|
 |**Objetivo:**| Silenciar o microfone de um usuário em um servidor;|
-|**Contexto:**|**Pré condições:**<br/>Ser membro de um servidor em comum com outros usuários;<br/>**Pós condições:**<br/>O usuário alvo é silenciado para o ator dentro do servidor;|
+|**Contexto:**|**Pré condições:**<br/>Ser [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de um servidor em comum com outros usuários;<br/>**Pós condições:**<br/>O usuário alvo é silenciado para o ator dentro do servidor;|
 |**Atores:**| Usuários (ator e alvo);|
 |**Recursos:**| Servidor;|
-|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica com o botão direito sobre o membro do servidor que deseja silenciar; [EXCEÇÃO: A opção não é mostrada ao usuário]<br/>O usuário seleciona a opção “Silenciar”.<br/>O membro do servidor está silenciado para o usuário no servidor.|
+|**Episódios:**|O usuário seleciona o servidor desejado.<br/>O usuário clica com o botão direito sobre o [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor que deseja silenciar; [EXCEÇÃO: A opção não é mostrada ao usuário]<br/>O usuário seleciona a opção “Silenciar”.<br/>O [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor está silenciado para o usuário no servidor.|
 |**Exceção:**| Usuário alvo não é silenciado; |
 |**Restrição:**| - |
 
@@ -472,10 +472,10 @@ Episódios| Usuário entra na tela inicial do Discord;<br/>Usuário clica em “
 | | |
 | ------| ------|
 |**Objetivo**|esconder os dados privados do usuário enquanto compartilha sua tela.|
-|**Contexto**| **Pré-condições** <br/>Usuário estar logado ao discord;<br/>**Pós-condições**<br/>Modo Streamer estar ativado.|
+|**Contexto**| **Pré-condições** <br/>Usuário estar logado ao discord;<br/>**Pós-condições**<br/>[Modo Streamer](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#modo-streamer) estar ativado.|
 |**Atores**| Usuário e Discord.|
 |**Recursos**|Conexão com a internet.|
-|**Episódios**| <li> Usuário entra no Discord</li><li>Usuário abre as configurações do usuário.</li><li>Usuário vai em Modo Streamer.</li><li>Usuário clica em ativar modo Streamer.</li><li>Usuário escolhe quais dados quer ocultar.</li>|
+|**Episódios**| <li> Usuário entra no Discord</li><li>Usuário abre as configurações do usuário.</li><li>Usuário vai em [Modo Streamer](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#modo-streamer).</li><li>Usuário clica em ativar [Modo Streamer](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#modo-streamer).</li><li>Usuário escolhe quais dados quer ocultar.</li>|
 |**Restrição**|Usuário não estar conectado ao Discord pelo computador.|
 |**Exceção**| Queda de conexão.<br> apagão|
 

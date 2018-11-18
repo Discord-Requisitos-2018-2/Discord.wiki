@@ -139,7 +139,7 @@
 |**Classificação**|Sujeito|
 |**Sinônimo**| Amigos|
 |**Noção**| Usuário que pode ser adicionado por outro usuário.|
-|**Impacto**|<li>Usuário adiciona [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário conversa com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) por mensagem de texto;</li><li>Usuário conversa com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) por chamada de voz;</li><li>Usuário faz chamada de vídeo com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário adiciona [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ao servidor;</li><li>Usuário bloqueia ou exclui [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário ver perfil de [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário pode escrever nota sobre [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li>|
+|**Impacto**|<li>Usuário adiciona [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário conversa com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) por mensagem de texto;</li><li>Usuário conversa com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) por chamada de voz;</li><li>Usuário faz chamada de vídeo com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário adiciona [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) ao servidor;</li><li>Usuário bloqueia ou exclui [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário ver perfil de [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário pode escrever [nota](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#Nota) sobre [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).</li>|
 
 ## Aparência
 |         |        |
@@ -193,7 +193,7 @@
 |**Classificação**:| Estado|
 |**Sinônimo**| - |
 |**Noção**|O usuário ficou inativo por algum tempo.|
-|**Impacto**|<li>O usuário passa a ter o estado [ausente](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ausente);</li><li>Outros usuários percebem que esse usuário está com status [ausente](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ausente);</li><li>O usuário com status [ausente](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ausente) recebe notificações normalmente.</li> |
+|**Impacto**|<li>O usuário passa a ter o estado [ausente](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ausente);</li><li>Outros usuários percebem que esse usuário está com [status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) [ausente](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ausente);</li><li>O usuário com [status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) [ausente](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ausente) recebe [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) normalmente.</li> |
 
 ## Avatar
 |         |        |
@@ -211,7 +211,7 @@
 |**Classificação**:| Verbo|
 |**Sinônimo**| Download|
 |**Noção**|O usuário baixa o Discord em uma plataforma escolhida;|
-|**Impacto**|<li>O usuário agora tem acesso ao Discord sem precisar abrir o navegador;</li><li>O usuário que tem o Discord baixado, pode receber notificações em sua área de trabalho pelo computador.</li><li>O usuário que tem o Discord baixado, utiliza em seu celular</li><li>O usuário que tem o Discord baixado, pode adicionar atalho do teclado.</li>|
+|**Impacto**|<li>O usuário agora tem acesso ao Discord sem precisar abrir o navegador;</li><li>O usuário que tem o Discord baixado, pode receber [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) em sua área de trabalho pelo computador.</li><li>O usuário que tem o Discord baixado, utiliza em seu celular</li><li>O usuário que tem o Discord baixado, pode adicionar atalho do teclado.</li>|
 
 ## Bloquear
 |         |        |
@@ -256,7 +256,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Canais de texto |
 |**Noção**| Local reservado em um servidor para usuários se comunicarem por texto|
-|**Impacto**|<li>O usuário executa tarefas de um [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário envia emoji para os participantes do servidor em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)</li><li>O usuário compartilha links no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode mencionar outro usuário no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode fixar uma mensagem no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode [compartilhar arquivos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-arquivos) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode reagir à uma mensagem do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li>|
+|**Impacto**|<li>O usuário executa tarefas de um [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário envia [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) para os [participantes](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor em um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)</li><li>O usuário compartilha links no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode [mencionar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) outro usuário no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode fixar uma mensagem no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode [compartilhar arquivos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-arquivos) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li><li>O usuário pode reagir à uma mensagem do [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).</li>|
 
 ## Canal de voz
 |         |        |
@@ -265,7 +265,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Canais de voz |
 |**Noção**| Local reservado em um servidor para comunicação oral.|
-|**Impacto**|<li>O usuário dialoga com os participantes do servidor em um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz).</li><li>Os usuários de um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) se comunicam enquanto jogam.</li><li>O usuário pode categorizar os [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)</li><li>O usuário não pode estar em mais de um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ao mesmo tempo</li><li>O [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado em um servidor.</li>|
+|**Impacto**|<li>O usuário dialoga com os [participantes](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor em um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz).</li><li>Os usuários de um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) se comunicam enquanto jogam.</li><li>O usuário pode categorizar os [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)</li><li>O usuário não pode estar em mais de um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ao mesmo tempo</li><li>O [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) é criado em um servidor.</li>|
 
 ## Canal mutado
 |         |        |
@@ -274,7 +274,7 @@
 |**Classificação**| Estado|
 |**Sinônimo**| Canal mudo, canal em silêncio, canal silenciado|
 |**Noção**| O canal permanece em silêncio; Usuário silenciou o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).|
-|**Impacto**| <li>Usuário silencia canal e este torna-se um “[Canal mutado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-mutado)”;</li><li>[Canal mutado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-mutado) não emite notificações de mensagem;</li><li>[Canal mutado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-mutado) não emite som.</li>|
+|**Impacto**| <li>Usuário silencia canal e este torna-se um “[Canal mutado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-mutado)”;</li><li>[Canal mutado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-mutado) não emite [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) de mensagem;</li><li>[Canal mutado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-mutado) não emite som.</li>|
 
 ## Cargo
 |         |        |
@@ -283,7 +283,7 @@
 |**Classificação**| Estado |
 |**Sinônimo**| Cargos |
 |**Noção**| [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) é o nível de permissão de um determinado usuário no servidor.|
-|**Impacto**|<li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário remove outro usuário do servidor.</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário pode silenciar um usuário para o servidor</li><li>Um usuário administrador altera o nome ou região do servidor.</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário cria canais de voz</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário exclui canais de texto</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário atribui [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) a um membro do servidor</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário expulsa participante do servidor</li>|
+|**Impacto**|<li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário remove outro usuário do servidor.</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário pode silenciar um usuário para o servidor</li><li>Um usuário administrador altera o nome ou região do servidor.</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário cria canais de voz</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário exclui canais de texto</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário atribui [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) a um [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor</li><li>Dependendo do nível do [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo), o usuário expulsa [participante](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor</li>|
 
 ## Categoria
 |         |        |
@@ -310,7 +310,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Conversa por vídeo |
 |**Noção**| Espaço reservaado para uma conversa audiovisual entre 2 ou mais usuários do Discord |
-|**Impacto**|<li>O usuário [compartilha tela](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-tela) em uma [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li><li>O usuário pode mutar o microfone em uma [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li><li>O usuário tem uma conversa audiovisual privada com um usuário na [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li><li>O usuário tem uma conversa audiovisual privada com um grupo de usuários na [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li>|
+|**Impacto**|<li>O usuário [compartilha tela](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-tela) em uma [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li><li>O usuário pode [mutar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mutar) o microfone em uma [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li><li>O usuário tem uma conversa audiovisual privada com um usuário na [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li><li>O usuário tem uma conversa audiovisual privada com um grupo de usuários na [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo).</li>|
 
 ## Chamada de voz
 |         |        |
@@ -319,7 +319,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Voice chat |
 |**Noção**| Diálogo privado no Discord entre um ou mais usuários.|
-|**Impacto**|<li>O usuário tem um diálogo privado com outro usuário na [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz).</li><li>O usuário tem um diálogo privado com um grupo de usuários na chamda de voz.</li><li>O usuário não pode iniciar uma [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz) com um usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li><li>O usuário pode mutar o microfone em uma [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz).</li>|
+|**Impacto**|<li>O usuário tem um diálogo privado com outro usuário na [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz).</li><li>O usuário tem um diálogo privado com um grupo de usuários na chamda de voz.</li><li>O usuário não pode iniciar uma [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz) com um usuário [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li><li>O usuário pode [mutar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mutar) o microfone em uma [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz).</li>|
 
 ## Chat
 |         |        |
@@ -337,7 +337,7 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| - |
 |**Noção**| Usuário [compartilhar arquivos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-arquivos) com outros usuários.|
-|**Impacto**|<li>Usuário pode fazer upload de arquivos no [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta).</li><li>O usuário pode fazer upload de arquivos no servidor.</li><li>O usuário pode excluir o arquivo enviado.</li><li>O usuário pode adicionar um comentário ao arquivo.</li><li>O usuário pode adicionar um emoji ao arquivo</li>|
+|**Impacto**|<li>Usuário pode fazer upload de arquivos no [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta).</li><li>O usuário pode fazer upload de arquivos no servidor.</li><li>O usuário pode excluir o arquivo enviado.</li><li>O usuário pode adicionar um comentário ao arquivo.</li><li>O usuário pode adicionar um [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) ao arquivo</li>|
 
 ## Compartilhar tela
 |         |        |
@@ -382,7 +382,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| - |
 |**Noção**| O usuário tem a opção de ter as mensagens corrigidas de acordo com o idioma escolhido.|
-|**Impacto**|<li>O usuário ativa o corretor ortográfico no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).</li><li>As palavras escritas em um formato considerado errado ficarão sublinhadas.</li><li>Com o corretor ortográfico desativado as palavras não são corrigidas.</li>|
+|**Impacto**|<li>O usuário ativa o [corretor ortográfico](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#corretor-ortográfico) no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).</li><li>As palavras escritas em um formato considerado errado ficarão sublinhadas.</li><li>Com o [corretor ortográfico](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#corretor-ortográfico) desativado as palavras não são corrigidas.</li>|
 
 ## Desativar áudio
 |         |        |
@@ -399,7 +399,7 @@
 |**Nome**| **Desativar conta** |
 |**Classificação**| Verbo |
 |**Sinônimo**| Inativar conta |
-|**Noção**| Usuário pode desativar conta temporariamente |
+|**Noção**| Usuário pode [Desativar conta](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#desativar-conta) temporariamente |
 |**Impacto**| <li>[amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) não podem interagir com usuário enquanto sua conta estar desativada</li><li>Ao desativar a conta, o usuário não pode tem mais acesso ás atividades de seus amigos</li>|
 
 ## Desativar microfone 
@@ -426,8 +426,8 @@
 |**Nome**|**Desfazer amizade**|
 |**Classificação**| Verbo |
 |**Sinônimo**| Excluir [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) |
-|**Noção**| Ato do usuário de retirar outro usuário da lista de amigos.|
-|**Impacto**|<li>Usuário desfaz amizade com outro [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário sem amizade não pode visualizar status do outro.</li>|
+|**Noção**| Ato do usuário de retirar outro usuário da [lista de amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-amigos).|
+|**Impacto**|<li>Usuário desfaz amizade com outro [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo);</li><li>Usuário sem amizade não pode visualizar [status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) do outro.</li>|
 
 ## Editar canal
 |         |        |
@@ -454,7 +454,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Emoticon |
 |**Noção**| Ideogramas utilizados para representar conceitos abstratos, como expressões ou sentimentos |
-|**Impacto**|<li>O usuário envia emoji que expressa sentimento de alegria.</li><li>O usuário se mostra confuso e expressa isso através de um emoji.</li><li>O usuário envia emoji no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor.</li><li>O usuário usa um emoji para reagir à um direct.</li>|
+|**Impacto**|<li>O usuário envia [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) que expressa sentimento de alegria.</li><li>O usuário se mostra confuso e expressa isso através de um [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji).</li><li>O usuário envia [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor.</li><li>O usuário usa um [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) para reagir à um direct.</li>|
 
 ## Encerrar sessão
 |         |        |
@@ -480,8 +480,8 @@
 |**Nome**| **Ficar disponível**|
 |**Classificação**:| Verbo|
 |**Sinônimo**| - |
-|**Noção**|O usuário escolhe seu status atual como disponível.|
-|**Impacto**|<li>O usuário é visto como disponível para os outros usuários do Discord.</li><li>O usuário disponível recebe notificações normalmente.</li>|
+|**Noção**|O usuário escolhe seu [status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) atual como [disponível](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ficar-disponível).|
+|**Impacto**|<li>O usuário é visto como [disponível](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ficar-disponível) para os outros usuários do Discord.</li><li>O usuário [disponível](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ficar-disponível) recebe [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) normalmente.</li>|
 
 ## Fixar
 |         |        |
@@ -499,7 +499,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| - |
 |**Noção**| Imagem representante do servidor; Capa do servidor.|
-|**Impacto**|<li>Usuário muda ícone.</li><li>Usuário define ícone.</li><li>Usuário exclui ícone.</li>|
+|**Impacto**|<li>Usuário muda [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone).</li><li>Usuário define [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone).</li><li>Usuário exclui [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone).</li>|
 
 ## Idioma
 |         |        |
@@ -508,7 +508,7 @@
 |**Classificação**| Estado |
 |**Sinônimo**| - |
 |**Noção**| Usuário modifica o idioma do Discord.|
-|**Impacto**|<li>O idioma do Discord é modificado para o novo idioma escolhido pelo usuário.</li><li>O idioma pode ser alterado a qualquer momento pelo usuário.</li>|
+|**Impacto**|<li>O [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) do Discord é modificado para o novo [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) escolhido pelo usuário.</li><li>O [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) pode ser alterado a qualquer momento pelo usuário.</li>|
 
 ## Informações da conexão
 |         |        |
@@ -516,7 +516,7 @@
 |**Nome**|**Informações da conexão**|
 |**Classificação**| Objeto |
 |**Sinônimo**| Conexão RTC, ping, latência  |
-|**Noção**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) que indica o status da conexão com o servidor|
+|**Noção**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) que indica o [status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) da conexão com o servidor|
 |**Impacto**|<li>Usuário consulta suas informações da conexão.</li>|
 
 ## Inicializador rápido
@@ -525,15 +525,15 @@
 |**Nome**|**Inicializador rápido**|
 |**Classificação**| Objeto |
 |**Sinônimo**| - |
-|**Noção**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) que contém o atalho para os jogos integrados ao Discord.|
-|**Impacto**|<li>Usuário visualiza jogos integrados;</li><li>Usuário inicia jogos integrados;</li>|
+|**Noção**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) que contém o atalho para os [jogos integrados](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#jogos-integrados) ao Discord.|
+|**Impacto**|<li>Usuário visualiza [jogos integrados](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#jogos-integrados);</li><li>Usuário inicia [jogos integrados](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#jogos-integrados);</li>|
 
 ## Início
 |         |        |
 | ------- | ------ |
 |**Nome**|**Início**|
 |**Classificação**| Objeto |
-|**Sinônimo**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de início, começo, primeira tela, tela inicial |
+|**Sinônimo**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início), começo, primeira tela, tela inicial |
 |**Noção**| A tela que aparece assim que o usuário entra no Discord|
 |**Impacto**|<li>O usuário pode visualizar a quantidade de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) online.</li><li>O usuário visualiza a [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) recente.</li><li>O usuário visualiza a lista de mensagens diretas</li>|
 
@@ -543,17 +543,17 @@
 |**Nome**| **Invisível**|
 |**Classificação**:| Estado|
 |**Sinônimo**| - |
-|**Noção**|O usuário não quer aparecer como disponível no Discord|
-|**Impacto**|<li>O usuário passa a ter o estado “invisível”;</li><li>O usuário invisível não aparece como disponível, mas tem acesso completo ao Discord;</li><li>Outros usuários não saberão se um usuário invisível está online.</li>|
+|**Noção**|O usuário não quer aparecer como [disponível](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ficar-disponível) no Discord|
+|**Impacto**|<li>O usuário passa a ter o estado “[invisível](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#invisível)”;</li><li>O usuário [invisível](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#invisível) não aparece como [disponível](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ficar-disponível), mas tem acesso completo ao Discord;</li><li>Outros usuários não saberão se um usuário [invisível](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#invisível) está online.</li>|
 
 ## Jogos integrados
 |         |        |
 | ------- | ------ |
 |**Nome**|**Jogos integrados**|
 |**Classificação**| Objeto |
-|**Sinônimo**| Jogos, jogo, jogo integrado, jogo sincronizado, jogos sincronizados, jogo vinculado |
+|**Sinônimo**| Jogos, jogo, [jogo integrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#jogos-integrados), jogo sincronizado, jogos sincronizados, jogo vinculado |
 |**Noção**| Qualquer jogo na máquina que seja reconhecido pelo Discord.|
-|**Impacto**|<li>Usuário inicia um jogo integrado pelo Inicializador rápido;</li><li>Usuário visualiza [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) nos jogos;</li><li>Usuário recebe novidades sobre os jogos na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade).</li>|
+|**Impacto**|<li>Usuário inicia um [jogo integrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#jogos-integrados) pelo Inicializador rápido;</li><li>Usuário visualiza [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) dos [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) nos jogos;</li><li>Usuário recebe novidades sobre os jogos na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade).</li>|
 
 ## Lista de amigos 	
 |         |        |
@@ -562,7 +562,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Relação de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) |
 |**Noção**| Pode mudar informações no perfil do usuário |
-|**Impacto**| <li>Usuário pode ver [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) online</li><li>Usuário pode ver servidores em comum com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário pode iniciar [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz) com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Iniciar [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo) com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário pode desfazer amizade com usuários</li>|
+|**Impacto**| <li>Usuário pode ver [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) online</li><li>Usuário pode ver servidores em comum com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário pode iniciar [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz) com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Iniciar [chamada de vídeo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-vídeo) com [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo)</li><li>Usuário pode [desativar amizade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#desativar-amizade) com usuários</li>|
 
 ## Lista de membros
 |         |        |
@@ -570,8 +570,8 @@
 |**Nome:**| **Lista de membros**|
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Lista de participantes |
-|**Noção:**| Relação de usuários e [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) adicionados ao servidor; Mostra-se o status dos usuários participantes do servidor;|
-|**Impacto:**|<li>O usuário menciona outro usuário pela lista de membros;</li><li>O usuário adiciona outro usuário pela lista de membros;</li><li>O usuário silencia outro usuário pela lista de membros;</li><li>O usuário vê o status dos participantes do servidor pela lista de membros;</li><li>O usuário apelida outro pela lista de membros;</li>|
+|**Noção:**| Relação de usuários e [bots](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) adicionados ao servidor; Mostra-se o [status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) dos usuários [participantes](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor;|
+|**Impacto:**|<li>O usuário menciona outro usuário pela [lista de membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-membros);</li><li>O usuário adiciona outro usuário pela [lista de membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-membros);</li><li>O usuário silencia outro usuário pela [lista de membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-membros);</li><li>O usuário vê o [status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) dos [participantes](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor pela [lista de membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-membros);</li><li>O usuário apelida outro pela [lista de membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-membros);</li>|
 
 ## Logar
 |         |        |
@@ -587,9 +587,9 @@
 | ------- | ------ |
 |**Nome:**| **Membro**|
 |**Classificação:**| Estado|
-|**Sinônimo:**| Membros, participante, participantes|
+|**Sinônimo:**| Membros, [participante](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro), [participantes](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro)|
 |**Noção:**| Condição de um usuário que faz parte de um servidor específico; O usuário foi adicionado ou requisitou entrada em um servidor e foi aceito;|
-|**Impacto:**| <li>O usuário membro se conecta ao [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) do servidor;</li><li>O usuário membro recebe as notificações do servidor;</li><li>O usuário membro interage no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor;</li><li>O usuário membro silencia o servidor;</li>|
+|**Impacto:**| <li>O usuário [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) se conecta ao [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) do servidor;</li><li>O usuário [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) recebe as [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) do servidor;</li><li>O usuário [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) interage no [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor;</li><li>O usuário [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) silencia o servidor;</li>|
 
 ## Mencionar
 |         |        |
@@ -598,16 +598,16 @@
 |**Classificação**| Verbo |
 |**Sinônimo**| - |
 |**Noção**| Usuário menciona outro usuário no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.|
-|**Impacto**|<li>Usuário mencionado pode visualizar onde foi mencionado no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.</li><li>Usuário pode mencionar outro usuário pelo seu [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) no servidor</li>|
+|**Impacto**|<li>Usuário [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) pode visualizar onde foi [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.</li><li>Usuário pode [mencionar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) outro usuário pelo seu [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) no servidor</li>|
 
 ## Menções
 |         |        |
 | ------- | ------ |
 |**Nome**|**Menções**|
 |**Classificação**| Objeto |
-|**Sinônimo**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de menções, menção |
-|**Noção**| Lista contendo todas as menções do usuário.|
-|**Impacto**|<li>Usuário visualiza todas as menções a partir da mais recente;</li><li>Usuário pode visualizar menções em servidores específicos;</li><li>Usuário vai até onde foi mencionado no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).</li>|
+|**Sinônimo**| [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de [menções](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#menções), menção |
+|**Noção**| Lista contendo todas as [menções](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#menções) do usuário.|
+|**Impacto**|<li>Usuário visualiza todas as [menções](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#menções) a partir da mais recente;</li><li>Usuário pode visualizar [menções](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#menções) em servidores específicos;</li><li>Usuário vai até onde foi [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).</li>|
 
 ## Mensagem
 |         |        |
@@ -615,7 +615,7 @@
 |**Nome**| **Mensagem**|
 |**Classificação**| Objeto |
 |**Sinônimo**| Recado |
-|**Noção**| Forma de comunicação entre os usuários. Podem ser textos, emojis, imagens, áudios, vídeos, links, entre outros |
+|**Noção**| Forma de comunicação entre os usuários. Podem ser textos, [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji), imagens, áudios, vídeos, links, entre outros |
 |**Impacto**|<li>Os usuários se comunicam através de mensagens.</li><li>O usuário pode mandar, em uma mensagem, um link de um vídeo.</li><li>O usuário exclui uma mensagem</li>|
 
 ## Mensagem direta
@@ -625,7 +625,7 @@
 |**Classificação**| Objeto |
 |**Sinônimo**| Mensagem privada, direct, [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta), conversa privada |
 |**Noção**| O usuário tem uma conversa privada com outro usuário; O usuário tem uma conversa privada em grupo;|
-|**Impacto**|<li>O usuário inicia um direct por voz.</li><li>O usuário inicia um direct por vídeo.</li><li>O usuário envia um arquivo pelo [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta).</li><li>O usuário envia emoji no [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta)</li>|
+|**Impacto**|<li>O usuário inicia um direct por voz.</li><li>O usuário inicia um direct por vídeo.</li><li>O usuário envia um arquivo pelo [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta).</li><li>O usuário envia [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) no [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta)</li>|
 
 ## Mensagem lida
 |         |        |
@@ -643,7 +643,7 @@
 |**Classificação**| Estado |
 |**Sinônimo**| Mensagem não vista, mensagem não visualizada |
 |**Noção**| Uma mensagem que ainda não foi lida pelo usuário |
-|**Impacto**|<li>A cada mensagem não lida, uma notificação é enviada ao usuário.</li><li>Um ícone aparece sobre um canal quando este tem mensagens não lidas.</li>|
+|**Impacto**|<li>A cada [mensagem não lida](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-não-lida), uma notificação é enviada ao usuário.</li><li>Um [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) aparece sobre um canal quando este tem [mensagens não lidas](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-não-lida).</li>|
 
 ## Modo Streamer
 |         |        |
@@ -652,7 +652,7 @@
 |**Classificação**| Estado |
 |**Sinônimo**| - |
 |**Noção**| Estado do Usuário onde informações privadas são ocultadas para que outros que estão visualizando a tela não possam ter acesso.|
-|**Impacto**|<li>Usuário ativa Modo Streamer;</li><li>Usuário escolhe quais informações quer ocultar.</li>|
+|**Impacto**|<li>Usuário ativa [Modo Streamer](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#modo-streamer);</li><li>Usuário escolhe quais informações quer ocultar.</li>|
 
 ## Mudar status
 |         |        |
@@ -661,7 +661,7 @@
 |**Classificação**:| Verbo|
 |**Sinônimo**| Alterar status, trocar status|
 |**Noção**| O usuário muda seu status atual|
-|**Impacto**|<li>O usuário pode escolher o status disponível</li><li>O usuário pode escolher o status [ausente](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ausente)</li><li>O usuário pode escolher o status invisível</li><li>O usuário pode escolher o status não ser perturbado</li>|
+|**Impacto**|<li>O usuário pode escolher o [status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) [disponível](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ficar-disponível)</li><li>O usuário pode [escolher o status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) [ausente](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ausente)</li><li>O usuário pode [escolher o status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) [invisível](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#invisível)</li><li>O usuário pode [escolher o status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) não ser perturbado</li>|
 
 ## Mutar
 |         |        |
@@ -669,8 +669,8 @@
 |**Nome**| **Mutar**|
 |**Classificação**| Verbo|
 |**Sinônimo**| Silenciar|
-|**Noção**| Silenciar [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou texto; O usuário silencia um canal voz ou texto escolhendo a opção de mutar o canal.|
-|**Impacto**|<li>O canal passa a ser um canal “mutado”.</li><li>Um usuário muta outro usuário em uma conversa em grupo</li>|
+|**Noção**| Silenciar [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou texto; O usuário silencia um canal voz ou texto escolhendo a opção de [mutar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mutar) o canal.|
+|**Impacto**|<li>O canal passa a ser um canal “[mutado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mutar)”.</li><li>Um usuário muta outro usuário em uma conversa em grupo</li>|
 
 ## Não perturbar
 |         |        |
@@ -678,8 +678,8 @@
 |**Nome**| **Não perturbar**|
 |**Classificação**:|Estado|
 |**Sinônimo**|-|
-|**Noção**|O usuário não quer ser perturbado por notificações do Discord.|
-|**Impacto**|<li>O usuário com status não pertubar fica em estado online, mas não responsivo.</li><li>O usuário com status não pertubar não receberá notificações do Discord na área de trabalho</li>|
+|**Noção**|O usuário não quer ser perturbado por [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) do Discord.|
+|**Impacto**|<li>O usuário com [status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) [não pertubar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#não-pertubar) fica em estado online, mas não responsivo.</li><li>O usuário com [status](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mudar-status) [não pertubar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#não-pertubar) não receberá [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) do Discord na área de trabalho</li>|
 
 ## Nota
 |         |        |
@@ -687,8 +687,8 @@
 |**Nome**| **Nota**|
 |**Classificação**| Objeto |
 |**Sinônimo**| - |
-|**Noção**| Usuário adiciona uma nota a um [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).|
-|**Impacto**|<li>Usuário atribui nota a um usuário.</li><li>O usuário edita nota atribuída.</li><li>Apenas uma nota é atribuída a um usuário.</li>|
+|**Noção**| Usuário adiciona uma [nota](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#Nota) a um [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).|
+|**Impacto**|<li>Usuário atribui [nota](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#Nota) a um usuário.</li><li>O usuário edita [nota](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#Nota) atribuída.</li><li>Apenas uma [nota](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#Nota) é atribuída a um usuário.</li>|
 
 ## Notificação
 |         |        |
@@ -697,14 +697,14 @@
 |**Classificação:**| Objeto|
 |**Sinônimo:**| Aviso|
 |**Noção:**| Alerta sobre atualizações nos [canais de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) do servidor, [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) ou acontecimentos específicos.|
-|**Impacto:**|<li>O Discord avisa com notificação quando novas mensagens de texto são enviadas ao canal;</li><li>O Discord envia uma notificação quando um usuário entra no [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);</li><li>O Discord envia uma notificação quando um usuário sai do [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);</li><li>O Discord manda notificação quando desliga-se o áudio;</li><li>O Discord envia notificação de chamada recebida;</li>|
+|**Impacto:**|<li>O Discord avisa com [notificação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) quando novas mensagens de texto são enviadas ao canal;</li><li>O Discord envia uma [notificação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) quando um usuário entra no [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);</li><li>O Discord envia uma [notificação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) quando um usuário sai do [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz);</li><li>O Discord manda [notificação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) quando desliga-se o áudio;</li><li>O Discord envia [notificação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) de chamada recebida;</li>|
 
 ## Ocultar canais silenciados
 |         |        |
 | ------- | ------ |
 |**Nome**| **Ocultar canais silenciados**|
 |**Classificação**| Verbo |
-|**Sinônimo**| Tornar invisível, desaparecer canal |
+|**Sinônimo**| Tornar [invisível](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#invisível), desaparecer canal |
 |**Noção**| O usuário oculta de um servidor todos canais que foram silenciados.|
 |**Impacto**|<li>O usuário oculta canais silenciados.</li><li>Os canais que têm o estado de silenciado ficam invisíveis na listagem de canais.</li>|
 
@@ -724,7 +724,7 @@
 |**Classificação:**| Verbo|
 |**Sinônimo:**|Permission|
 |**Noção:**| Série de ações específicas que podem ser realizadas pelos usuários conforme concedidas à eles;|
-|**Impacto:**|<li>Permissão para gerenciar servidor;</li><li>Permissão para atribuir [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) a um membro do servidor;</li><li>Permissão para mover membro de canal;</li><li>Permissão para gerar convite;</li><li>Permissão para convidar participante;</li><li>Permissão para expulsar participante;</li><li>Permissão para silenciar membro para o canal;</li>|
+|**Impacto:**|<li>Permissão para gerenciar servidor;</li><li>Permissão para atribuir [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) a um [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) do servidor;</li><li>Permissão para mover [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de canal;</li><li>Permissão para gerar convite;</li><li>Permissão para [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) [participante](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro);</li><li>Permissão para expulsar [participante](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro);</li><li>Permissão para silenciar [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) para o canal;</li>|
 
 ## Pesquisar Mensagem
 |         |        |
@@ -758,8 +758,8 @@
 | ------- | ------ |
 |**Nome**| **Reação**|
 |**Classificação**| Objeto|
-|**Sinônimo**| Adicionar emoji|
-|**Noção**|Emojis que são anexados a uma mensagem.|
+|**Sinônimo**| Adicionar [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji)|
+|**Noção**|[Emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) que são anexados a uma mensagem.|
 |**Impacto**| <li>O usuário adiciona uma reação à uma mensagem</li><li>O usuário visualiza reações de uma mensagem</li>|
 
 ## Recolher categoria
@@ -787,7 +787,7 @@
 |**Classificação**:| Verbo|
 |**Sinônimo**| Quitar do servidor|
 |**Noção**|O usuário sai de um servidor do qual esteja participando.|
-|**Impacto**|<li>O usuário não manda, nem recebe mais mensagens do servidor;</li><li>O usuário não está mais nos chats do servidor;</li><li>O usuário não recebe notificações desse servidor.</li>|
+|**Impacto**|<li>O usuário não manda, nem recebe mais mensagens do servidor;</li><li>O usuário não está mais nos chats do servidor;</li><li>O usuário não recebe [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) desse servidor.</li>|
 
 ## Servidor
 |         |        |
@@ -804,8 +804,8 @@
 |**Nome**|**Sobreposição**|
 |**Classificação**| Estado |
 |**Sinônimo**|-|
-|**Noção**| Estado do Discord em que os membros no [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ficam sobrepostos a algum jogo integrado durante o jogo.|
-|**Impacto**|<li>Usuário ativa a sobreposição;</li><li>[Canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) fica sobreposto aos jogos integrados.</li>|
+|**Noção**| Estado do Discord em que os [membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) no [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ficam sobrepostos a algum [jogo integrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#jogos-integrados) durante o jogo.|
+|**Impacto**|<li>Usuário ativa a sobreposição;</li><li>[Canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) fica sobreposto aos [jogos integrados](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#jogos-integrados).</li>|
 
 ## Tag
 |         |        |
