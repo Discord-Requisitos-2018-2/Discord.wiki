@@ -16,6 +16,17 @@ O NFR Framework, também chamado de Softgoal Interdependency Graph(SIG), é util
 Este documento tem como objetivo apresentar o NFR Framework, dividido em metas gerais: Usabilidade, Suportabilidade, Segurança e Desempenho.
 
 ## 2. NFR
+
+*  [NFRSEG01 - Segurança](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nfrseg01---seguran%C3%A7a)
+*  [NFRSUP01 - Suporte](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nrfsup01---suporte-v10)
+*  [NFRUS01 - Usabilidade nos jogos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nfrus01---usabilidade-nos-jogos)
+*  [NFRUSGERAL01 - Usabilidade geral](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nfr-usgeral01---usabilidade-geral)
+*  [NFRDES01 - Desempenho](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nfrdes01---desempenho)
+*  [NFR-USSERV01 - Usabilidade do servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nfr-usserv01---usabilidade-do-servidor)
+
+
+
+
 ### NFRSEG01 - Segurança
 [[NFR/NFRSeguranca.jpg]]
 >Autor: Miguel Alves
