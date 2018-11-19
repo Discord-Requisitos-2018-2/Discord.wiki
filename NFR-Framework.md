@@ -49,6 +49,10 @@ Este documento tem como objetivo apresentar o NFR Framework, dividido em metas g
 >Autor: Byron Kamal e Igor Guimarães
 
 ## NFRDES01 - Desempenho 
+### Versão 1.0
+![](https://uploaddeimagens.com.br/images/001/735/907/full/2Desempenho.jpg?1542669215)
+
+### Versão 2.0
 ![](https://uploaddeimagens.com.br/images/001/733/528/full/NFR-DESEMPENHO.jpg?1542562648)
 >Autor: Caio Oliveira 
 
