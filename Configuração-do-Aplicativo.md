@@ -25,6 +25,8 @@ Este documento tem como finalidade a apresentação dos artefatos produzidos atr
 # Técnicas utilizadas
 
 ## Storytelling
+>É uma técnica na qual utiliza-se histórias contadas, por uma ou mais pessoas, relacionadas aos fatos do cotidiano, cujo conhecimento se quer elicitar.
+
 ### Storytelling de controle ruído - StoryConf01.
 ![Processamento de ruído](https://uploaddeimagens.com.br/images/001/724/321/original/storytelling.png?1542106417)
 
