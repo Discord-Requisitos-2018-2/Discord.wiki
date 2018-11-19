@@ -2,6 +2,7 @@
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
 | 12/11/2018 | João Pedro Mota | Criação do documento, adição de vídeo e tabelas| 0.1 |
+|18/11/2018  | Byron Kamal       | Refatoração do documento (alteração dos IDs dos requisitos devido a atualização na baseline de requisitos(Pós-rastreabilidade)) | 1.0 |
 
 ## Sumário
 1. [Introdução](#1-introdução)
