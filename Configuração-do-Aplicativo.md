@@ -8,6 +8,7 @@
 | 13/11/2018 | Matheus Rodrigues | Adicionando observação e introspecção | 0.5 |
 | 13/11/2018 | Matheus Rodrigues | Adicionando requisitos | 0.6 |
 | 13/11/2018 | William Almeida | Adicionando requisitos | 0.7 |
+| 18/11/2018 | Matheus Rodrigues | Adicionando protótipo | 0.8 |
 
 
 ## Sumário
@@ -39,6 +40,15 @@ Os responsáveis pelo módulo se colocaram no lugar de um [usuário](https://git
 ## Análise de protocolo
 
 ## Protótipo
+### Layout original
+![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Prototipo/protopipo1.png)
+
+### Layout com a opção de recuo de canais e participantes
+![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Prototipo/protopipo2.png)
+
+### Layout com os campos de canais e participantes recuados 
+![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Prototipo/protopipo3.png)
+
 
 
 # Requisitos elicitados
@@ -69,3 +79,5 @@ Os responsáveis pelo módulo se colocaram no lugar de um [usuário](https://git
 |RF22|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher converter automaticamente emoticons para [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji), nas mensagens|Observação participativa|
 |RF77|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entrar em contato com a assistência do Discord|Instrospecção|
 |RF78|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) tenha acesso às dúvidas recorrentes do aplicativo|Introspecção|
+|RF79|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) recue os campos de canais e participantes de um servidor.|Protótipo|
+
