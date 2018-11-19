@@ -22,9 +22,10 @@
   2.1 [RP01- Geral](#21-geral)<br>
   2.2 [RP02 - Usuários](#22-usuários)<br>
   2.3 [RP03 - Configuração de Usuário](#23-configuração-de-usuário)<br>
-  2.4.1 [RP04 - Conexões Spotify](#24-conexões)<br>
-  2.4.2 [RP05 - Conexões Steam]<br>
-  2.4.3 [RP06 - Conexões Twitch]<br>
+  2.4 [Conexões](#24-conexões)<br>
+  2.4.1 [RP04 - Conexões Spotify](#241-conexões-spotify)<br>
+  2.4.2 [RP05 - Conexões Steam]<br>(#242-conexões-steam)<br>
+  2.4.3 [RP06 - Conexões Twitch]<br>(#243-conexões-twitch)<br>
   2.5 [RP07 - Bot](#25-bot)<br>
   2.6 [RP08 - Servidor](#26-servidor)<br>
   2.7 [RP09 - Utilização diária](#27-utilização-diária)<br>
