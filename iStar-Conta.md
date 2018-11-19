@@ -18,7 +18,7 @@
 [[iStar/13 - usuarioNitro1.0.png]]
 >Autor: Caio Oliveira
 
-## SR Usuário Nitro 2.0
+## SR Usuário Nitro 3.0
 [[iStar/2 - UsuarioNitroSR.png]]
 >Autores: Igor Veludo, João Mota
 
