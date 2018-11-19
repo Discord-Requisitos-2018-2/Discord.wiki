@@ -49,14 +49,17 @@ RichPicture é um artefato usado para entender de forma visual o fluxo e a compl
 [[Rich Picture/config-conta.png|usuário]]
 >Autor: Matheus Rodrigues
 ### 2.4 Conexões
+#### 2.4.1 Conexões Spotify
 * Rich Picture conexão Spotify
 [[Rich Picture/Rich-picture-spotify.png|Conexão steam]]
 >Autor: Caio Oliveira
 
+#### 2.4.2 Conexões Steam
 * Rich Picture conexão Steam
 [[Rich Picture/Rich-picture-steam.png|Conexão steam]]
 >Autor: Caio Oliveira
 
+#### 2.4.3 Conexões Twitch
 * Rich Picture conexão Twitch
 [[Rich Picture/Rich-picture-twitch.png|Conexão twitch]]
 >Autor: Caio Oliveira
