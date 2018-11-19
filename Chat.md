@@ -5,6 +5,7 @@
 |12/11/2018| Igor Veludo | Adição de vídeo |0.2|
 |12/11/2018| Igor Veludo | Adição de áudio |0.3|
 |12/11/2018| Igor Veludo, William Almeida | Adição da tabela |0.4|
+|18/11/2018  | Byron Kamal       | Refatoração do documento (mudança da baseline de requisitos após análise) | 1.0 |
 
 ## Sumário
 1. [Introdução](#1-introdução)
@@ -28,26 +29,18 @@ Abaixo estão os requisitos elicitados:
 
 | ID | Descrição |
 |--|--|
-|RF31|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) a criação e edição de [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz)|
-|RF32|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) a criação e edição de canais de texto|
-|RF33|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seja capaz de adicionar e remover amigos ao [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
-|RF34|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) se conecte a um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) disponível|
-|RF35|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) enviar as mensagens ao [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto)|
-|RF36|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) silencie um canal|
-|RF37|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) possa desativar e ativar o microfone nas chamadas por voz|
-|RF38|O sistema deve permitir a geração de convites para os canais|
-|RF39|O sistema deve exibir o nome de [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) de quem manda a mensagem no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
-|RF40|O sistema deve permitir a categorização dos canais|
-|RF41|O sistema deve permitir silenciar [canais de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) ou [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria)|
-|RF42|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) inicie uma chamada por vídeo|
-|RF43|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) compartilhe a tela|
-|RF44|O sistema deve permitir o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) visualizar as [menções](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#menções) em um canal|
-|RF45|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) possa [mencionar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) outros [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
-|RF46|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) possa mandar arquivos no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
-|RF47|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) visualize a data e hora em que ele enviou a mensagem|
-|RF48|O sistema deve permitir [reagir](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#reação) a mensagens com [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji)|
-|RF49|O sistema deve permitir o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) visualizar a lista de mensagens fixadas|
-|RF50|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) envie [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
-|RF51|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fixe mensagens no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
-|RF52|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) visualize vídeos por meio de seus links já na aplicação|
-|RF53|O sistema deve exibir a foto de quem manda a mensagem no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
+|RF34|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seja capaz de adicionar e remover amigos ao [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
+|RF35|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) silencie um canal|
+|RF36|O sistema deve exibir o nome de [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) de quem manda a mensagem no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
+|RF37|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) inicie uma chamada por vídeo|
+|RF38|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) compartilhe a tela|
+|RF39|O sistema deve permitir o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) visualizar as [menções](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#menções) em um canal|
+|RF40|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) possa [mencionar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) outros [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
+|RF41|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) possa mandar arquivos no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
+|RF42|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) visualize a data e hora em que ele enviou a mensagem|
+|RF43|O sistema deve permitir [reagir](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#reação) a mensagens com [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji)|
+|RF44|O sistema deve permitir o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) visualizar a lista de mensagens fixadas|
+|RF45|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) envie [emojis](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
+|RF46|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fixe mensagens no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
+|RF47|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) visualize vídeos por meio de seus links já na aplicação|
+|RF48|O sistema deve exibir a foto de quem manda a mensagem no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat)|
