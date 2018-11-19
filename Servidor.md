@@ -14,7 +14,7 @@
 3. [Resultados](#3-resultados)
 
 ## 1. Introdução
-Este documento tem como finalidade a apresentação dos artefatos produzidos através das técnicas de elicitação apresentadas em sala pelos professores. Existem várias técnicas para elicitar requisitos, algumas delas foram selecionadas para trabalhar sobre este módulo de NOME DO MÓDULO e suas definições e artefatos serão aqui apresentados. 
+Este documento tem como finalidade a apresentação dos artefatos produzidos através das técnicas de elicitação apresentadas em sala pelos professores. Existem várias técnicas para elicitar requisitos, algumas delas foram selecionadas para trabalhar sobre este módulo de Servidor e suas definições e artefatos serão aqui apresentados. 
 
 ## 2. Técnicas
 ### 2.1 Análise de Protocolo
