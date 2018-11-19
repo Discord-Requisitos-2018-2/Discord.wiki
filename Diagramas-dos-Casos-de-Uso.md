@@ -7,20 +7,22 @@
 | 13/11/2018 | João Pedro Mota| Adição do Diagrama 2.3 e 2.4 | 0.4 |
 | 13/11/2018 | Caio Oliveira| Adição do Diagrama 2.5 | 0.5 |
 | 18/11/2018 | Matheus Rodrigues| Adição do Diagrama 2.6 | 0.6 |
+| 19/11/2018 | João Pedro Mota e Igor Veludo| Refatoração do documento  | 0.7 |
 
 # Sumário
 1. [Introdução](#1introdução)  
 2. [Diagrama de Caso de Uso](#2-diagrama-de-caso-de-uso)  
-  2.1 [Suporte](#21-suporte)<br>
-  2.2 [Conversar com Amigo](#22-conversar-com-amigo)<br>
-  2.3 [Inicializar Jogos](#23-inicializar-jogos)<br>
-  2.4 [Atribuir Cargos](#24-atribuir-cargos)<br>
-  2.5 [Discord Nitro](#25-discord-nitro)<br>
-  2.6 [Excluir conta](#26-excluir-conta)<br>
+  2.1 [DCS01 - Suporte](#21-suporte)<br>
+  2.2 [DCS02 -Conversar com Amigo](#22-conversar-com-amigo)<br>
+  2.3 [DCS03 -Inicializar Jogos](#23-inicializar-jogos)<br>
+  2.4 [DCS04 -Atribuir Cargos](#24-atribuir-cargos)<br>
+  2.5 [DCS05 -Discord Nitro](#25-discord-nitro)<br>
+  2.6 [DCS06 -Excluir conta](#26-excluir-conta)<br>
 ## 1.Introdução
 
 
 ## 2. Diagrama de Caso de Uso
+
 ### 2.1 Suporte
 ![Suporte Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/diagrama-suporte.jpg)
 >Autor: William Almeida
