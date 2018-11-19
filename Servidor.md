@@ -5,7 +5,8 @@
 |12/11/2018| Miguel Alves | Escrita da introdução e Técnicas| 0.2|
 |12/11/2018| Miguel Alves | Adição dos Requisitos Elicitados | 0.3 |
 |13/11/2018| Miguel Alves | Adição da análise de protocolo | 0.4 |
-|18/11/2018  | Byron Kamal       | Refatoração do documento (alteração dos IDs dos requisitos devido a atualização na baseline de requisitos(Pós-rastreabilidade)) | 1.0 |
+|18/11/2018  | Byron Kamal       | Refatoração do documento (alteração dos IDs dos requisitos devido a atualização na baseline de requisitos(Pós-rastreabilidade)) | 0.5 |
+|19/11/2018| Igor Aragão | Adição da instropecção de servidor | 0.6 |
 
 
 ## Sumário
@@ -25,6 +26,7 @@ A análise de protocolo em questão foi identificada como AnaProServ01 e pode se
 |--|--|
 |**ID**|**Técnica de elicitação**|
 |AnaProServ01| [Análise de Protocolo Miguel - Servidor](https://drive.google.com/open?id=1YsUti4gqpz0cwySJtp7OnbW_iLB5Nxst)|
+|IntroServ01| [Introspecção Igor - Servidor](https://drive.google.com/open?id=1yB9Eln2Kx-nJXsoFfl37EdZUMYtlM0wP)|
 
 ## 3. Resultado
 
