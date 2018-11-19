@@ -26,10 +26,10 @@
 [[iStar/2 - UsuarioNitroSR.png]]
 >Autores: Igor Veludo, João Mota
 
-## SR Editar Conta 2.0
-[[iStar/10 - EditContaSR.png]]
->Autor: Caio César
-
 ## SR Editar Conta 1.0
 [[iStar/16 - EditContaSRV1.png]]
+>Autor: Caio César
+
+## SR Editar Conta 2.0
+[[iStar/10 - EditContaSR.png]]
 >Autor: Caio César
