@@ -20,17 +20,19 @@
 1. [Introdução](#1introdução)  
 2. [RichPicture](#2richpicture)  
   2.1 [RP01- Geral](#21-geral)<br>
-  2.2 [Usuários](#22-usuários)<br>
-  2.3 [Configuração de Usuário](#23-configuração-de-usuário)<br>
-  2.4 [Conexões](#24-conexões)<br>
-  2.5 [Bot](#25-bot)<br>
-  2.6 [Servidor](#26-servidor)<br>
-  2.7 [Utilização diária](#27-utilização-diária)<br>
-  2.8 [Sistema de Parceria](#28-sistema-de-parceria)<br>
-  2.9 [HypeSquad](#29-hypesquad)<br>
-  2.9.1 [Chat](#291-chat)<br>
-  2.9.2 [Monetização](#292-monetização)<br>
-  2.9.3 [Adicionar Amigos](#293-adicionar-amigos)<br>
+  2.2 [RP02 - Usuários](#22-usuários)<br>
+  2.3 [RP03 - Configuração de Usuário](#23-configuração-de-usuário)<br>
+  2.4.1 [RP04 - Conexões Spotify](#24-conexões)<br>
+  2.4.2 [RP05 - Conexões Steam]
+  2.4.3 [RP06 - Conexões Twitch]
+  2.5 [RP07 - Bot](#25-bot)<br>
+  2.6 [RP08 - Servidor](#26-servidor)<br>
+  2.7 [RP09 - Utilização diária](#27-utilização-diária)<br>
+  2.8 [RP10 - Sistema de Parceria](#28-sistema-de-parceria)<br>
+  2.9 [RP11 - HypeSquad](#29-hypesquad)<br>
+  2.9.1 [RP12 - Chat](#291-chat)<br>
+  2.9.2 [RP13 - Monetização](#292-monetização)<br>
+  2.9.3 [RP14 - Adicionar Amigos](#293-adicionar-amigos)<br>
 
 ## 1.Introdução
 
