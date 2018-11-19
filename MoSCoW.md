@@ -106,7 +106,7 @@
 |RF71|O sistema deve permitir silenciar [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|SHOULD|
 |RF72|O sistema deve guardar um log com o histórico de alterações do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|SHOULD|
 |RF73|O sistema deve permitir que o usuário tranque ou restrinja os [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) do canal ou [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria)|COULD|
-|RF79|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) recue os campos de canais e participantes de um servidor.|WOULD|
+|RF88|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) recue os campos de canais e participantes de um servidor.|WOULD|
 
 #### Integração com Jogos
 | ID | Descrição | Prioridade |

@@ -43,6 +43,7 @@ Os responsáveis pelo módulo se colocaram no lugar de um [usuário](https://git
 
 ## Análise de protocolo
 
+[Clique aqui](https://drive.google.com/file/d/147gtFSRzvdmYIu3ohOnLL23us7p2KwDq/view?usp=sharing)
 
 ## Protótipo
 O Discord não possui a opção de recuar os campos de canais e participantes de um servidor. Desse modo, a interface fica um pouco poluida. Então, neste caso o protótipo dar uma idéia de como ficaria o layout se houvesse as opções de recuo para esses campos, assim, a área de mensagens de texto fica predominante na interface do Discord. A primeira imagem é a interface atual do Discord. A segunda imagem está com a opção implementada. A terceira imagem é o resultado da interface após a opção de recuo do campo ser executada.
@@ -85,5 +86,5 @@ O Discord não possui a opção de recuar os campos de canais e participantes de
 |RF22|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher converter automaticamente emoticons para [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji), nas mensagens|Observação participativa|
 |RF77|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entrar em contato com a assistência do Discord|Instrospecção|
 |RF78|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) tenha acesso às dúvidas recorrentes do aplicativo|Introspecção|
-|RF79|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) recue os campos de canais e participantes de um servidor.|Protótipo|
+|RF88|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) recue os campos de canais e participantes de um servidor.|Protótipo|
 
