@@ -13,7 +13,7 @@
 |08/10/2018| William Almeida |  Adição do Rich Picture do sistema de parceria | 0.9|
 |15/10/2018| Igor Aragão |  Adição do Rich Picture do HypeSquad | 0.9.1 |
 |04/11/2018| Igor Veludo |  Adição do Rich Picture do Chat | 0.9.2 |
-|12/11/2018| João Pedro Mota, Igor Veludo, Byron Kamal |  Adição do Rich Picture do Chat | 0.9.3 |
+|12/11/2018| João Pedro Mota, Igor Veludo, Byron Kamal |  Adição do Rich Picture da Monetização | 0.9.3 |
 |12/11/2018| Caio César Beleza |  Adição do Rich Picture de Adicionar Amigos | 0.9.4 |
 |19/11/2018| Miguel Alves | Adicionando identificações, objetivo, metodologia, resultados e conclusão | 1.0|
 
