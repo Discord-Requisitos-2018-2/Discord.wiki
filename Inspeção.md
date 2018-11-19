@@ -13,7 +13,7 @@
 ## Sumário
 1. [Introdução](#introdução)
 2. [Questionário de Cenários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#2-questionário-de-cenários)
-3. [Questionário istar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#3-questionário-de-cenários)
+3. [Questionário istar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#3-questionário-istar)
 4. [Checklist de léxicos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#5-checklist-de-léxicos)
 
 ## 1.Introdução
@@ -23,7 +23,7 @@ A inspeção é um método que contribui para garantir a qualidade do produto de
 * [Questionário de cenário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Question%C3%A1rio-cen%C3%A1rios) 
 
 ### 3. Questionário istar
-* [Questionário istar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Questioná1rio--istar)
+* [Questionário istar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Questionário--istar)
 
 ### 4. Questionário 3
 
