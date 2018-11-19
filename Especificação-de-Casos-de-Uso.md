@@ -85,7 +85,7 @@ E-mail|Padrão|Sim|
 Nome de Usuário |De 2 até 32 caracteres|Sim
 Senha|De 6 até 218 caracteres|Sim|
 
-## UC03- Enviar Mensagens de Texto
+## UC03 - Enviar Mensagens de Texto
 
 |||
 |-|-|
@@ -97,7 +97,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Fluxo de Exceção**| **FE01:**<br>1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)<br>2 .[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) deseja enviar a mensagem a um outro [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).<br>3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não consegue enviar a mensagem para pessoas bloqueadas. 	|
 |**Pós-condições:**| A mensagem é enviada.|
 
-## UC04- Fixar Mensagens
+## UC04 - Fixar Mensagens
 
 |||
 |-|-|
@@ -110,7 +110,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Pós-condições:**| A mensagem é fixada.|
 
 
-## UC05- Buscar Amigos
+## UC05 - Buscar Amigos
 |||
 |-|-|
 |**Descrição:**| Buscar amigos na lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).|
