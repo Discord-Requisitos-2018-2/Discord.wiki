@@ -5,7 +5,7 @@
 |12/11/2018| Igor Veludo | Adição de vídeo |0.2|
 |12/11/2018| Igor Veludo | Adição de áudio |0.3|
 |12/11/2018| Igor Veludo, William Almeida | Adição da tabela |0.4|
-|18/11/2018  | Byron Kamal       | Refatoração do documento (mudança da baseline de requisitos após análise) | 1.0 |
+|18/11/2018  | Byron Kamal       | Refatoração do documento (alteração dos IDs dos requisitos devido a atualização na baseline de requisitos(Pós-rastreabilidade)) | 1.0 |
 
 ## Sumário
 1. [Introdução](#1-introdução)
