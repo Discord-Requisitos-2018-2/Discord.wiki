@@ -37,7 +37,7 @@ Os integrantes realizaram a correção dos erros encontrados e ajustes necessár
 | Modificações | Criação de três softgoals. Não possuía nenhum |
 | **Questão 4** | As tasks estão bem definidas? |
 | Resposta | Não |
-| Modificações | Task possuir cadastro -\&gt; Resource contaTask disponibilizar biblioteca de jogos -\&gt; Resource biblioteca de jogos |
+| Modificações | Task possuir cadastro <br> Resource contaTask disponibilizar biblioteca de jogos <br> Resource biblioteca de jogos |
 | **Questão 5** | Os Resources estão bem definidos? |
 | Resposta | Não |
 | Modificações | Adição: Avatar em GIF e Limite de upload superior |
@@ -64,7 +64,7 @@ Os integrantes realizaram a correção dos erros encontrados e ajustes necessár
 | Modificações | Adição de mais recursos e adição de novas tasks |
 | **Questão 13** | Os links de dependência estão corretos? |
 | Resposta | Não |
-| Modificações | Task disponibilizar biblioteca de jogos -\&gt; Resource biblioteca de jogos. Adição de novas dependências. |
+| Modificações | Task disponibilizar biblioteca de jogos <br> Resource biblioteca de jogos. Adição de novas dependências. |
 | **Questão 14** | As associações entre atores estão corretas? |
 | Resposta | Sim |
 | Modificações | - |
@@ -109,16 +109,16 @@ Os integrantes realizaram a correção dos erros encontrados e ajustes necessár
 | Modificações | - |
 | **Questão 10** | Os links entre Metas e outros elementos estão corretos? |
 | Resposta | Não |
-| Modificações | Corrigido link or -\&gt; link and |
+| Modificações | Corrigido link or <br> link and |
 | **Questão 11** | Os links entre Softgoals e outros elementos estão corretos? |
 | Resposta | Sim |
 | Modificações | Adição de softgoals |
 | **Questão 12** | Os links entre Tasks e outros elementos estão corretos? |
 | Resposta | Não |
-| Modificações | Corrigido link or -\&gt; link and |
+| Modificações | Corrigido link or <br> link and |
 | **Questão 13** | Os links de dependência estão corretos? |
 | Resposta | Não |
-| Modificações | Corrigido link or -\&gt; link and |
+| Modificações | Corrigido link or <br> link and |
 | **Questão 14** | As associações entre atores estão corretas? |
 | Resposta | Sim |
 | Modificações | - |
