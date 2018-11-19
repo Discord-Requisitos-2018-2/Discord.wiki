@@ -7,6 +7,8 @@
 |14/11/2018 | Byron Kamal e Igor Guimarães | Adição Usabilidade Geral | 0.5 |
 |18/11/2018 | Caio Oliveira | Adição do NFR de Desempenho | 0.6 |
 |18/11/2018 | Matheus Rodrigues | Adição do NFR de usabilidade do servidor | 0.7 |
+|18/11/2018 | William Almeida | Adição de uma nova versão do NFR de Suportabilidade | 0.8 |
+|18/11/2018 | William Almeida | Identificando NFRs | 1.0 |
 
 ## 1. Introdução
 O NFR Framework, também chamado de Softgoal Interdependency Graph(SIG), é utilizado na Engenharia de Requisitos para modelagem de requisitos não funcionais onde estes são representados como metas a serem obtidas.
@@ -14,24 +16,29 @@ O NFR Framework, também chamado de Softgoal Interdependency Graph(SIG), é util
 Este documento tem como objetivo apresentar o NFR Framework, dividido em metas gerais: Usabilidade, Suportabilidade, Segurança e Desempenho.
 
 ## 2. NFR
-### 2.1 Segurança
+### NFRSEG01 - Segurança
 [[NFR/NFRSeguranca.jpg]]
 >Autor: Miguel Alves
-## 2.2 Suporte
-![Suportabilidade](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/Suportabilidade-NFR-10.png)
+## NRFSUP01 - Suporte v1.0
+![Suportabilidade v1.0](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/Suportabilidade-NFR-10.png)
 >Autores: William Almeida e Igor Aragão
-## 2.3 Usabilidade nos jogos
+
+## NRFSUP02 - Suporte v2.0
+![Suportabilidade v2.0](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/Suportabilidade-NFR-20.jpg)
+>Autores: William Almeida
+
+## NFRUS01 - Usabilidade nos jogos
 ![Usabilidade nos jogos](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/usabilidade-jogos.png)
 >Autor: João Pedro Mota
 
-## 2.4 Usabilidade Geral
+## NFR-USGERAL01 - Usabilidade Geral
 ![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/Usabilidade_Geral-NFR.jpg)
 >Autor: Byron Kamal e Igor Guimarães
 
-## 2.5 Desempenho 
+## NFRDES01 - Desempenho 
 ![](https://uploaddeimagens.com.br/images/001/733/528/full/NFR-DESEMPENHO.jpg?1542562648)
 >Autor: Caio Oliveira 
 
-## 2.6 Usabilidade do servidor
+## NFR-USSERV01 - Usabilidade do servidor
 ![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/usabilidade_servidor_discord.jpg)
 >Autor: Matheus Rodrigues
