@@ -1,6 +1,6 @@
 Data|Autor(es)|Descrição|Versão
-|-|-|-|-
-|10/10/2018| Igor Aragão, Mateus Rodrigues, Igor Veludo, William Almeida, Byron Kamal, João Pedro Mota, Miguel Alves | |Iniciando a elaboração do documento |0.1|
+|-|-|-|-|
+|10/10/2018| Igor Aragão, Mateus Rodrigues, Igor Veludo, William Almeida, Byron Kamal, João Pedro Mota, Miguel Alves | Iniciando a elaboração do documento |0.1|
 |10/10/2018 | Miguel Alves | Confiabilidade | 0.2 |
 |10/10/2018 | Igor Veludo e William Almeida | Desempenho | 0.3 |
 |10/10/2018 | Igor Aragão, Matheus Rodrigues e Caio Oliveira | Suportabilidade | 0.4 |
