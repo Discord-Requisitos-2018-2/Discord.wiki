@@ -41,13 +41,13 @@ Os responsáveis pelo módulo se colocaram no lugar de um [usuário](https://git
 
 ## Protótipo
 ### Layout original
-[[Prototipo/protopipo1.png]]
+[[Prototipo/prototipo1.png]]
 
 ### Layout com a opção de recuo de canais e participantes
-[[Prototipo/protopipo2.png]]
+[[Prototipo/prototipo2.png]]
 
 ### Layout com os campos de canais e participantes recuados 
-[[Prototipo/protopipo3.png]]
+[[Prototipo/prototipo3.png]]
 
 
 # Requisitos elicitados
