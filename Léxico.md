@@ -11,19 +11,30 @@
 |13/11/2018 | Miguel Alves | Adição dos léxicos: Apelido, Auditoria, Bot, Chat, Lista de membros, Membros, Notificação, Permissão, Pesquisar mensagem, Servidor| 0.9|
 |13/11/2018 | Caio Oliveira | Adição dos léxicos: Atividade, Convidar pessoas, Desativar áudio, Desativar conta, Desativar microfone, Desbloquear, Editar perfil, Excluir conta, Lista de amigos, Registro de operações  | 0.9.1|
 |13/11/2018 | Igor Aragão | Adição dos léxicos: Início, Atalho do teclado, Aba, Adicionar atalho, Mensagem, Mensagem lida, Mensagem não lida, Aparência |0.9.2|
-|16/11/2018| Matheus Rodrigues | Linkando léxicos  | 1.0
-|19/11/2018| Matheus Rodrigues | Ajustando documento  | 1.1
-
+|16/11/2018| Matheus Rodrigues | Linkando léxicos  | 0.9.3|
+|19/11/2018| Matheus Rodrigues | Ajustando documento  | 0.9.4|
+|19/11/2018| Miguel Alves | Adiciona introdução, objetivo, metodologia, resultado e conclusão| 1.0|
 
 
 
 ## Sumário
-1. introdução
-2. [Léxicos](#léxicos)
+1. [Introdução](#1introdução)
+2. [Objetivo](#2objetivo)
+3. [Metodologia](#3metodologia)
+4. [Léxicos](#léxicos)
+5. [Resultado](#5resultado)
+6. [Conclusão](#6conclusão)
 
-## Introdução
+## 1.Introdução
+O propósito da produção deste artefato é aplicar mais uma vez a modelagem de requisitos. Este modelo auxilia no entendimento e simplificação da compreensão do contexto do Discord pois pega termos específicos, os define e mostra onde são utilizados e quando podem ocorrer, trazendo uma familiarização com o escopo do Discord.
 
-## Léxicos
+## 2.Objetivo
+O objetivo deste artefato é trazer uma visão mais clara sobre termos específicos que permeiam o domínio do Discord. Eles se dividem em 3 tipos: verbo, objeto e estado. Cada um deles com um significado e aplicação descritos a seguir.
+
+## 3.Metodologia
+O grupo se reuniu e utilizou termos já levantados em artefatos passados, levantou novos termos que julgamos importantes para compreensão do domínio do Discord e os cadastramos na ferramenta C&L. Cada léxico se mostrou bastante importante uma vez que linkados em suas aparições, revelaram mais uma vez sua ocorrência dentro do domínio.
+
+## 4.Léxicos
 * [LX01 - Aba](#aba)
 * [LX02 - Adicionar atalho](#adicionar-atalho)
 * [LX03 - Ajuda](#ajuda)
@@ -834,3 +845,9 @@
 |**Sinônimo**| [usuário nitro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário-nitro), usuário premium|
 |**Noção**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) que assina [plano nitro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#plano-nitro) e possui mais benefícios que [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) comuns|
 |**Impacto**| <li>[usuário nitro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário-nitro) [compartilha tela](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#compartilhar-tela) com maior resolução;</li><li>[usuário nitro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário-nitro) personaliza avatares</li><li>[usuário nitro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário-nitro) escolhe [tag](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#tag) personalizada.</li>|
+
+## 5. Resultados
+Foram elicitados ao todo 81 léxicos descritos acima, com seu funcionamento e significados detalhados.
+
+## 6. Conclusão
+A compreensão adquirida de todo o domínio e escopo do Discord após o levantamento dos léxicos cresceu de forma exponencial. Termos antes desconhecidos mas que eram importantes se tornaram de uso comum entre os integrantes e a própria utilização do Discord mediante os detalhamentos que aqui ocorreram se tornou mais fluida. 
