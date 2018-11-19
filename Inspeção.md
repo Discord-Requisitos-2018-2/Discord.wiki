@@ -5,25 +5,24 @@
 | 18/11/2018 | Caio Oliveira | Adição questionário de cenários| 0.2 |
 | 19/11/2018 | Matheus Rodrigues | Adição Checklist léxicos| 0.3 |
 | 19/11/2018 | Matheus Rodrigues | Ajustando documento| 0.4 |
+| 19/11/2018 | Matheus Rodrigues | Refatorando estrutura| 0.5 |
 |--|--|--|
 
 
 ## Sumário
 1. [Introdução](#introdução)
-2. []()
+2. [Questionário de Cenários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#3-questionário-de-cenários)
+4. [Checklist de léxicos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#4-checklist-de-léxicos)
 
 ## 1.Introdução
 A inspeção é um método que contribui para garantir a qualidade do produto de software. Todas as etapas do processo de desenvolvimento de software são suscetíveis à incorporação de defeitos, que podem ser detectados pela inspeção e posteriormente removidos.Logo, revisaremos os documentos de elicitação, os cenários e léxicos, os Casos de Usos produzidos, as histórias de usuário levantas, os diagramas NFR e os diagramas iStar.
 
-## 2.Objetivos
+### 2. Questionário de Cenários
+* [Questionário de cenário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Question%C3%A1rio-cen%C3%A1rios) 
 
-## 3. Metodologia
+### 3. Questionário 2
 
-### 3.1 Questionário de Cenários
-[Questionário de cenário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Question%C3%A1rio-cen%C3%A1rios) 
+### 3. Questionário 3
 
-### 3.2 Questionário 2
-
-### 3.3 Questionário 3
-
-[Checklist de léxicos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Checklist-Léxicos)
+### 4. Checklist de léxicos
+* [Checklist de léxicos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Checklist-Léxicos)
