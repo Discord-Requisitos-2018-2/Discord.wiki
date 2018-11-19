@@ -20,6 +20,8 @@
 O presente documento tem como objetivo apresentar o iStar, framework orientado às propriedades intencionais de envolvidos. 
 São indicadas as dependências entre os atores comuns do Discord, assim como as metas, metas-flexíveis, atividades e recursos de tais atores, utilizando-se SD (Strategic Dependency Model) e SR (Strategic Rationale Model).
 
+## iStar
+Os SDs e SRs foram divididos em 4 módulos, os quais são:
 * [Servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Servidor)
 * [Conta](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Conta)
 * [Suporte](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar---Suporte)
