@@ -18,12 +18,12 @@
 
 
 ## Sumário
-1.[Introdução](#1introdução)
-2.[Objetivo](#2objetivo)
-3.[Metodologia](#3metodologia)
-4.[Especificações de caso de uso](#4especificação-de-caso-de-uso)
-5.[Resultado](#5resultado)
-6.[Conclusão](#6conclusão)
+1.[Introdução](#1introdução)<br>
+2.[Objetivo](#2objetivo)<br>
+3.[Metodologia](#3metodologia)<br>
+4.[Especificações de caso de uso](#4especificação-de-caso-de-uso)<br>
+5.[Resultado](#5resultado)<br>
+6.[Conclusão](#6conclusão)<br>
 
 
 ## 1.Introdução
