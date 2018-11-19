@@ -41,14 +41,13 @@ Os responsáveis pelo módulo se colocaram no lugar de um [usuário](https://git
 
 ## Protótipo
 ### Layout original
-![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Prototipo/protopipo1.png)
+[[iStar/protopipo1.png]]
 
 ### Layout com a opção de recuo de canais e participantes
-![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Prototipo/protopipo2.png)
+[[iStar/protopipo2.png]]
 
 ### Layout com os campos de canais e participantes recuados 
-![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Prototipo/protopipo3.png)
-
+[[iStar/protopipo3.png]]
 
 
 # Requisitos elicitados
