@@ -14,7 +14,7 @@
 |13/11/2018| Caio Oliveira | Adição dos cenários: Adicionar método de pagamento, Alterar tema, Convidar para servidor, Enviar arquivo, Iniciar chamada  | 0.2.7
 |16/11/2018| Matheus Rodrigues | Linkando léxicos  | 0.3
 |18/11/2018| William Almeida | Adicionando identificação dos léxicos  | 0.4
-|19/11/2018| Matheus Rodrigues | Ajustando léxicos  | 0.5
+|19/11/2018| Matheus Rodrigues | Ajustando Cenários  | 0.5
 
 
 ## Sumário
