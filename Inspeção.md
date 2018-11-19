@@ -2,6 +2,7 @@
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
 | 12/11/2018 | Miguel Alves | Criação do documento| 0.1 |
+| 18/11/2018 | Caio Oliveira | Adição questionário de cenários| 0.2 |
 |--|--|--|
 
 
@@ -15,7 +16,8 @@
 
 ## 3. Metodologia
 
-### 3.1 Questionário 1
+### 3.1 Questionário de Cenários
+[Questionário de cenário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Question%C3%A1rio-cen%C3%A1rios) 
 
 ### 3.2 Questionário 2
 
