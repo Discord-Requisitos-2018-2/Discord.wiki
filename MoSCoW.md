@@ -6,7 +6,8 @@
 |28/09/2018|   Byron Kamal, Caio César, Caio Oliveira, Igor Aragão, Igor Guimarães, João Pedro, Matheus Rodrigues,	Miguel Alves e William Almeida    | Requisitos RF1 até RF73 | 0.2 |
 |13/11/2018|   João Pedro Mota    |  Adição da categoria Integração com Jogos ( com RF75 e RF76) |  0.3  |
 |13/11/2018|   William Almeida    |  Adição da requisitos RF77 e RF78 |  0.4  |
-|18/11/2018|   Igor Veludo    |  Refatoração do documento |  0.5  |
+|18/11/2018|   Igor Veludo    |  Adição dos requisitos RNF9 e RNF10 |  0.5  |
+|18/11/2018|   Igor Veludo    |  Refatoração do documento |  0.6  |
 
 
 
