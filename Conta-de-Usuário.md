@@ -17,7 +17,7 @@
 
 
 ## 1. Introdução
-Nesta parte são mostrados os requisitos, relacionados à Conta de [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário), elicitados a partir de 3 técnicas de elicitação de requisitos(Tópico 2).
+Este documento tem como finalidade a apresentação dos artefatos produzidos através das técnicas de elicitação apresentadas em sala pelos professores. Existem várias técnicas para elicitar requisitos, algumas delas foram selecionadas para trabalhar sobre este módulo de Conta de Usuário e suas definições e artefatos serão aqui apresentados. 
 
 ## 2. Técnicas
 ### 2.1 Storytelling
