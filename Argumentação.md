@@ -14,25 +14,26 @@
 
 # Sumário
 1. [Introdução](#1introdução)  
-2. [Objetivo](#2-objetivo)
-3. [Metodologia](#3-metodologia)
-4. [Argumentação](#2argumentação) <br>
-   4.1 [ARG01 - Diferencial](#21-diferencial-discord)<br> 
-   4.2 [ARG02 - Bot](#22-por-que-utilizar-um-bot)<br>
-   4.3 [ARG03 - Servidor](#23-por-que-usar-um-servidor)<br>
-   4.4 [ARG04 - Monetização Discord](#24-monetização-discord)<br>
-   4.5 [ARG05 - Sistema de Parceria](#25-porque-ser-parceiro-do-discord)<br>
-   4.6 [ARG06 - A opção Desativar conta deve existir?](#26-a-opção-desativar-conta-deve-existir)<br>
-   4.7 [ARG07 - Chat Discord](#27-chat-discord)<br>
-   4.8 [ARG08 - HypeSquad](#28-hypesquad)<br>
-   4.9 [ARG09 - Utilização Diária](#29-Utilização-Diária)<br>
-5. [Resultados](#5-resultados)
-6. [Conclusão](#6-conclusão)
+2. [Objetivo](#2objetivo)
+3. [Metodologia](#3metodologia)
+4. [Argumentação](#4argumentação) <br>
+   4.1 [ARG01 - Diferencial](#41-diferencial-discord)<br> 
+   4.2 [ARG02 - Bot](#42-por-que-utilizar-um-bot)<br>
+   4.3 [ARG03 - Servidor](#43-por-que-usar-um-servidor)<br>
+   4.4 [ARG04 - Monetização Discord](#44-monetização-discord)<br>
+   4.5 [ARG05 - Sistema de Parceria](#45-porque-ser-parceiro-do-discord)<br>
+   4.6 [ARG06 - A opção Desativar conta deve existir?](#46-a-opção-desativar-conta-deve-existir)<br>
+   4.7 [ARG07 - Chat Discord](#47-chat-discord)<br>
+   4.8 [ARG08 - HypeSquad](#48-hypesquad)<br>
+   4.9 [ARG09 - Utilização Diária](#49-Utilização-Diária)<br>
+5. [Resultados](#5resultados)
+6. [Conclusão](#6conclusão)
 ## 1.Introdução
 ACE é um framework utilizado para verificar e estruturar a validade dos argumentos e artefatos discutidos em uma reunião envolvendo as pessoas interessadas no projeto.
 
 ## 2.Objetivo
 O objetivo da argumentação é permitir a verificação da validade de uma questão que gerou conflito enquanto se estava elicitando os requisitos e verificar qual argumento leva ao caminho "vencedor".
+
 ## 3.Metodologia
 O grupo se reuniu e levantou as argumentações referentes aos conflitos ocorridos durante a geração dos RichPictures. Isso fez com que os RichPictures gerassem conflitos dentro de seus escopos onde os responsáveis pelos RichPictures também participaram de suas argumentações. As argumentações geradas se encontram a seguir.
 ## 4.Argumentação
