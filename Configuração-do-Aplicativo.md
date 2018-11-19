@@ -10,6 +10,8 @@
 | 13/11/2018 | William Almeida | Adicionando requisitos | 0.7 |
 | 18/11/2018 | Matheus Rodrigues | Adicionando protótipo | 0.8 |
 | 18/11/2018 | Matheus Rodrigues | Atualizando documento | 0.9 |
+|18/11/2018  | Byron Kamal       | Refatoração do documento (mudança da baseline de requisitos após análise) | 1.0 |
+| 18/11/2018 | Matheus Rodrigues | Adicionando análise de protocolo | 1.1 |
 
 
 ## Sumário
@@ -63,28 +65,23 @@ O Discord não possui a opção de recuar os campos de canais e participantes de
 | ID | Descrição | Técnica |
 |--|--|--|
 |RF01|O sistema deve permitir a integração com plataformas de jogos|Introspecção|
-|RF02|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) possa desativar o microfone nas chamadas por voz|Storytelling|
-|RF03|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) possa ativar o microfone nas chamadas por voz|Storytelling|
-|RF04|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher se permite receber  mensagens de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não adicionados|Observação participativa|
-|RF05|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher se permite enviar mensagens de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não adicionados|Observação participativa|
-|RF06|O sistema permite ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher o dispositivo de entrada|Análise de protocolo|
-|RF07|O sistema permite ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher o dispositivo de saída|Análise de protocolo|
-|RF08|O sistema deve fazer o processamento de voz, inibindo eco e ruído.|Storytelling|
-|RF09|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolha o [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) da aplicação|Análise de protocolo|
-|RF10|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) selecione a forma como quer utilizar o microfone (sempre ligado ou pressionando para falar)|Analise de protocolo|
-|RF11|O sistema permite ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher o dispositivo de entrada de vídeo|Analise de protocolo|
-|RF12|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) configure suas [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação)|Análise de protocolo|
-|RF13|O sistema deve permitir a visualização da [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) de amigos nos jogos|Instrospecção|
-|RF14|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) alterne para o modo daltônico|Observação participativa|
-|RF15|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) crie atalhos de teclado|Observação participativa|
-|RF16|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolha o tamanho das fontes de texto|Observação participativa|
-|RF17|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) customize da cor do aplicativo (claro ou escuro)|Observação participativa|
-|RF18|O sistema deve permitir escolha o zoom da interface|Observação participativa|
-|RF19|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolha que o Discord seja iniciado junto com o sistema operacional|Observação participativa|
-|RF20|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher se permite receber ou enviar mensagens de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não adicionados.|Observação participativa|
-|RF21|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher pré-visualizar links|Observação participativa|
-|RF22|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher converter automaticamente emoticons para [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji), nas mensagens|Observação participativa|
-|RF77|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entrar em contato com a assistência do Discord|Instrospecção|
-|RF78|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) tenha acesso às dúvidas recorrentes do aplicativo|Introspecção|
+|RF02|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) possa desativar ou ativar microfone nas chamadas por voz|Storytelling|
+|RF03|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher se permite receber ou  enviar mensagens de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não adicionados|Observação participativa|
+|RF04|O sistema permite ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher o dispositivo de entrada|Análise de protocolo|
+|RF05|O sistema permite ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher o dispositivo de saída|Análise de protocolo|
+|RF06|O sistema deve fazer o processamento de voz, inibindo eco e ruído.|Storytelling|
+|RF07|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolha o [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) da aplicação|Análise de protocolo|
+|RF08|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) selecione a forma como quer utilizar o microfone (sempre ligado ou pressionando para falar)|Analise de protocolo|
+|RF09|O sistema permite ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolher o dispositivo de entrada de vídeo|Analise de protocolo|
+|RF10|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) configure suas [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação)|Análise de protocolo|
+|RF11|O sistema deve permitir a visualização da [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) de amigos nos jogos|Instrospecção|
+|RF12|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) edite ou exclua mensagens|
+|RF13|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) alterne para o modo daltônico|Observação participativa|
+|RF14|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) crie atalhos de teclado|Observação participativa|
+|RF15|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolha o tamanho das fontes de texto|Observação participativa|
+|RF16|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) customize da cor do aplicativo (claro ou escuro)|Observação participativa|
+|RF17|O sistema deve permitir escolha o zoom da interface|Observação participativa|
+|RF18|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolha que o Discord seja iniciado junto com o sistema operacional|Observação participativa|
+|RF19|O sistema deve permitir ao usuário entrar em contato com a assistência do Discord| - |
+|RF20|O sistema deve permitir que o usuário tenha acesso às dúvidas recorrentes do aplicativo| - |
 |RF88|O sistema deve permitir que o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) recue os campos de canais e participantes de um servidor.|Protótipo|
-
