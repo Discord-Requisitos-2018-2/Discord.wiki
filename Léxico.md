@@ -6,10 +6,10 @@
 |08/11/2018| Matheus Rodrigues | Adicionando léxicos: Cargo, Mensagem direta|0.4|
 |12/11/2018| Caio César Beleza | Adicionando léxicos: Cadastrar, Logar, encerrar sessão, mudar status, ficar disponível, não perturbar, invisível, ausente, sair de um servidor, baixar Discord|0.5|
 |12/11/2018| Igor Veludo | Adicionando léxicos: Fixar, Compartilhar arquivos, Mencionar, Buscar amigos, Editar canal, Idioma, Nota, Ícone|0.6|
-|13/11/2018| William Almeida | Adicionando léxicos: [Ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) , Reação, Central de [ajuda](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ajuda) , Copiar mensagem, Pesquisar no Google, Excluir mensagem, Recolher categoria, Corretor ortográfico, [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) e Ocultar canais silenciados|0.7|
+|13/11/2018| William Almeida | Adicionando léxicos: Ajuda , Reação, Central de ajuda, Copiar mensagem, Pesquisar no Google, Excluir mensagem, Recolher categoria, Corretor ortográfico, categoria e Ocultar canais silenciados|0.7|
 |13/11/2018 | João Pedro Mota | Adicionando léxicos: Inicializador rápido,  Jogos integrados, Menções, Informações da conexão, Offline, Desfazer amizade, Modo Steamer, Sobreposição, Contas Sincronizadas | 0.8 |
 |13/11/2018 | Miguel Alves | Adição dos léxicos: Apelido, Auditoria, Bot, Chat, Lista de membros, Membros, Notificação, Permissão, Pesquisar mensagem, Servidor| 0.9|
-|13/11/2018 | Caio Oliveira | Adição dos léxicos: [Atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade), Convidar pessoas, Desativar áudio, Desativar conta, Desativar microfone, Desbloquear, Editar perfil, Excluir conta, Lista de amigos, Registro de operações  | 0.9.1|
+|13/11/2018 | Caio Oliveira | Adição dos léxicos: Atividade, Convidar pessoas, Desativar áudio, Desativar conta, Desativar microfone, Desbloquear, Editar perfil, Excluir conta, Lista de amigos, Registro de operações  | 0.9.1|
 |13/11/2018 | Igor Aragão | Adição dos léxicos: Início, Atalho do teclado, Aba, Adicionar atalho, Mensagem, Mensagem lida, Mensagem não lida, Aparência |0.9.2|
 |16/11/2018| Matheus Rodrigues | Linkando léxicos  | 1.0
 

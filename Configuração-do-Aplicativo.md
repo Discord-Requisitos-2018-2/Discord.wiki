@@ -44,11 +44,11 @@ O observador se insere no ambiente e observa suas [atividades](https://github.co
 Os responsáveis pelo módulo se colocaram no lugar de um [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) no ambiente de configuração. Essa etapa foi realizada sem o uso do Discord, apenas com o que os integrantes se lembravam e conheciam do mesmo. Foi importante para os responsáveis entender os requisitos funcionais do sistema e pensar no que gostariam que fosse diferente.
 
 ## Análise de protocolo
-
-[Clique aqui](https://drive.google.com/file/d/147gtFSRzvdmYIu3ohOnLL23us7p2KwDq/view?usp=sharing)
+Para a análise de protocolo, um usuário narrou sua experiência no fluxo das configurações do aplicativo. 
+Para ouvir a narrativa([Clique aqui](https://drive.google.com/file/d/147gtFSRzvdmYIu3ohOnLL23us7p2KwDq/view?usp=sharing))
 
 ## Protótipo
-O Discord não possui a opção de recuar os campos de canais e participantes de um servidor. Desse modo, a interface fica um pouco poluida. Então, neste caso o protótipo dar uma idéia de como ficaria o layout se houvesse as opções de recuo para esses campos, assim, a área de mensagens de texto fica predominante na interface do Discord. A primeira imagem é a interface atual do Discord. A segunda imagem está com a opção implementada. A terceira imagem é o resultado da interface após a opção de recuo do campo ser executada.
+O Discord não possui a opção de recuar os campos de canais e participantes de um servidor, deixando assim, a interface um pouco poluida. Então, neste caso o protótipo dar uma idéia de como ficaria o layout se houvesse as opções de recuo para esses campos, assim, a área de mensagens de texto fica predominante na interface do Discord. A primeira imagem é a interface atual do Discord. A segunda imagem está com a opção implementada. A terceira imagem é o resultado da interface após a opção de recuo do campo ser executada.
 
 ### Layout original
 [[Prototipo/prototipo1.png]]
