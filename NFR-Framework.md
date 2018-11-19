@@ -8,7 +8,8 @@
 |18/11/2018 | Caio Oliveira | Adição do NFR de Desempenho | 0.6 |
 |18/11/2018 | Matheus Rodrigues | Adição do NFR de usabilidade do servidor | 0.7 |
 |18/11/2018 | William Almeida | Adição de uma nova versão do NFR de Suportabilidade | 0.8 |
-|18/11/2018 | William Almeida | Identificando NFRs | 1.0 |
+|18/11/2018 | William Almeida | Identificando NFRs | 0.9 |
+|18/11/2018| Miguel Alves | Adição da metodologia e conclusão| 1.0|
 
 ## 1. Introdução
 O NFR Framework, também chamado de Softgoal Interdependency Graph(SIG), é utilizado na Engenharia de Requisitos para modelagem de requisitos não funcionais onde estes são representados como metas a serem obtidas.
