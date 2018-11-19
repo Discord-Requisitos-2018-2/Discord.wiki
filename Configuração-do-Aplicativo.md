@@ -9,11 +9,15 @@
 | 13/11/2018 | Matheus Rodrigues | Adicionando requisitos | 0.6 |
 | 13/11/2018 | William Almeida | Adicionando requisitos | 0.7 |
 | 18/11/2018 | Matheus Rodrigues | Adicionando protótipo | 0.8 |
+| 18/11/2018 | Matheus Rodrigues | Atualizando documento | 0.9 |
 
 
 ## Sumário
 1. [Introdução](#introdução)
 2. [Storytelling](##Storytelling)
+3. [Obervação participativa](#observação-participativa)
+4. [Análise de protocolo](#analise-de-protocolo)
+5. [Protótipo](#protótipo)
 
 # Introdução
 
@@ -43,7 +47,7 @@ Os responsáveis pelo módulo se colocaram no lugar de um [usuário](https://git
 ### Layout original
 [[Prototipo/prototipo1.png]]
 
-### Layout com a opção de recuo de canais e participantes
+### Layout com as opções de recuo de canais e participantes
 [[Prototipo/prototipo2.png]]
 
 ### Layout com os campos de canais e participantes recuados 
