@@ -41,13 +41,13 @@ Os responsáveis pelo módulo se colocaram no lugar de um [usuário](https://git
 
 ## Protótipo
 ### Layout original
-[[iStar/protopipo1.png]]
+[[Prototipo/protopipo1.png]]
 
 ### Layout com a opção de recuo de canais e participantes
-[[iStar/protopipo2.png]]
+[[Prototipo/protopipo2.png]]
 
 ### Layout com os campos de canais e participantes recuados 
-[[iStar/protopipo3.png]]
+[[Prototipo/protopipo3.png]]
 
 
 # Requisitos elicitados
