@@ -12,6 +12,7 @@
 |16/11/2018| Matheus Rodrigues | Linkando léxicos  | 0.9 |
 |18/11/2018| William Almeida | Adicionando UC25  | 1.0 |
 |19/11/2018| Matheus Rodrigues | Refatorando documento  | 1.1 |
+|19/11/2018| Matheus Rodrigues | Ajustando tabelas  | 1.2 |
 
 # Especificação dos Casos de Uso
 
@@ -54,80 +55,40 @@ Nome de Usuário |De 2 até 32 caracteres|Sim
 Senha|De 6 até 218 caracteres|Sim|
 
 ## UC03- Enviar Mensagens de Texto
-**Descrição:**: Enviar mensagens de texto para outros [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).<br/>
-**Ator(es):** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)<br/>
-**Pré-Requisitos:** Estar utilizando o Discord e possuir acesso a internet.<br/>
-**Fluxo Principal:**
-1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) que deseja enviar a mensagem.
-2. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escreve a mensagem desejada.
-3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) envia a mensagem. 	
 
-**Fluxo Alternativo:**
-**FA01:**
-1. A mensagem não pode ser enviada
-2. Após a mensagem não ter sido enviada, o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) tenta enviar a mensagem novamente.
-3. A mensagem é enviada ao destinatário. 	
-
-**Fluxo de Exceção**
-**FE01:**
-1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)
-2 .[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) deseja enviar a mensagem a um outro [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).
-3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não consegue enviar a mensagem para pessoas bloqueadas. 	
-
-**Pós-condições:** A mensagem é enviada.
+|||
+|-|-|
+|**Descrição:**| Enviar mensagens de texto para outros [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).|
+|**Ator(es):**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)|
+|**Pré-Requisitos:**| Estar utilizando o Discord e possuir acesso a internet.|
+|**Fluxo Principal:**| **[FP01]**<br>1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) que deseja enviar a mensagem.<br>2. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escreve a mensagem desejada.<br>3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) envia a mensagem.| 	
+|**Fluxo Alternativo:**|**FA01:**<br>1. A mensagem não pode ser enviada<br>2. Após a mensagem não ter sido enviada, o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) tenta enviar a mensagem novamente.<br>3. A mensagem é enviada ao destinatário.| 	
+|**Fluxo de Exceção**| **FE01:**<br>1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)<br>2 .[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) deseja enviar a mensagem a um outro [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).<br>3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não consegue enviar a mensagem para pessoas bloqueadas. 	|
+|**Pós-condições:**| A mensagem é enviada.|
 
 ## UC04- Fixar Mensagens
-**Descrição:** Fixar mensagens relevantes.<br/>
-**Ator(es):** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)<br/>
-**Pré-Requisitos:** Ter enviado ou recebido mensagem de texto no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).
 
-**Fluxo Principal**
-1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra na tela inicial do Discord.
-2. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra em um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.
-3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica nas opções do lado do comentário
-4. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fixa a mensagem. 	
-
-**Fluxo Alternativo**<br/>
-**FA01:**
-1. Outro forma de fixar a mensagem
-2. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica com o botão direito do mouse na mensagem.
-3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fixa a mensagem desejada.
-
-**Fluxo de Exceção:** Não se aplica
-
-**Pós-condições:** A mensagem é fixada.
+|||
+|-|-|
+|**Descrição:**| Fixar mensagens relevantes.|
+|**Ator(es):**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)|
+|**Pré-Requisitos:**| Ter enviado ou recebido mensagem de texto no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).|
+|**Fluxo Principal**| 1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra na tela inicial do Discord.<br>2. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra em um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.<br>3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica nas opções do lado do comentário<br>4. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fixa a mensagem.|
+|**Fluxo Alternativo**|**FA01:**<br>1. Outro forma de fixar a mensagem<br>2. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica com o botão direito do mouse na mensagem.<br>3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fixa a mensagem desejada.|
+|**Fluxo de Exceção:**| Não se aplica|
+|**Pós-condições:**| A mensagem é fixada.|
 
 
 ## UC05- Buscar Amigos
-**Descrição:** Buscar amigos na lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).
-**Ator(es):** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)
-**Pré-Requisitos:** Possuir [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) adicionados ao Discord.
-**Fluxo Principal**
-1.[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra no Discord.
-2.[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no campo de pesquisar [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).
-3.A pesquisa retorna o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) pesquisado. 	
-
-**Fluxo Alternativo**
-**FA01:**
-1. Procurar [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) pelo campo de pesquisar [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)
-2. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no campo de pesquisa de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).
-3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) procura seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) pelo campo de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).
-
-**Fluxo de Exceção**<br/>
-**FE01:** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)
-1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no campo de pesquisa de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).
-2. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) digita o nome do seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).
-3. Nenhum resultado da pesquisa é retornado.
-
-**FE02:** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) Excluído
-1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) digita o nome do [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) excluído no campo de pesquisa de amigos
-2. Nenhum resultado é retornado.
-
-**FE03:** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) Deletou a Conta
-1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) digita o nome do [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) no campo de pesquisa de amigos
-2. Nenhum resultado é retornado. 	
-
-**Pós-condições:** [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) encontrado na busca.
+|||
+|-|-|
+|**Descrição:**| Buscar amigos na lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).|
+|**Ator(es):**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)|
+|**Pré-Requisitos:**| Possuir [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) adicionados ao Discord.|
+|**Fluxo Principal**|**[FP01]**<br>1.[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra no Discord.<br>2.[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no campo de pesquisar [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).<br>3.A pesquisa retorna o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) pesquisado.|
+|**Fluxo Alternativo**| **FA01:**<br>1. Procurar [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) pelo campo de pesquisar [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)2. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no campo de pesquisa de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) procura seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) pelo campo de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).|
+|**Fluxo de Exceção**|**FE01:** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)<br>1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no campo de pesquisa de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).<br>2. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) digita o nome do seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).<br>3. Nenhum resultado da pesquisa é retornado.<br><br>**FE02:** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) Excluído<br>1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) digita o nome do [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) excluído no campo de pesquisa de amigos<br>2. Nenhum resultado é retornado.<br><br>**FE03:** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) Deletou a Conta<br>1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) digita o nome do [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) no campo de pesquisa de amigos<br>2. Nenhum resultado é retornado.| 	
+|**Pós-condições:**| [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) encontrado na busca.|
 
 ## UC06 -  Convidar para servidor
 ||  |
