@@ -10,7 +10,7 @@
 | 13/11/2018 | William Almeida | Adicionando requisitos | 0.7 |
 | 18/11/2018 | Matheus Rodrigues | Adicionando protótipo | 0.8 |
 | 18/11/2018 | Matheus Rodrigues | Atualizando documento | 0.9 |
-|18/11/2018  | Byron Kamal       | Refatoração do documento (mudança da baseline de Requisitos após análise) | 1.0 |
+|18/11/2018  | Byron Kamal       | Refatoração do documento (mudança da baseline de requisitos após análise) | 1.0 |
 
 
 ## Sumário
