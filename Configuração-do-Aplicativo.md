@@ -43,9 +43,10 @@ Os responsáveis pelo módulo se colocaram no lugar de um [usuário](https://git
 
 ## Análise de protocolo
 
-O Discord não possui a opção de recuar os campos de canais e participantes de um servidor. Desse modo, a interface fica um pouco poluida. Nesse caso o protótipo da uma idéia de como ficaria o layout se houvesse as oções de recuo desses campos, para que a área de mensagem fique predominante na interface do Discord. A primeira imagem é a interface atual do Discord. A segunda imagem está com a opção implementada. A terceira imagem é o resultado da interface após a opção de recuo do campo ser executada.
 
 ## Protótipo
+O Discord não possui a opção de recuar os campos de canais e participantes de um servidor. Desse modo, a interface fica um pouco poluida. Então, neste caso o protótipo dar uma idéia de como ficaria o layout se houvesse as opções de recuo para esses campos, assim, a área de mensagens de texto fica predominante na interface do Discord. A primeira imagem é a interface atual do Discord. A segunda imagem está com a opção implementada. A terceira imagem é o resultado da interface após a opção de recuo do campo ser executada.
+
 ### Layout original
 [[Prototipo/prototipo1.png]]
 
