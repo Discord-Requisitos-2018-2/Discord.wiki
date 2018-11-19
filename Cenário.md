@@ -1,7 +1,7 @@
 ## Histórico de Versão
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
-| 04/10/2018 | Byron Kamal | Criação do documento e adição dos cenários: Adicionar [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo), Adicionar Bot, Criar Servidor, Interagir com Bot e Fazer Login| 0.1 |
+| 04/10/2018 | Byron Kamal | Criação do documento e adição dos cenários: Adicionar amigo, Adicionar Bot, Criar Servidor, Interagir com Bot e Fazer Login| 0.1 |
 | 29/10/2018 | Matheus Rodrigues | Adição dos cenários: alterar avatar e alterar idioma| 0.1.1 |
 | 09/11/2018 | Matheus Rodrigues | Adição dos cenários: Bloquear usuário, excluir conta e excluir mensagem| 0.1.2|
 | 09/11/2018 | Matheus Rodrigues | Ajustando estrutura do documento| 0.2 |
@@ -14,6 +14,7 @@
 |13/11/2018| Caio Oliveira | Adição dos cenários: Adicionar método de pagamento, Alterar tema, Convidar para servidor, Enviar arquivo, Iniciar chamada  | 0.2.7
 |16/11/2018| Matheus Rodrigues | Linkando léxicos  | 0.3
 |18/11/2018| William Almeida | Adicionando identificação dos léxicos  | 0.4
+|19/11/2018| Matheus Rodrigues | Ajustando léxicos  | 0.5
 
 
 ## Sumário
@@ -24,51 +25,51 @@
 A utilização da técnica de cenário leva em consideração aspectos de usabilidade e nele é descrito, em linguagem natural, as interações que ocorrem entre o sistema e o usuário em um determinado contexto com pré e pós condições, bem como definir uma parte comportamental do sistema.
 
 ## Cenários
-* [CEN01 - Adicionar amigo](#cen01---adicionar-amigo)
-* [CEN02 - Adicionar bot](#cen02---adicionar-bot)
-* [CEN03 - Adicionar método de pagamento](#cen03---adicionar-método-de-pagamento)
-* [CEN04 - Adicionar reação](#cen04---adicionar-reação)
-* [CEN05 - Alterar avatar](#cen05---alterar-avatar)
-* [CEN06 - Alterar idioma](#cen06---alterar-idioma)
-* [CEN07 - Alterar tema](#cen07---alterar-tema)
-* [CEN08 - Ativar corretor ortográfico](#cen08---ativar-corretor-ortográfico)
-* [CEN09 - Atribuir cargo](#cen09---atribuir-cargo)
-* [CEN10 - Bloquear usuário](#cen10---bloquear-usuário)
-* [CEN11 - Buscar amigos](#cen11---buscar-amigos)
-* [CEN12 - Cadastrar Usuário](#cen12---cadastrar-usuário)
-* [CEN13 - Convidar para servidor](#cen13---convidar-para-servidor)
-* [CEN14 - Criar Categoria](#cen14---criar-categoria)
-* [CEN15 - Criar Canal de Texto](#cen15---criar-canal-de-texto)
-* [CEN16 - Criar Canal de Voz](#cen16---criar-canal-de-voz)
-* [CEN17 - Criar servidor](#cen17---criar-servidor)
-* [CEN18 - Deixar servidor](#cen18---deixar-servidor)
-* [CEN19 - Enviar arquivo](#cen19---enviar-arquivo)
-* [CEN20 - Enviar mensagens](#cen20---enviar-mensagens)
-* [CEN21 - Enviar solicitação (Suporte)](#cen21---enviar-solicitação-suporte)
-* [CEN22 - Excluir canal de texto](#cen22---excluir-canal-de-texto)
-* [CEN23 - Excluir conta](#cen23---excluir-conta)
-* [CEN24 - Excluir mensagem](#cen24---excluir-mensagem)
-* [CEN25 - Fazer login](#cen25---fazer-login)
-* [CEN26 - Fixar mensagens](#cen26---fixar-mensagens)
-* [CEN27 - Iniciar chamada](#cen27---iniciar-chamada)
-* [CEN28 - Inicializar jogos](#cen28---inicializar-jogos)
-* [CEN29 - Interagir com bot](#cen29---interagir-com-bot)
-* [CEN30 - Ir para Início](#cen30---ir-para-início)
-* [CEN31 - Marcar como lido](#cen31---marcar-como-lido)
-* [CEN32 - Mencionar Usuário](#cen32---mencionar-usuário)
-* [CEN33 - Pesquisar no Google](#cen33---pesquisar-no-google)
-* [CEN34 - Recolher categoria](#cen34---recolher-categoria)
-* [CEN35 - Sair de Chamada Privada](#cen35---sair-de-chamada-privada)
-* [CEN36 - Silenciar Canal](#cen36---silenciar-canal)
-* [CEN37 - Silenciar Usuário](#cen37---silenciar-usuário)
-* [CEN38 - Sincronizar contas](#cen38---sincronizar-contas)
-* [CEN39 - Utilizar o Modo Streamer](#cen39---utilizar-o-modo-streamer)
-* [CEN40 - Utilizar sobreposição](#cen40---utilizar-sobreposição)
+* [CEN01 - Adicionar amigo](#adicionar-amigo)
+* [CEN02 - Adicionar bot](#adicionar-bot)
+* [CEN03 - Adicionar método de pagamento](#adicionar-método-de-pagamento)
+* [CEN04 - Adicionar reação](#adicionar-reação)
+* [CEN05 - Alterar avatar](#alterar-avatar)
+* [CEN06 - Alterar idioma](#alterar-idioma)
+* [CEN07 - Alterar tema](#alterar-tema)
+* [CEN08 - Ativar corretor ortográfico](#ativar-corretor-ortográfico)
+* [CEN09 - Atribuir cargo](#atribuir-cargo)
+* [CEN10 - Bloquear usuário](#bloquear-usuário)
+* [CEN11 - Buscar amigos](#buscar-amigos)
+* [CEN12 - Cadastrar Usuário](#cadastrar-usuário)
+* [CEN13 - Convidar para servidor](#convidar-para-servidor)
+* [CEN14 - Criar Categoria](#criar-categoria)
+* [CEN15 - Criar Canal de Texto](#criar-canal-de-texto)
+* [CEN16 - Criar Canal de Voz](#criar-canal-de-voz)
+* [CEN17 - Criar servidor](#criar-servidor)
+* [CEN18 - Deixar servidor](#deixar-servidor)
+* [CEN19 - Enviar arquivo](#enviar-arquivo)
+* [CEN20 - Enviar mensagens](#enviar-mensagens)
+* [CEN21 - Enviar solicitação (Suporte)](#enviar-solicitação-suporte)
+* [CEN22 - Excluir canal de texto](#excluir-canal-de-texto)
+* [CEN23 - Excluir conta](#excluir-conta)
+* [CEN24 - Excluir mensagem](#excluir-mensagem)
+* [CEN25 - Fazer login](#fazer-login)
+* [CEN26 - Fixar mensagens](#fixar-mensagens)
+* [CEN27 - Iniciar chamada](#iniciar-chamada)
+* [CEN28 - Inicializar jogos](#inicializar-jogos)
+* [CEN29 - Interagir com bot](#interagir-com-bot)
+* [CEN30 - Ir para Início](#ir-para-início)
+* [CEN31 - Marcar como lido](#marcar-como-lido)
+* [CEN32 - Mencionar Usuário](#mencionar-usuário)
+* [CEN33 - Pesquisar no Google](#pesquisar-no-google)
+* [CEN34 - Recolher categoria](#recolher-categoria)
+* [CEN35 - Sair de Chamada Privada](#sair-de-chamada-privada)
+* [CEN36 - Silenciar Canal](#silenciar-canal)
+* [CEN37 - Silenciar Usuário](#silenciar-usuário)
+* [CEN38 - Sincronizar contas](#sincronizar-contas)
+* [CEN39 - Utilizar o Modo Streamer](#utilizar-o-modo-streamer)
+* [CEN40 - Utilizar sobreposição](#utilizar-sobreposição)
 
 
 **Obs: Cenários estão em ordem Alfabética**
 
-## CEN01 - Adicionar amigo
+## Adicionar amigo
 | | |
 | ------| ------|
 |**Objetivo**| [Convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) outro [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) para ser seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) no Discord.|
@@ -78,7 +79,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| Digitar corretamente os dados do [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) que será adicionado.
 |**Exceção**| <ul><li>Perda de conexão por parte do [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) ou do Discord.</li><li>Solicitação de amizade negada.</li></ul>|
 
-## CEN02 - Adicionar Bot
+## Adicionar Bot
 | | |
 | ------| ------|
 |**Objetivo**| Adicionar um bot no [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).|
@@ -89,7 +90,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| - |
 |**Exceção**| Perda de conexão por parte do [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) ou do Discord durante o processo.|
 
-## CEN03 - Adicionar método de pagamento
+## Adicionar método de pagamento
 | | |
 | ------| ------|
 |**Objetivo**| Deixar salvo método de pagamento salvo no discord |
@@ -99,7 +100,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**|- |
 |**Exceção**|<ul><li>Informações de pagamento inválidas</ul>|
 
-## CEN04 - Adicionar reação:
+## Adicionar reação
 | | |
 | ------| ------|
 |**Objetivo**| Expressar [reação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#reação) a uma mensagem por meio de um [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji).|
@@ -109,7 +110,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Episódios**| <li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) abre a aplicação;</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) realiza o login; </li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona um [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta) ou um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor);</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolhe alguma mensagem;</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no botão de adicionar [reação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#reação);</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona um [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) na lista que é exibida na tela;</li><li>O [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) fica visível embaixo da mensagem selecionada;</li>|
 |**Exceção**| Mensagem excluída anteriormente;<br> Reações desabilitadas em um canal; <br> [Emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) indisponível no [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor) ou canal;|
 
-## CEN05 - Alterar Avatar:
+## Alterar Avatar
 | | |
 | ------| ------|
 |**Objetivo**| Descrever a ação de alterar o [avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#avatar) no Discord.|
@@ -120,7 +121,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| - |
 |**Exceção**| <li>A internet parar de funcionar no meio da ação.</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fechar o aplicativo antes de terminar a ação.</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não ter arquivo para submeter.</li>|
 
-## CEN06 - Alterar idioma:
+## Alterar idioma
 | | |
 | ------| ------|
 |**Objetivo**| Descrever a ação de alterar o [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) no Discord.|
@@ -131,7 +132,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| - |
 |**Exceção**| <li>A internet parar de funcionar no meio da ação.</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fechar o aplicativo antes de terminar a ação.</li>|
 
-## CEN07 - Alterar tema
+## Alterar tema
 | | |
 | ------| ------|
 |**Objetivo**| Trocar [aparência](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aparência) do Discord |
@@ -141,7 +142,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**|- |
 |**Exceção**|-|
 
-## CEN08 - Ativar corretor ortográfico:
+## Ativar corretor ortográfico
 | | |
 | ------| ------|
 |**Objetivo**| Corrigir ortograficamente as palavras digitadas no campo de texto.|
@@ -152,7 +153,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Exceção**| Falhas na ferramenta que identifica a semântica das frases;<br>Palavra apesar de ser comum não pertence ao acervo da ferramenta;|
 
 
-## CEN09 - Atribuir cargo:
+## Atribuir cargo
 | | |
 | ------| ------|
 |**Objetivo**| Atribuir [permissões](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) e restrições a um conjunto de [membros](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).|
@@ -163,7 +164,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não possuir um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)<br/>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não possuir [permissões](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) de delegação de [cargos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo).|
 |**Exceção**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) ter privilégios revogados por um [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) de [cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cargo) superior.<br>[membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro) deixar o [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).|
 
-## CEN10 - Buscar amigos:
+## Buscar amigos
 | | |
 | ------| ------|
 |**Objetivo**| Buscar amigos na [lista de amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-amigos).|
@@ -174,7 +175,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| - |
 |**Exceção**| [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) deletou a conta.<br>[amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) o excluiu da sua lista de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).<br>[amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).<br>Queda da internet.|
 
-## CEN11 - Bloquear usuário
+## Bloquear usuário
 | | |
 | ------| ------|
 |**Objetivo**| Descrever a ação de [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) um [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) no Discord.|
@@ -184,7 +185,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Episódios**| <li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) deve [fazer login](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Cenário#fazer-login).</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica com o botão diretito no perfil que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica na opção "[bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)".</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) confirma que deseja [bloquear](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear) o perfil.</li>|
 |**Exceção**| O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fechar o aplicativo antes de confirmar a ação|
 
-## CEN12 - Cadastrar Usuário
+## Cadastrar Usuário
 | | |
 | ------| ------|
 |**Objetivo**| Ter acesso ao Discord e permanecer com os dados de [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) salvos.|
@@ -196,7 +197,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| Digitar corretamente os dados de [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).
 |**Exceção**| <ul><li>Perda de conexão por parte do [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) ou do Discord.</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) digita algum dado inválido.</li></ul>|
 
-## CEN13 - Convidar para servidor
+## Convidar para servidor
 | | |
 | ------| ------|
 |**Objetivo**| [Convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) um [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) para o [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor) |
@@ -206,7 +207,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**|- |
 |**Exceção**|<ul><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) sem conexão a internet<li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) sem [permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) de enviar convites</ul>|
 
-## CEN14 - Criar Categoria
+## Criar Categoria
 | | |
 | ------| ------|
 |**Objetivo**| Criar Categoria de canais no [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).|
@@ -216,7 +217,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Episódios**|O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra no [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor) de sua escolha.<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica sobre a opção de mostrar o menu do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica na opção “Criar categoria”. [EXCEÇÃO: A opção é mostrada ao usuário sem permissão.]<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) digita o nome da [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria).<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica sobre o botão “Criar categoria”.<br/>A [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) é criada.|
 |**Exceção**| [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) não é criada.<br/>[categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) sem nome.|
 
-## CEN15 - Criar canal de texto
+## Criar canal de texto
 |||
 |--|--|
 |**Objetivo:**| Criar um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) dentro de um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor);|
@@ -228,7 +229,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição:**|-|
 
 
-## CEN16 - Criar canal de voz
+## Criar canal de voz
 |||
 |--|--|
 |**Objetivo:**| Criar um [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) dentro de um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).|
@@ -239,7 +240,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Exceção:**| [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) não é criado; Criar [canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-voz) sem nome;|
 |**Restrição:**|-|
 
-## CEN17 - Criar Servidor
+## Criar Servidor
 | | |
 | ------| ------|
 |**Objetivo**| Ter acesso ao [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) e [chamada de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chamada-de-voz) com [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo).|
@@ -249,7 +250,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Episódios**|[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica em “+” para adicionar um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor);<br/>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica em “[Criar servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Cenário#criar-servidor)” para adicionar as informações do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor);<br/>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) digita um nome para [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor);<br/>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolhe a região do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor);<br/>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica em “Criar”;<br/>Discord cria [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).|
 |**Exceção**|  Perda de conexão por parte do [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) ou do Discord durante o processo de criação do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).|
 
-## CEN18 - Deixar Servidor
+## Deixar Servidor
 |||
 |--|--|
 |**Objetivo:**| Sair de um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor) que se tornou irrelevante|
@@ -260,7 +261,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Exceção:**| Não ser possível deixar o [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor);|
 |**Restrição:**|-|
 
-## CEN19 - Enviar arquivo
+## Enviar arquivo
 | | |
 | ------| ------|
 |**Objetivo**| Fazer envio de arquivo para outro [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)  |
@@ -270,7 +271,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**|- |
 |**Exceção**|<ul><li>Limite de tamanho do arquivo excedido</ul>|
 
-## CEN20 - Enviar mensagens:
+## Enviar mensagens:
 | | |
 | ------| ------|
 |**Objetivo**| Enviar mensagens de texto para outros [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).|
@@ -281,7 +282,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| - |
 |**Exceção**| <li>Queda da internet.</li><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).</li>|
 
-## CEN21 - Enviar solicitação (Suporte):
+## Enviar solicitação (Suporte)
 | | |
 | ------| ------|
 |**Objetivo**| Entrar em contato com o suporte do Discord por meio de uma mensagem; <br/> Buscar ajuda com algum problema relativo ao Discord;|
@@ -291,7 +292,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Episódios**|**Se o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) está no site principal:** <br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) pressiona o botão de assistência; <br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona a opção “Ajuda e Assistência”; <br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) pressiona o botão “Enviar uma solicitação”; <br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona o motivo do contato com a equipe do Discord; <br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) preenche os campos necessários e envia a solicitação; <br/> **Se o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) está na aplicação:** <br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) pressiona “Ajuda”; <br/> Na tela que é exibida o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) pressiona o botão “Enviar uma solicitação”; <br/> Uma [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) no browser padrão é aberta na parte de suporte do Discord; <br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona o motivo do contato com a equipe do Discord; <br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) preenche os campos necessários e envia a solicitação;|
 |**Exceção**| Solicitação considerada inválida pela equipe do Discord;<br> Algum dos campos da solicitação é inválido;|
 
-## CEN22 - Excluir canal de texto
+## Excluir canal de texto
 |||
 |--|--|
 |**Objetivo:**| Excluir um [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) de um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)|
@@ -303,7 +304,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição:**|-|
 
 
-## CEN23 - Excluir conta
+## Excluir conta
 | | |
 | ------| ------|
 |**Objetivo**| Descrever a ação de [Excluir conta](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Cenário#excluir-conta) no Discord.|
@@ -314,7 +315,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restição**| Não ser adminstrador de nem [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor) |
 |**Exceção**| O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fechar o aplicativo antes de confirmar a ação|
 
-## CEN24 - Excluir mensagem
+## Excluir mensagem
 | | |
 | ------| ------|
 |**Objetivo**| Descrever a ação de excluir uma mensagem no Discord.|
@@ -324,7 +325,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Episódios**| <li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto.</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) no canto superior diretiro da mensagem(três pontinhos).</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica na opção "Excluir".</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) confirma a exclusão.</li> |
 |**Exceção**| O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fechar o aplicativo antes de confirmar a ação|
 
-## CEN25 - Fazer login
+## Fazer login
 | | |
 | ------| ------|
 |**Objetivo**| Autenticar o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) e permitir seu acesso ao Discord.|
@@ -335,7 +336,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) inserir dados corretamente.|
 |**Exceção**| Perda de conexão por parte do [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) ou do Discord.|
 
-## CEN26 - Fixar Mensagens
+## Fixar Mensagens
 | | |
 | ------| ------|
 |**Objetivo**| Fixar mensagens relevantes.|
@@ -345,7 +346,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Episódios**| <li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra na tela inicial do Discord.</li><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra em um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de texto e fixa uma mensagem.</li><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) busca as mensagens fixadas no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) de mensagens fixadas.</li><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) visualiza as mensagens que foram fixadas.</li> |
 |**Exceção**| Queda da internet.<br>Comentário apagado.|
 
-## CEN27 - Inciar chamada
+## Inciar chamada
 | | |
 | ------| ------|
 |**Objetivo**| Começar uma chamada com outro [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) |
@@ -355,7 +356,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**|- |
 |**Exceção**|<ul><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) sem conexão a internet</ul>|
 
-## CEN28 - Inicializar jogos 
+## Inicializar jogos 
 | | |
 | ------| ------|
 |**Objetivo**| Inicializar um jogo pelo Discord.|
@@ -366,7 +367,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não possuir conexão com a internet<br/>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não possuir jogos instalados na máquina.|
 |**Exceção**| Queda de conexão.<br>Arquivos do jogo corrompidos.<br> Jogo ter sido desinstalado|
 
-## CEN29 - Interagir com Bot
+## Interagir com Bot
 | | |
 | ------| ------|
 |**Objetivo**| Interação com [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) para conversar e/ou realização de [atividades](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) (Ex tocar música, tocar vídeo, etc).|
@@ -377,7 +378,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| Escrever corretamente os comandos do [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot).|
 |**Exceção**| Perda de conexão por parte do [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) ou do Discord durante o processo.<br/>Exclusão do [bot](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bot) por parte de outro [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).|
 
-## CEN30 - Ir para Início
+## Ir para Início
 | | |
 | ------| ------|
 |**Objetivo**| Redirecionar o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) para a [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início).|
@@ -386,7 +387,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Recursos**| [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início), Discord|
 |**Episódios**|O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início).<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) se encontra na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) [Inicio](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#início).|
 
-## CEN31 - Marcar como lido
+## Marcar como lido
 | | |
 | ------| ------|
 |**Objetivo**| Marcar todas as mensagens de um determinado canal como lidas.|
@@ -396,7 +397,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Episódios**|O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra no [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor) de sua escolha.<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica com o botão direito sobre o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) de sua escolha.<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica na opção “Marcar como Lido”.[EXCEÇÃO: A opção não é selecionável caso todas as mensagens do canal já foram lidas.]<br/>As mensagens do canal foram marcadas como lidas.|
 |**Exceção**|Todas as mensagens já foram lidas.|
 
-## CEN32 - Mencionar Usuário
+## Mencionar Usuário
 | | |
 | ------| ------|
 |**Objetivo**| Marcar um [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) em uma mensagem do [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat), para que o mesmo receba [notificação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação).|
@@ -406,7 +407,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Episódios**|O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra no [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de sua escolha.<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica na caixa de texto.<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) digita o caractere ‘@’, o nome de [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário), o caractere ‘#’ e a [tag](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#tag) do [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) que ele deseja [mencionar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar).<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) foi [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar).|
 |**Exceção**|O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) não existe.<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) [mencionado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mencionar) não se encontra no mesmo [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat).|
 
-## CEN33 - Pesquisar no Google:
+## Pesquisar no Google
 | | |
 | ------| ------|
 |**Objetivo**| Esclarecimento sobre algum termo por meio de uma busca na plataforma Google;|
@@ -416,7 +417,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Episódios**| <li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) abre a aplicação;</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) realiza o login; </li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona um [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta) ou um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor);</li><li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona um trecho em alguma mensagem;</li><li>Com o cursor em cima da mensagem selecionada o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica com o botão direito e clica em “Pesquisa no Google”;</li><li>Uma [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) é aberta no browser padrão contendo o trecho selecionado em uma pesquisa no Google;</li>|
 |**Exceção**| O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não possui conexão com o Google;<br>  O trecho selecionado não possui texto;|
 
-## CEN34 - Recolher categoria:
+## Recolher categoria
 | | |
 | ------| ------|
 |**Objetivo**| Tornar listagem de canais de uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) mais simples;|
@@ -426,7 +427,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Episódios**| <li>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) faz login na aplicação;</li><li> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolhe algum [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor) que seja [membro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#membro); </li><li> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) pressiona a seta ao lado do nome de uma [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria);</li><li> Os canais não ativos se tornam invisíveis;</li>|
 |**Exceção**| [categoria](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#categoria) sem canais;<br>  [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não pertence a nenhum [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor);|
 
-## CEN35 - Sair de Chamada Privada:
+## Sair de Chamada Privada
 | | |
 | ------| ------|
 |**Objetivo**| Sair de uma conversa privada.|
@@ -437,7 +438,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| - |
 |**Exceção**| Queda da internet.<br>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear).|
 
-## CEN36 - Silenciar Canal
+## Silenciar Canal
 | | |
 | ------| ------|
 |**Objetivo**| Não receber [notificações](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#notificação) a respeito do canal em questão.|
@@ -447,7 +448,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Episódios**|O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra no [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor) de sua escolha.<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona o [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) de sua escolha.<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica na opção “Silenciar canal”.<br/>O canal é silenciado.|
 |**Exceção**| O canal não é silenciado.|
 
-## CEN37 - Silenciar usuário
+## Silenciar usuário
 |||
 |--|--|
 |**Objetivo:**| [Silenciar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mutar) o microfone de um [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) em um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor);|
@@ -458,7 +459,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Exceção:**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) alvo não é silenciado; |
 |**Restrição:**| - |
 
-##  CEN38 - Sincronizar contas
+## Sincronizar contas
 | | |
 | ------| ------|
 |**Objetivo**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) sincronizar suas contas de outros aplicativos.|
@@ -469,7 +470,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não possuir outras contas.|
 |**Exceção**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) esquecer o login e senha das outras contas para vincular.|
 
-## CEN39 - Utilizar o Modo Streamer
+## Utilizar o Modo Streamer
 | | |
 | ------| ------|
 |**Objetivo**|esconder os dados privados do [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) enquanto compartilha sua tela.|
@@ -480,7 +481,7 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**|[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não estar conectado ao Discord pelo computador.|
 |**Exceção**| Queda de conexão.<br> apagão|
 
-## CEN40 - Utilizar sobreposição 
+## Utilizar sobreposição 
 | | |
 | ------| ------|
 |**Objetivo**| ativar sobreposição para facilitar comunicação nos jogos.|
