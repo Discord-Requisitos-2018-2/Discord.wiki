@@ -14,17 +14,28 @@
 |13/11/2018| Caio Oliveira | Adição dos cenários: Adicionar método de pagamento, Alterar tema, Convidar para servidor, Enviar arquivo, Iniciar chamada  | 0.2.7
 |16/11/2018| Matheus Rodrigues | Linkando léxicos  | 0.3
 |18/11/2018| William Almeida | Adicionando identificação dos léxicos  | 0.4
-|19/11/2018| Matheus Rodrigues | Ajustando Cenários  | 0.5
+|19/11/2018| Matheus Rodrigues | Ajustando Cenários  | 0.5|
+|19/11/2018| Miguel Alves| Adicionando objetivos, metodologia, resultados e conclusão| 1.0|
 
 
 ## Sumário
 1. [Introdução](#introdução)
-2. [Cenários](#cenários)
-
-# Introdução
+2. [Objetivo](#2conclusão)
+3. [Metodologia](#3metodologia)
+4. [Cenários](#4cenários)
+5. [Resultados](#5resultados)
+6. [Conclusão](#6conclusão)
+ 
+## 1.Introdução
 A utilização da técnica de cenário leva em consideração aspectos de usabilidade e nele é descrito, em linguagem natural, as interações que ocorrem entre o sistema e o usuário em um determinado contexto com pré e pós condições, bem como definir uma parte comportamental do sistema.
 
-## Cenários
+## 2.Objetivo
+O objetivo deste modelo é aplicar a modelagem de requisitos a fim de representar situações presentes dentro do software, como elas ocorrem, recursos necessários, atores e os fluxos que compõem esse escopo específico.
+
+## 3.Metodologia
+O grupo se reuniu e levantou cenários que haviam sido elicitados por artefatos passados, também houve a percepção de novos cenários que existiam dentro do Discord e então os integrantes se dividiram para gerar os cenários. Criou-se um modelo a ser seguido e utilizamos o programa C&L. Todos os cenários foram gerados e cadastrados na ferramente e depois alocados a seguir.
+
+## 4.Cenários
 * [CEN01 - Adicionar amigo](#adicionar-amigo)
 * [CEN02 - Adicionar bot](#adicionar-bot)
 * [CEN03 - Adicionar método de pagamento](#adicionar-método-de-pagamento)
@@ -492,3 +503,8 @@ Episódios| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki
 |**Restrição**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não possuir conexão com a internet<br/>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não estar conectado ao Discord pelo computador<br/>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não possuir jogos instalados na máquina<br/>|
 |**Exceção**| Jogo não abrir ou fechar.<br>Jogo não ser vinculado ao Discord.|
 
+## 5.Resultados
+Foram gerados ao todo 40 cenários. Eles permitiram adquirir uma percepção mais ampla de fluxos específicos que ocorrem no Discord, mas também aprofundar em cada um deles sobre situações específicas dentro de cada um.
+
+## 6.Conclusão
+Ao decorrer da análise dos cenários foi possível elicitar parte do comportamento do software, dinâmica e fluxo.
