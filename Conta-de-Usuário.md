@@ -4,7 +4,7 @@
 | 04/10/2018 | Byron Kamal, João Pedro e Caio Cesar  | Criação do documento e adição do tópico| 0.1 |
 |08/10/2018| Miguel Alves | Refatoração do documento | 0.2 |
 |13/11/2018| Byron Kamal | Refatoração do documento e adição tópico 3|
-|18/11/2018  | Byron Kamal       | Refatoração do documento (mudança da baseline de requisitos após análise) | 0.3 |
+|18/11/2018  | Byron Kamal       | Refatoração do documento (alteração dos IDs dos requisitos devido a atualização na baseline de requisitos(Pós-rastreabilidade)) | 1.0 |
 
 
 # Sumário
