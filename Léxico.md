@@ -32,7 +32,7 @@ O propósito da produção deste artefato é aplicar mais uma vez a modelagem de
 O objetivo deste artefato é trazer uma visão mais clara sobre termos específicos que permeiam o domínio do Discord. Eles se dividem em 3 tipos: verbo, objeto e estado. Cada um deles com um significado e aplicação descritos a seguir.
 
 ## 3.Metodologia
-O grupo se reuniu e utilizou termos já levantados em artefatos passados, levantou novos termos que julgamos importantes para compreensão do domínio do Discord e os cadastramos na ferramenta C&L. Cada léxico se mostrou bastante importante uma vez que linkados em suas aparições, revelaram mais uma vez sua ocorrência dentro do domínio.
+O grupo se reuniu e utilizou termos já levantados em artefatos passados, levantou novos termos que julgamos importantes para compreensão do domínio do Discord e então separamos os termos entre os integrantes e os cadastramos na ferramenta C&L. Cada léxico se mostrou bastante importante uma vez que linkados em suas aparições, revelaram mais uma vez sua ocorrência dentro do domínio.
 
 ## 4.Léxicos
 * [LEX01 - Aba](#aba)
