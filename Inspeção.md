@@ -6,6 +6,7 @@
 | 19/11/2018 | Matheus Rodrigues | Adição Checklist léxicos| 0.3 |
 | 19/11/2018 | Matheus Rodrigues | Ajustando documento| 0.4 |
 | 19/11/2018 | Matheus Rodrigues | Refatorando estrutura| 0.5 |
+| 19/11/2018 | Matheus Rodrigues e Miguel| Adicionando questionário istar| 0.6 |
 |--|--|--|
 
 
