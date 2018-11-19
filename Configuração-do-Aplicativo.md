@@ -14,9 +14,9 @@
 
 ## Sumário
 1. [Introdução](#introdução)
-2. [Storytelling](##Storytelling)
+2. [Storytelling](#storytelling)
 3. [Obervação participativa](#observação-participativa)
-4. [Análise de protocolo](#analise-de-protocolo)
+4. [Análise de protocolo](#análise-de-protocolo)
 5. [Protótipo](#protótipo)
 
 # Introdução
@@ -42,6 +42,8 @@ O observador se insere no ambiente e observa suas [atividades](https://github.co
 Os responsáveis pelo módulo se colocaram no lugar de um [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) no ambiente de configuração. Essa etapa foi realizada sem o uso do Discord, apenas com o que os integrantes se lembravam e conheciam do mesmo. Foi importante para os responsáveis entender os requisitos funcionais do sistema e pensar no que gostariam que fosse diferente.
 
 ## Análise de protocolo
+
+O Discord não possui a opção de recuar os campos de canais e participantes de um servidor. Desse modo, a interface fica um pouco poluida. Nesse caso o protótipo da uma idéia de como ficaria o layout se houvesse as oções de recuo desses campos, para que a área de mensagem fique predominante na interface do Discord. A primeira imagem é a interface atual do Discord. A segunda imagem está com a opção implementada. A terceira imagem é o resultado da interface após a opção de recuo do campo ser executada.
 
 ## Protótipo
 ### Layout original
