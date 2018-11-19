@@ -101,7 +101,14 @@ A equipe se reuniu e definiu várias áreas essenciais do Discord que deveriam s
 >Autor: Igor Aragão
 
 ### 4.92 Chat
- <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/Rich-picture-Chat.jpg"/>
+### Versão 1.0
+ <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/rich_picture_chat01.png"/>
+
+>Autor: Igor Veludo
+
+### 4.92 Chat
+### Versão 2.0
+<img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/Rich-picture-Chat.jpg"/>
 
 >Autor: Igor Veludo
 
