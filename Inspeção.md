@@ -11,7 +11,7 @@
 
 ## Sumário
 1. [Introdução](#introdução)
-2. [Questionário de Cenários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#3-questionário-de-cenários)
+2. [Questionário de Cenários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#2-questionário-de-cenários)
 4. [Checklist de léxicos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#4-checklist-de-léxicos)
 
 ## 1.Introdução
@@ -22,7 +22,7 @@ A inspeção é um método que contribui para garantir a qualidade do produto de
 
 ### 3. Questionário 2
 
-### 3. Questionário 3
+### 4. Questionário 3
 
-### 4. Checklist de léxicos
+### 5. Checklist de léxicos
 * [Checklist de léxicos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Checklist-Léxicos)
