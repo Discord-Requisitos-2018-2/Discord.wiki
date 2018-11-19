@@ -4,6 +4,7 @@
 | 12/11/2018 | Miguel Alves | Criação do documento| 0.1 |
 | 13/11/2018 | Byron Kamal  | Adição de Tópicos|    0.2 |
 | 13/11/2018 | Byron Kamal, Caio César, Caio Oliveira, Igor Aragão, Igor Guimarães, João Pedro, Matheus Rodrigues, Miguel Alves e William Almeida| Tabela de Product backlog e Sprint 01| 0.3 |
+|19/11/2018| Miguel Alves | Adição da conclusão e revisão da metodologia | 1.0 |
 
 
 # Sumário
