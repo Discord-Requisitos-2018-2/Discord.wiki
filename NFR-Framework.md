@@ -31,11 +31,12 @@ Este documento tem como objetivo apresentar o NFR Framework, dividido em metas g
 ### NFRSEG01 - Segurança
 [[NFR/NFRSeguranca.jpg]]
 >Autor: Miguel Alves
-## NRFSUP01 - Suporte v1.0
+## NRFSUP01 - Suporte
+###  Versão 1.0
 ![Suportabilidade v1.0](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/Suportabilidade-NFR-10.png)
 >Autores: William Almeida e Igor Aragão
 
-## NRFSUP02 - Suporte v2.0
+### Versão 2.0
 ![Suportabilidade v2.0](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/Suportabilidade-NFR-20.jpg)
 >Autores: William Almeida
 
