@@ -2,7 +2,7 @@
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
 | 03/10/2018 | Caio Oliveira | Criação do documento | 0.1 |
-| 03/10/2018 | Byron Kamal e Igor Veludo| Adição UC01 até UC05 | 0.2 |
+| 03/10/2018 | Byron Kamal, Igor Veludo e Caio César| Adição UC01 até UC05 | 0.2 |
 | 03/10/2018 | Caio Oliveira | Adição UC06 até UC09 | 0.3 |
 | 13/11/2018 | João Pedro Mota | Adição UC10 até UC14 | 0.4 |
 | 13/11/2018 | William Almeida | Adição UC15 | 0.5 |
@@ -17,13 +17,13 @@
 **Descrição:** Autenticar o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) e permitir seu acesso ao Discord <br/>
 **Ator(es):** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) e Discord <br/>
 **Pré-Requisitos:** Possuir [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) no Discord e não estar logado.
-  
+
 **Fluxo Principal**
 1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) abre o Discord.
 2. O Discord exibe uma tela de login.
 3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) insere email.
 4. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) insere senha. **[FA01]**
-5. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica em "[Entrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#entrar)" para acessar o Discord. 
+5. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica em "[Entrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#entrar)" para acessar o Discord.
 7. O sistema autentica o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário). **[FE01]** **[FE02]**
 
 **Fluxo Alternativo**<br/>
@@ -48,7 +48,7 @@
 4. O sistema identifica que a senha inserida é inválida.
 5. O sistema volta para o passo 2 do fluxo principal.
 
-**Pós-condições:** O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) é autenticado no Discord e tem acesso à sua conta. 
+**Pós-condições:** O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) é autenticado no Discord e tem acesso à sua conta.
 
 **Regras de negócio 01:**
 
@@ -63,7 +63,7 @@
 
 **Ator principal:** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) que ainda não possui [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).
 
-**Pré-requisitos:** O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) deve ter acesso à internet. 
+**Pré-requisitos:** O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) deve ter acesso à internet.
 
 **Fluxo principal**
 
@@ -75,11 +75,11 @@ O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#u
 6. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) recebe um email com um link de confirmação de [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).<br/>
 7. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no link e é redirecionado para a uma tela de confirmação.<br/>
 
-**Fluxo de exceção** 
-**FE01:** Dados inválidos 
-1. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona a opção de [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar). 
+**Fluxo de exceção**
+**FE01:** Dados inválidos
+1. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona a opção de [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).
 2. O sistema disponibiliza uma tela com os campos que precisam ser inseridos.
-3. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) preenche os campos com as informações necessárias. 
+3. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) preenche os campos com as informações necessárias.
 4. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica em “Continuar”.
 5. O sistema identifica campos preenchidos incorretamente.
 6. O sistema retorna ao passo 2 do fluxo principal.
@@ -105,13 +105,13 @@ Senha|De 6 até 218 caracteres|Sim|
 3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) envia a mensagem. 	
 
 **Fluxo Alternativo:**
-**FA01:** 
-1. A mensagem não pode ser enviada	
+**FA01:**
+1. A mensagem não pode ser enviada
 2. Após a mensagem não ter sido enviada, o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) tenta enviar a mensagem novamente.
 3. A mensagem é enviada ao destinatário. 	
 
 **Fluxo de Exceção**
-**FE01:** 
+**FE01:**
 1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) [bloqueado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#bloquear)
 2 .[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) deseja enviar a mensagem a um outro [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).
 3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não consegue enviar a mensagem para pessoas bloqueadas. 	
@@ -130,7 +130,7 @@ Senha|De 6 até 218 caracteres|Sim|
 4. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fixa a mensagem. 	
 
 **Fluxo Alternativo**<br/>
-**FA01:** 
+**FA01:**
 1. Outro forma de fixar a mensagem
 2. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica com o botão direito do mouse na mensagem.
 3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) fixa a mensagem desejada.
@@ -150,7 +150,7 @@ Senha|De 6 até 218 caracteres|Sim|
 3.A pesquisa retorna o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) pesquisado. 	
 
 **Fluxo Alternativo**
-**FA01:** 
+**FA01:**
 1. Procurar [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) pelo campo de pesquisar [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)
 2. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no campo de pesquisa de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).
 3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) procura seu [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) pelo campo de [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).
@@ -180,7 +180,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Fluxo Principal**  | <ol><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra no [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).</li><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) abre [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) opções do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).</li><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)</li><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) envia link para quem deseja [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas).</li></ol>|
 |**Fluxo Alternativo**  | **FA01**  <ol><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) vai na [lista de amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#lista-de-amigos)</li><li>Clica em qual [amigo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#amigo) deseja [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) para [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)</li><li>Escolhe qual para [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor) deseja [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) </li></ol> **FA02** <ol><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra no [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)</li><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) entra na opção de convite instantâneo</li><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) envia link para quem deseja [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas).</li></ol>|
 |**Fluxo Exceção**  | **FE01 - [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) perde [permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) de enviar convites** <ol><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) abre na [aba](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#aba) de opção de [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)</li><li>[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) não possui mais a opção de [convidar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#convidar-pessoas) [usuários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) </li></ol>|
-|**Pós-Condições**  | [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) que recebeu convite pode acessar [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor). 
+|**Pós-Condições**  | [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) que recebeu convite pode acessar [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).
 
 
 ## UC07 - Enviar Arquivo
@@ -323,7 +323,7 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Fluxo principal**| **[FP01]** Este caso se inicia quando o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) deseja alterar o [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) do Discord: <ol><li> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica na opção "Configuração do [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)".</li><li> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica na opção “[idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma)”.</li><li> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona um [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma).</li></ol>|
 |**Pós-condições**|O [idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#idioma) é alterado.|
 
-## UC19 - Excluir conta	
+## UC19 - Excluir conta
 
 | | |
 | ------| ------|
@@ -388,5 +388,3 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Fluxo Alternativo:**|**FA01:**<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) de menu do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona a opção “Criar canal”.<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) insere o nome e seleciona [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>Na confirmação, o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no botão “Criar canal”.<br/>O sistema cria o canal.|
 |**Fluxo de Exceção:**|**FE01:**<br/>A opção criar canal é mostrada a um [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) com [permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão).<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona “Criar canal”.<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) insere nome e escolhe [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>Um administrador retira a [permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) do [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) durante esse processo.<br/>Na confirmação, o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona “Criar canal”.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) não é criado.|
 |**Pós-Condições:**|O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado.|
-
-

@@ -8,6 +8,7 @@
 |14/11/2018 | William Almeida e Igor Aragão | Adição do SR Suporte | 0.2.3|
 |14/11/2018 | Byron Kamal, Igor Veludo | Adição SD e SR Conversa Privada| 0.2.4 |
 |18/11/2018 | Matheus Rodrigues | Adição SD de Conta| 0.3 |
+|18/11/2018 | Caio César | Adição SR de Editar Conta| 0.3.1 |
 |--|--|--|
 
 
@@ -16,7 +17,7 @@
 2. [iStar](#2-istar)
 
 ## 1. Introdução
-## 2. iStar 
+## 2. iStar
 * [Servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Servidor)
 * [Conta](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Conta)
 * [Suporte](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar---Suporte)
