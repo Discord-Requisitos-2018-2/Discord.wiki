@@ -9,8 +9,9 @@
 2. [Técnica](#2-técnica)
 
 ## 1. Introdução
-## 2. Técnica
+Este documento tem como finalidade a apresentação dos artefatos produzidos através das técnicas de elicitação apresentadas em sala pelos professores. Existem várias técnicas para elicitar requisitos, algumas delas foram selecionadas para trabalhar sobre este módulo de Integração com Jogos e suas definições e artefatos serão aqui apresentados. 
 
+## 2. Técnica
 #### 2.1 Análise de Protocolo
 Nesta técnica pede-se à uma pessoa realizar uma tarefa específica e, ao mesmo tempo, explicar em voz alta o processo que está realizando. A ação pode ser registrada de registro manual ou gravação de áudio/vídeo.
 
