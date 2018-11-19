@@ -4,6 +4,7 @@
 | 12/11/2018 | Miguel Alves | Criação do documento| 0.1 |
 | 18/11/2018 | Caio Oliveira | Adição questionário de cenários| 0.2 |
 | 19/11/2018 | Matheus Rodrigues | Adição Checklist léxicos| 0.3 |
+| 19/11/2018 | Matheus Rodrigues | Ajustando documento| 0.4 |
 |--|--|--|
 
 
@@ -12,6 +13,7 @@
 2. []()
 
 ## 1.Introdução
+A inspeção é um método que contribui para garantir a qualidade do produto de software. Todas as etapas do processo de desenvolvimento de software são suscetíveis à incorporação de defeitos, que podem ser detectados pela inspeção e posteriormente removidos.Logo, revisaremos os documentos de elicitação, os cenários e léxicos, os Casos de Usos produzidos, as histórias de usuário levantas, os diagramas NFR e os diagramas iStar.
 
 ## 2.Objetivos
 
