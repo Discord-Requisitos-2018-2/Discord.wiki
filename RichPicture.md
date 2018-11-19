@@ -15,7 +15,7 @@
 |04/11/2018| Igor Veludo |  Adição do Rich Picture do Chat | 0.9.2 |
 |12/11/2018| João Pedro Mota, Igor Veludo, Byron Kamal |  Adição do Rich Picture do Chat | 0.9.3 |
 |12/11/2018| Caio César Beleza |  Adição do Rich Picture de Adicionar Amigos | 0.9.4 |
-|19/11/2018| Miguel Alves | Adicionando identificações | 1.0|
+|19/11/2018| Miguel Alves | Adicionando identificações, objetivo, metodologia, resultados e conclusão | 1.0|
 
 # Sumário
 1. [Introdução](#1introdução)
