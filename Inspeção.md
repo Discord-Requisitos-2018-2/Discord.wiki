@@ -3,6 +3,7 @@
 |--|--|--|--|
 | 12/11/2018 | Miguel Alves | Criação do documento| 0.1 |
 | 18/11/2018 | Caio Oliveira | Adição questionário de cenários| 0.2 |
+| 19/11/2018 | Matheus Rodrigues | Adição Checklist léxicos| 0.3 |
 |--|--|--|
 
 
@@ -22,3 +23,5 @@
 ### 3.2 Questionário 2
 
 ### 3.3 Questionário 3
+
+[Checklist de léxicos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Checklist-Léxicos)
