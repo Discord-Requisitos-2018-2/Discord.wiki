@@ -12,6 +12,7 @@
 2. [Técnica](#2-técnica)
 
 ## 1. Introdução
+Este documento tem como finalidade a apresentação dos artefatos produzidos através das técnicas de elicitação apresentadas em sala pelos professores. Existem várias técnicas para elicitar requisitos, algumas delas foram selecionadas para trabalhar sobre este módulo de CHAT e suas definições e artefatos serão aqui apresentados. 
 ## 2. Técnica
 
 #### 2.1 Análise de Protocolo
