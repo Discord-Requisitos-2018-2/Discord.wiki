@@ -62,6 +62,12 @@ O grupo se reuniu e levantou as argumentações referentes aos conflitos ocorrid
 >Autor: Matheus Rodrigues
 
 ### 4.7 "Chat Discord"
+#### Versão 1.0
+![Chat Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/argumentacao_chat01.png)
+>Autor: Igor Veludo
+
+### 4.7 "Chat Discord"
+#### Versão 2.0
 ![Chat Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/argumentacao_chat_final.png)
 >Autor: Igor Veludo
 
