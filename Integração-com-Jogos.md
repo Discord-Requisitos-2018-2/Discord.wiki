@@ -21,7 +21,6 @@ Abaixo estão os requisitos elicitados:
 |--|--|
 |**ID**|**Técnica de elicitação**|
 |AnaProInt01| [Análise de Protocolo Integração - João Pedro](https://drive.google.com/open?id=1hPbdQGdl0LGhcG1fP8GuvOCHsqeuhbTV)|
-|AnaProConta02| [Análise de Protocolo Configuração de conta - Byron e João Pedro](https://drive.google.com/open?id=10j6rLTwAx1g8PWPh4j5RSoEyXHfn0Q7k)|
 
 <br>
 
