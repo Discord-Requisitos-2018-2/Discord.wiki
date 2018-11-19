@@ -21,4 +21,4 @@
 * [Servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Servidor)
 * [Conta](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Conta)
 * [Suporte](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar---Suporte)
-* [Conversa Privada](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Chamada-Privada)
+* [Conversa Privada](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/iStar-Conversa-Privada)
