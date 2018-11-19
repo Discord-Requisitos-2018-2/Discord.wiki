@@ -10,56 +10,70 @@
 |04/11/2018| Igor Veludo |  Adição da argumentação do Chat |0.8|
 |12/11/2018| Igor Aragão |  Adição da argumentação do HypeSquad |0.9|
 |12/11/2018| João Pedro Mota |  Adição da argumentação de Utilização Diária |0.9.1|
+|19/11/2018| Miguel Alves | Adição das identificações, objetivo, metodologia, resultados e conclusão | 1.0 |
 
 # Sumário
 1. [Introdução](#1introdução)  
-2. [Argumentação](#2argumentação) <br>
-   2.1 [Diferencial](#21-diferencial-discord)<br> 
-   2.2 [Bot](#22-por-que-utilizar-um-bot)<br>
-   2.3 [Servidor](#23-por-que-usar-um-servidor)<br>
-   2.4 [Monetização Discord](#24-monetização-discord)<br>
-   2.5 [Sistema de Parceria](#25-porque-ser-parceiro-do-discord)<br>
-   2.6 [A opção Desativar conta deve existir?](#26-a-opção-desativar-conta-deve-existir)<br>
-   2.7 [Chat Discord](#27-chat-discord)<br>
-   2.8 [HypeSquad](#28-hypesquad)<br>
-   2.9 [Utilização Diária](#29-Utilização-Diária)<br>
-
+2. [Objetivo](#2-objetivo)
+3. [Metodologia](#3-metodologia)
+4. [Argumentação](#2argumentação) <br>
+   4.1 [ARG01 - Diferencial](#21-diferencial-discord)<br> 
+   4.2 [ARG02 - Bot](#22-por-que-utilizar-um-bot)<br>
+   4.3 [ARG03 - Servidor](#23-por-que-usar-um-servidor)<br>
+   4.4 [ARG04 - Monetização Discord](#24-monetização-discord)<br>
+   4.5 [ARG05 - Sistema de Parceria](#25-porque-ser-parceiro-do-discord)<br>
+   4.6 [ARG06 - A opção Desativar conta deve existir?](#26-a-opção-desativar-conta-deve-existir)<br>
+   4.7 [ARG07 - Chat Discord](#27-chat-discord)<br>
+   4.8 [ARG08 - HypeSquad](#28-hypesquad)<br>
+   4.9 [ARG09 - Utilização Diária](#29-Utilização-Diária)<br>
+5. [Resultados](#5-resultados)
+6. [Conclusão](#6-conclusão)
 ## 1.Introdução
 ACE é um framework utilizado para verificar e estruturar a validade dos argumentos e artefatos discutidos em uma reunião envolvendo as pessoas interessadas no projeto.
- 
-## 2.Argumentação
-### 2.1 "Diferencial Discord"
+
+## 2.Objetivo
+O objetivo da argumentação é permitir a verificação da validade de uma questão que gerou conflito enquanto se estava elicitando os requisitos e verificar qual argumento leva ao caminho "vencedor".
+## 3.Metodologia
+O grupo se reuniu e levantou as argumentações referentes aos conflitos ocorridos durante a geração dos RichPictures. Isso fez com que os RichPictures gerassem conflitos dentro de seus escopos onde os responsáveis pelos RichPictures também participaram de suas argumentações. As argumentações geradas se encontram a seguir.
+## 4.Argumentação
+### 4.1 "Diferencial Discord"
 [[Argumentacao/ArgumentacaoDiferencial.png]]
 >Autores: Miguel Alves, Igor Aragão e William Almeida
 
-### 2.2 "Por que utilizar um Bot?"
+### 4.2 "Por que utilizar um Bot?"
 ![Bot-argumentação](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Bot-argumenta%C3%A7%C3%A3o.jpg)
 >Autor: Byron Kamal
 
-### 2.3 "Por que usar um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)?"
+### 4.3 "Por que usar um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)?"
 [[Argumentacao/ArgumentacaoDiscordServidorMiguel.jpg]]
 >Autor: Miguel Alves
 
-### 2.4 "Monetização Discord"
+### 4.4 "Monetização Discord"
 ![Monetizacao Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Money-argumentacao.jpg)
 >Autores: João Pedro Mota, Byron Kamal e Igor Veludo
 
-### 2.5 "Porque ser parceiro do Discord?"
+### 4.5 "Porque ser parceiro do Discord?"
 ![Sistema Parceria Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/sistem_parceria_argumentacao.jpg)
 >Autor: William Almeida
 
-### 2.6 "A opção [Desativar conta](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#desativar-conta) deve existir?"
+### 4.6 "A opção [Desativar conta](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#desativar-conta) deve existir?"
 [[Argumentacao/desativar-conta.png]]
 >Autor: Matheus Rodrigues
 
-### 2.7 "Chat Discord"
+### 4.7 "Chat Discord"
 ![Chat Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/argumentacao_chat_final.png)
 >Autor: Igor Veludo
 
-### 2.8 "HypeSquad"
+### 4.8 "HypeSquad"
 ![HypeSquad](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Argumentacao-HypeSquad.png)
 >Autor: Igor Aragão
 
-### 2.9 "Utilização Diária"
+### 4.9 "Utilização Diária"
 ![Utilização Diária](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Argumentacao/Argumentacao-Utilizacao%20Diaria.jpg)
 >Autor: João Pedro Mota
+
+## 5.Resultados
+Foram geradas ao todo 9 argumentações. Essas argumentações nos permitiram ter uma visão melhor sobre o funcionamento do Discord e sobre as decisões que foram tomadas segundo os conflitos gerados. Nos deu uma visão sobre os prós e contras de cada uma das situações.
+
+## 6.Conclusão
+Conclui-se que o ACE é um framework poderoso para se manter o rastro e entender cada decisão ou desvio de caminho que ocorre dentro de um sistema, revelando os pontos fortes e fracos de cada um deles bem como o que a preferência gera sobre cada escolha.
