@@ -13,6 +13,37 @@
 |18/11/2018| William Almeida | Adicionando UC25  | 1.0 |
 |19/11/2018| Matheus Rodrigues | Refatorando documento  | 1.1 |
 |19/11/2018| Matheus Rodrigues | Ajustando tabelas  | 1.2 |
+|19/11/2018| Matheus Rodrigues | Organizando sumário  | 1.3 |
+
+## Sumário
+1.[Especifião dos casos de uso](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#especificação-dos-casos-de-uso)
+
+* [UC01 - Fazer Login](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc01---fazer-login)
+* [UC02 - Cadastrar Usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc02---cadastrar-usuário)
+* [UC03 - Enviar Mensagens de Texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc03---enviar-mensagens-de-texto)
+* [UC04 - Fixar Mensagens](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc04---fixar-mensagens)
+* [UC05 - Buscar Amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc05---buscar-amigos)
+* [UC06 - Convidar para servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc01---convidar-para-servidor)
+* [UC07 - Enviar Arquivo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc07---enviar-arquivo)
+* [UC08 - Adicionar método de pagamento](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc08---adicionar-método-de-pagamento)
+* [UC09 - Iniciar chamada](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc09---iniciar-chamada)
+* [UC10 - Inicializar jogos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc10---inicializar-jogos)
+* [UC11 - Utilizar o Modo Streamer](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc11---utilizar-o-modo-streamer)
+* [UC12 - Sincronizar contas](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc12---sincronizar-contas)
+* [UC13 - Utilizar sobreposição](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc13---utilizar-sobreposição)
+* [UC14 - Atribuir cargo](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc14---atribuir-cargo)
+* [UC15 - Consultar suporte](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc15---consultar-suporte)
+* [UC16 - Bloquear usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc16---bloquear-usuário)
+* [UC17 - Alterar avatar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc17---alterar-avatar)
+* [UC18 - Alterar idioma](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc18---alterar-idioma)
+* [UC19 - Excluir conta](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc19---excluir-conta)
+* [UC20 - Excluir mensagem](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc20---excluir-mensagem)
+* [UC21 - Excluir canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc21---excluir-canal-de-texto)
+* [UC22 - Deixar servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc22---deixar-servidor)
+* [UC23 - Criar canal de voz](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc23---criar-canal-de-voz)
+* [UC24 - Criar canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc24---criar-canal-de-texto)
+* [UC25 - Adicionar reação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc25---adicionar-reação)
+
 
 # Especificação dos Casos de Uso
 
