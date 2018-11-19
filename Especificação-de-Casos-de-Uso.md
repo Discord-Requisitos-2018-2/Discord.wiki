@@ -9,7 +9,8 @@
 | 13/11/2018 | Matheus Rodrigues | Adição UC16 e UC17 | 0.6 |
 | 13/11/2018 | Matheus Rodrigues | Adição UC18, UC19 e UC20 | 0.7 |
 |13/11/2018 | Miguel Alves | Adição dos UC21, UC22, UC23 e UC24 | 0.8|
-|16/11/2018| Matheus Rodrigues | Linkando léxicos  | 0.9
+|16/11/2018| Matheus Rodrigues | Linkando léxicos  | 0.9 |
+|18/11/2018| William Almeida | Adicionando UC25  | 1.0 |
 
 # Especificação dos Casos de Uso
 
@@ -388,3 +389,14 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Fluxo Alternativo:**|**FA01:**<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no [ícone](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#ícone) de menu do [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor).<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona a opção “Criar canal”.<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) insere o nome e seleciona [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>Na confirmação, o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no botão “Criar canal”.<br/>O sistema cria o canal.|
 |**Fluxo de Exceção:**|**FE01:**<br/>A opção criar canal é mostrada a um [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) com [permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão).<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona “Criar canal”.<br/>O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) insere nome e escolhe [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto).<br/>Um administrador retira a [permissão](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#permissão) do [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) durante esse processo.<br/>Na confirmação, o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona “Criar canal”.<br/>O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) não é criado.|
 |**Pós-Condições:**|O [canal de texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#canal-de-texto) é criado.|
+
+## UC25 - Adicionar reação
+|   |   |
+|---|---|
+|**Descrição:**| Adicionar algum [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) em alguma [mensagem](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico#mensagem) do chat.|
+|**Ator(es):**|[usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário)<br/> Atendende do Discord|
+| **Pré-Requisitos:** | Acesso à plataforma discord.gg |
+| **Fluxo Principal**| **[FP01]** <br> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) abre a aplicação;<br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) realiza o login; <br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona um [chat privado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#mensagem-direta) ou um [chat](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#chat) de [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor);<br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) escolhe alguma mensagem;<br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no botão de adicionar [reação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#reação);<br/> O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona um [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) na lista que é exibida na tela;<br/> O [emoji](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#emoji) fica visível embaixo da [mensagem](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico#mensagem) selecionada; |
+|**Fluxo Alternativo** | - |
+|**Fluxo de Exceção**| **[FE01]**<br> [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) aperta em "Adicionar [reação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico#rea%C3%A7%C3%A3o)" <br/> [Mensagem](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico#mensagem) foi excluída|
+|**Pós-condições:**| O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) anexa um emoji à [mensagem](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico#mensagem) |
