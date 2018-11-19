@@ -20,7 +20,7 @@ Os integrantes realizaram a correção dos erros encontrados e ajustes necessár
 
 **Checklist**
 
-**Usuário Nitro 3.0**
+**Usuário Nitro 2.0**
 
 |||
 |-|-|
