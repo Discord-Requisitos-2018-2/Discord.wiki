@@ -2,7 +2,8 @@
 | Data | Autor | Descrição | Versão |
 |--|--|--|--|
 | 12/11/2018 | João Pedro Mota | Criação do documento, adição de vídeo e tabelas| 0.1 |
-|18/11/2018  | Byron Kamal       | Refatoração do documento (alteração dos IDs dos requisitos devido a atualização na baseline de requisitos(Pós-rastreabilidade)) | 1.0 |
+|18/11/2018  | Byron Kamal       | Refatoração do documento (alteração dos IDs dos requisitos devido a atualização na baseline de requisitos(Pós-rastreabilidade)) | 0.2 |
+| 19/11/2018 | João Pedro Mota | Refatoração do documento| 0.3 |
 
 ## Sumário
 1. [Introdução](#1-introdução)
@@ -15,8 +16,14 @@ Este documento tem como finalidade a apresentação dos artefatos produzidos atr
 #### 2.1 Análise de Protocolo
 Nesta técnica pede-se à uma pessoa realizar uma tarefa específica e, ao mesmo tempo, explicar em voz alta o processo que está realizando. A ação pode ser registrada de registro manual ou gravação de áudio/vídeo.
 
-- Neste módulo foi usada a técnica:<br/><strong>Análise de Protocolo</strong> (<a href="https://drive.google.com/open?id=1hPbdQGdl0LGhcG1fP8GuvOCHsqeuhbTV">clique aqui</a> e <a href="https://drive.google.com/open?id=10j6rLTwAx1g8PWPh4j5RSoEyXHfn0Q7k">aqui</a> para ver os vídeos)<br/>
-Abaixo estão os requisitos elicitados: 
+Abaixo estão os requisitos elicitados:
+ <br>
+|--|--|
+|**ID**|**Técnica de elicitação**|
+|AnaProInt01| [Análise de Protocolo Integração - João Pedro](https://drive.google.com/open?id=1hPbdQGdl0LGhcG1fP8GuvOCHsqeuhbTV)|
+|AnaProConta02| [Análise de Protocolo Configuração de conta - Byron e João Pedro](https://drive.google.com/open?id=10j6rLTwAx1g8PWPh4j5RSoEyXHfn0Q7k)|
+
+<br>
 
 | ID | Descrição |
 |--|--|
