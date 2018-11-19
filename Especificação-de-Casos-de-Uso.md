@@ -9,15 +9,34 @@
 | 13/11/2018 | Matheus Rodrigues | Adição UC16 e UC17 | 0.6 |
 | 13/11/2018 | Matheus Rodrigues | Adição UC18, UC19 e UC20 | 0.7 |
 |13/11/2018 | Miguel Alves | Adição dos UC21, UC22, UC23 e UC24 | 0.8|
-|16/11/2018| Matheus Rodrigues | Linkando léxicos  | 0.9 |
-|18/11/2018| William Almeida | Adicionando UC25  | 1.0 |
-|19/11/2018| Matheus Rodrigues | Refatorando documento  | 1.1 |
-|19/11/2018| Matheus Rodrigues | Ajustando tabelas  | 1.2 |
-|19/11/2018| Matheus Rodrigues | Organizando sumário  | 1.3 |
+|16/11/2018| Matheus Rodrigues | Linkando léxicos  | 0.90 |
+|18/11/2018| William Almeida | Adicionando UC25  | 0.91 |
+|19/11/2018| Matheus Rodrigues | Refatorando documento  | 0.92 |
+|19/11/2018| Matheus Rodrigues | Ajustando tabelas  | 0.93 |
+|19/11/2018| Matheus Rodrigues | Organizando sumário  | 0.94 |
+|19/11/2018| Miguel Alves | Adição de introdução
+
 
 ## Sumário
-1.[Especifião dos casos de uso](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#especificação-dos-casos-de-uso)
+1.[Introdução](#1introdução)
+2.[Objetivo](#2objetivo)
+3.[Metodologia](#3metodologia)
+4.[Especificações de caso de uso](#4especificação-de-caso-de-uso)
+5.[Resultado](#5resultado)
+6.[Conclusão](#6conclusão)
 
+
+## 1.Introdução
+Esse documento tem a finalidade de apresentar por meio de especificações e detalhamentos os casos de uso referentes ao Discord, uma das formas mais efetivas de focar e modelar os requisitos funcionais.
+
+## 2.Objetivo
+O objetivo a ser alcançado é representar comportamentos e características de funcionalidades referentes ao Discord, 
+a fim de levantar requisitos para a modelagem.
+
+## 3.Metodologia
+O grupo se reuniu e tomou alguns cenários considerados importantes e estes foram divididos entre os integrantes para que a especificação fosse feita seguindo um modelo que foi criado e disponibilizado pelo grupo. As especificações feitas se encontram a seguir.
+
+## 4.Especificação de caso de uso
 * [UC01 - Fazer Login](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc01---fazer-login)
 * [UC02 - Cadastrar Usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc02---cadastrar-usuário)
 * [UC03 - Enviar Mensagens de Texto](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Especificação-de-Casos-de-Uso#uc03---enviar-mensagens-de-texto)
@@ -349,3 +368,8 @@ Senha|De 6 até 218 caracteres|Sim|
 |**Fluxo Alternativo** | - |
 |**Fluxo de Exceção**| **[FE01]**<br> [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) aperta em "Adicionar [reação](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico#rea%C3%A7%C3%A3o)" <br/> [Mensagem](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico#mensagem) foi excluída|
 |**Pós-condições:**| O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) anexa um emoji à [mensagem](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico#mensagem) |
+
+## 5.Resultado
+Foram especificados 25 casos de uso no total, modelando funcionalidades e funcionamentos dentro do Discord e percebendo fluxos alternativos ou que não devem ou podem ocorrer. Assim, a compreensão do sistema cresceu mais ainda se tornando muito mais específica.
+## 6.Conclusão
+Após as especificações dos casos de uso pudemos perceber que o grupo absorveu um entendimento muito maior do domínio do Discord. Novos fluxos foram descobertos, exceções observadas e na verdade uma visão muito mais aprofundada foi adquirida. A especificação dos casos de uso é vital para se ter uma visão mais profunda de uma aplicação ou sistema.
