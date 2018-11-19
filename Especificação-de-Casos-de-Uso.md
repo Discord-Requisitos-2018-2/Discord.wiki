@@ -14,7 +14,7 @@
 |19/11/2018| Matheus Rodrigues | Refatorando documento  | 0.92 |
 |19/11/2018| Matheus Rodrigues | Ajustando tabelas  | 0.93 |
 |19/11/2018| Matheus Rodrigues | Organizando sumário  | 0.94 |
-|19/11/2018| Miguel Alves | Adição de introdução
+|19/11/2018| Miguel Alves | Adição de introdução| 1.0|
 
 
 ## Sumário
