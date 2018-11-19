@@ -10,11 +10,11 @@ Data|Autor(es)|Descrição|Versão
 1. [Introdução](#1introdução)
 2. [Objetivo](#2objetivo)
 3. [Metodologia](#3metodologia)
-4. [Módulos](#4módulos)
- + [Usabilidade](#usabilidade)
- + [Confiabilidade](#confiabilidade)
- + [Desempenho](#desempenho)
- + [Suportabilidade](#suportabilidade)
+4. [Módulos](#4módulos)<br>
+  4.1 [Usabilidade](#usabilidade)<br>
+  4.2 [Confiabilidade](#confiabilidade)<br>
+  4.3 [Desempenho](#desempenho)<br>
+  4.4 [Suportabilidade](#suportabilidade)<br>
 5. [Resultado](#5resultado)
 6. [Conclusão](#6conclusão)
 
