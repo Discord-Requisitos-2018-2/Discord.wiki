@@ -21,7 +21,7 @@
 5. [Protótipo](#protótipo)
 
 # Introdução
-
+Este documento tem como finalidade a apresentação dos artefatos produzidos através das técnicas de elicitação apresentadas em sala pelos professores. Existem várias técnicas para elicitar requisitos, algumas delas foram selecionadas para trabalhar sobre este módulo de Configuração do Aplicativo e suas definições e artefatos serão aqui apresentados. 
 # Técnicas utilizadas
 
 ## Storytelling
