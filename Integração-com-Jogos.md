@@ -19,7 +19,7 @@ Abaixo estão os requisitos elicitados:
 | ID | Descrição |
 |--|--|
 |RF1|O sistema deve permitir a integração com plataformas de jogos|
-|RF11|O sistema deve permitir a visualização da [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) de amigos nos jogos|
-|RF70|O sistema deve permitir ao usuário iniciar um jogo instalado na máquina a partir do Discord|
+|RF11|O sistema deve permitir a visualização da [atividade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#atividade) de [amigos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico#amigo) nos jogos|
+|RF70|O sistema deve permitir ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/L%C3%A9xico#usu%C3%A1rio) iniciar um jogo instalado na máquina a partir do Discord|
 |RF71|O sistema deve possuir a opção de ativar a sobreposição em jogos para facilitar a comunicação|
 |RNF3|O sistema deve permitir fácil interação entre o aplicativo e os jogos instalados|
