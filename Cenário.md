@@ -33,7 +33,7 @@ A utilização da técnica de cenário leva em consideração aspectos de usabil
 O objetivo deste modelo é aplicar a modelagem de requisitos a fim de representar situações presentes dentro do software, como elas ocorrem, recursos necessários, atores e os fluxos que compõem esse escopo específico.
 
 ## 3.Metodologia
-O grupo se reuniu e levantou cenários que haviam sido elicitados por artefatos passados, também houve a percepção de novos cenários que existiam dentro do Discord e então os integrantes se dividiram para gerar os cenários. Criou-se um modelo a ser seguido e utilizamos o programa C&L. Todos os cenários foram gerados e cadastrados na ferramente e depois alocados a seguir.
+O grupo se reuniu e levantou cenários que haviam sido elicitados por artefatos passados, também houve a percepção de novos  que existiam dentro do Discord e então os integrantes se dividiram para criar os cenários. Criou-se um modelo a ser seguido e utilizamos o programa C&L. Todos os cenários foram gerados e cadastrados na ferramenta e depois alocados a seguir.
 
 ## 4.Cenários
 * [CEN01 - Adicionar amigo](#adicionar-amigo)
