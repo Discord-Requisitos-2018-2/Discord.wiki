@@ -11,45 +11,21 @@
 |13/11/2018 | Miguel Alves | Adição dos UC21, UC22, UC23 e UC24 | 0.8|
 |16/11/2018| Matheus Rodrigues | Linkando léxicos  | 0.9 |
 |18/11/2018| William Almeida | Adicionando UC25  | 1.0 |
+|19/11/2018| Matheus Rodrigues | Refatorando documento  | 1.1 |
 
 # Especificação dos Casos de Uso
 
 ## UC01 - Fazer Login
-**Descrição:** Autenticar o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) e permitir seu acesso ao Discord <br/>
-**Ator(es):** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) e Discord <br/>
-**Pré-Requisitos:** Possuir [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) no Discord e não estar logado.
 
-**Fluxo Principal**
-1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) abre o Discord.
-2. O Discord exibe uma tela de login.
-3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) insere email.
-4. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) insere senha. **[FA01]**
-5. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica em "[Entrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#entrar)" para acessar o Discord.
-7. O sistema autentica o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário). **[FE01]** **[FE02]**
-
-**Fluxo Alternativo**<br/>
-**FA01:** O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) esqueceu a senha
-1. Após digitar email, o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona opção de recuperar senha.
-2. O Discord envia um e-mail de recuperação de senha para o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).
-3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) abre e-mail e redefine senha.
-4. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) recomeça o fluxo principal.
-
-**Fluxo de Exceção**<br/>
-**FE01:** E-mail inválido
-1. O Discord disponibiliza os campos que precisam ser inseridos.
-2. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) preenche seu e-mail e senha.
-3. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona a opção para entrar.
-4. O Discord identifica que o e-mail inserido não atende ao padrão esperado.
-5. O Discord volta para o passo 2 do fluxo principal.
-
-**FE02**: Senha inválida
-1. O sistema disponibiliza os campos.
-2. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) preenche seu e-mail e senha.
-3. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona a opção para entrar.
-4. O sistema identifica que a senha inserida é inválida.
-5. O sistema volta para o passo 2 do fluxo principal.
-
-**Pós-condições:** O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) é autenticado no Discord e tem acesso à sua conta.
+|||
+|--|--|
+|**Descrição:**| Autenticar o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) e permitir seu acesso ao Discord|
+|**Ator(es):**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) e Discord|
+|**Pré-Requisitos:**| Possuir [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) no Discord e não estar logado.|
+|**Fluxo Principal**|1. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) abre o Discord.<br>2. O Discord exibe uma tela de login.<br>3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) insere email.<br>4. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) insere senha. **[FA01]**<br>5. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica em "[Entrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#entrar)" para acessar o Discord.<br>6. O sistema autentica o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário). **[FE01]** **[FE02]**|
+|**Fluxo Alternativo**|**FA01:** O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) esqueceu a senha<br>1. Após digitar email, o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona opção de recuperar senha.<br>2. O Discord envia um e-mail de recuperação de senha para o [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário).<br>3. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) abre e-mail e redefine senha.<br>4. [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) recomeça o fluxo principal.|
+|**Fluxo de Exceção**|**FE01:** E-mail inválido<br>1. O Discord disponibiliza os campos que precisam ser inseridos.<br>2. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) preenche seu e-mail e senha.<br>3. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona a opção para entrar.<br>4. O Discord identifica que o e-mail inserido não atende ao padrão esperado.<br>5. O Discord volta para o passo 2 do fluxo principal.<br>**FE02**: Senha inválida<br>1. O sistema disponibiliza os campos.<br>2. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) preenche seu e-mail e senha.<br>3. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona a opção para entrar.<br>4. O sistema identifica que a senha inserida é inválida.<br>5. O sistema volta para o passo 2 do fluxo principal.|
+|**Pós-condições:**| O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) é autenticado no Discord e tem acesso à sua conta.|
 
 **Regras de negócio 01:**
 
@@ -60,33 +36,14 @@
 
 
 ## UC02 - Cadastrar Usuário
-**Descrição:** Este caso de uso permite ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) se [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) na aplicação.
-
-**Ator principal:** [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) que ainda não possui [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).
-
-**Pré-requisitos:** O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) deve ter acesso à internet.
-
-**Fluxo principal**
-
-O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) acessa o Discord<br/>
-2. O Discord disponibiliza uma tela com os campos que precisam ser inseridos.<br/>
-3. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) preenche os campos com as informações necessárias. <br/>
-4. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica em “Continuar”.<br/>
-5. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) é direcionado para a tela inicial do Discord.<br/>
-6. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) recebe um email com um link de confirmação de [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).<br/>
-7. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no link e é redirecionado para a uma tela de confirmação.<br/>
-
-**Fluxo de exceção**
-**FE01:** Dados inválidos
-1. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona a opção de [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).
-2. O sistema disponibiliza uma tela com os campos que precisam ser inseridos.
-3. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) preenche os campos com as informações necessárias.
-4. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica em “Continuar”.
-5. O sistema identifica campos preenchidos incorretamente.
-6. O sistema retorna ao passo 2 do fluxo principal.
-7. O sistema indica os campos que foram preenchidos incorretamente
-
-**Pós condições:** O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) foi [cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) com sucesso.
+|||
+|-|-|
+|**Descrição:**| Este caso de uso permite ao [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) se [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) na aplicação.|
+|**Ator principal:**| [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) que ainda não possui [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).|
+|**Pré-requisitos:**| O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) deve ter acesso à internet.|
+|**Fluxo principal**| **[FP01]**<br>1.O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) acessa o Discord<br/>2. O Discord disponibiliza uma tela com os campos que precisam ser inseridos.<br>3. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) preenche os campos com as informações necessárias. <br/>4. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica em “Continuar”.<br/>5. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) é direcionado para a tela inicial do Discord.<br/>6. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) recebe um email com um link de confirmação de [cadastro](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).<br/>7. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica no link e é redirecionado para a uma tela de confirmação.<br/>|
+|**Fluxo de exceção**|**FE01:** Dados inválidos<br>1. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) seleciona a opção de [cadastrar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar).<br>2. O sistema disponibiliza uma tela com os campos que precisam ser inseridos.<br>3. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) preenche os campos com as informações necessárias.<br>4. O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) clica em “Continuar”.<br>5. O sistema identifica campos preenchidos incorretamente.<br>6. O sistema retorna ao passo 2 do fluxo principal.<br>7. O sistema indica os campos que foram preenchidos incorretamente|
+|**Pós condições:**| O [usuário](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#usuário) foi [cadastrado](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#cadastrar) com sucesso.|
 
 **Regras de negócio 01: Campos a serem preenchidos:**
 
