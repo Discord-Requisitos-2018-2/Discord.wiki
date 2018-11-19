@@ -1,18 +1,18 @@
-Planejamento:
+**Planejamento:**
 
 Os artefatos gerados a partir do iStar foram analisados utilizando-se a técnica de verificação por inspeção. Dentro desta técnica foi utilizado o método _checklist_ para verificação.
 
 Fora realizada a divisão dos artefatos entre os integrantes e cada um ficou responsável por analisar o artefato que lhe foi confiado.
 
-Preparação:
+**Preparação:**
 
 Nesta etapa, os integrantes receberam instruções de como realizar a inspeção.
 
-Inspeção:
+**Inspeção:**
 
 Cada integrante que ficou responsável pela inspeção do artefato e como tinham recebido uma preparação prévia, eles puderam identificar os erros e ajustes necessários.
 
-Correção:
+**Correção:**
 
 Os integrantes realizaram a correção dos erros encontrados e ajustes necessários nos artefatos.
 
