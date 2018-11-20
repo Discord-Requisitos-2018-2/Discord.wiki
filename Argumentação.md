@@ -46,7 +46,11 @@ O grupo se reuniu e levantou as argumentações referentes aos conflitos ocorrid
 >Autor: Byron Kamal
 
 ### 4.3 "Por que usar um [servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Léxico#servidor)?"
+#### Versão 1.0
 [[Argumentacao/ArgumentacaoDiscordServidorMiguel.jpg]]
+>Autor: Miguel Alves
+#### Versão 2.0
+[[Argumentacao/ArgumentacaoDiscordServidorMiguelAntes.png]]
 >Autor: Miguel Alves
 
 ### 4.4 "Monetização Discord"
