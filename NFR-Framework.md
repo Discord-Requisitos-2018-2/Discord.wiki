@@ -9,14 +9,18 @@
 |18/11/2018 | Matheus Rodrigues | Adição do NFR de usabilidade do servidor | 0.7 |
 |18/11/2018 | William Almeida | Adição de uma nova versão do NFR de Suportabilidade | 0.8 |
 |18/11/2018 | William Almeida | Identificando NFRs | 0.9 |
-|18/11/2018| Miguel Alves | Adição da metodologia e conclusão| 1.0|
+|19/11/2018| Miguel Alves | Adição da metodologia e conclusão| 1.0|
 
-## 1. Introdução
+## 1.Introdução
 O NFR Framework, também chamado de Softgoal Interdependency Graph(SIG), é utilizado na Engenharia de Requisitos para modelagem de requisitos não funcionais onde estes são representados como metas a serem obtidas.
 ### 1.1 Objetivo
 Este documento tem como objetivo apresentar o NFR Framework, dividido em metas gerais: Usabilidade, Suportabilidade, Segurança e Desempenho.
 
-## 2. NFR
+
+## 2.Metodologia
+O grupo se reuniu e para utilizar o NFR Framework, retomou os módulos de requisitos não funcionais que foram definidos para o modelo de Especificação suplementar. Assim, novamente após definirmos as áreas de trabalho, o grupo se dividiu (em sua maior parte) em duplas e trios e focamos criação dos NFR Frameworks dentro de cada um dos escopos do domínio do Discord.
+
+## 3.NFR
 
 *  [NFRSEG01 - Segurança](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nfrseg01---seguran%C3%A7a)
 *  [NFRSUP01 - Suporte](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nrfsup01---suporte-v10)
@@ -59,3 +63,7 @@ Este documento tem como objetivo apresentar o NFR Framework, dividido em metas g
 ## NFR-USSERV01 - Usabilidade do servidor
 ![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/usabilidade_servidor_discord.jpg)
 >Autor: Matheus Rodrigues
+
+
+## 4.Conclusão
+Com a utiização do NFR Framework foi possível uma identificação de novos requisitos não funcionais e até mesmo de requisitos funcionais que não haviam sido percebidos até o momento. Percebe-se que o NFR Framework é mais efetivo que o modelo de Especificação Suplementar e permitiu uma visão mais ampla e distribuída do domínio do Discord. Este modelo foi de grande importância e impacto para o projeto.
