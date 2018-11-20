@@ -15,6 +15,7 @@
 |04/11/2018| Igor Veludo |  Adição do Rich Picture do Chat | 0.9.2 |
 |12/11/2018| João Pedro Mota, Igor Veludo, Byron Kamal |  Adição do Rich Picture da Monetização | 0.9.3 |
 |12/11/2018| Caio César Beleza |  Adição do Rich Picture de Adicionar Amigos | 0.9.4 |
+|19/11/2018| Matheus Rodrigues |  Adição do Rich Picture configuraçao 1.0 | 0.9.5 |
 |19/11/2018| Miguel Alves | Adicionando identificações, objetivo, metodologia, resultados e conclusão | 1.0|
 
 # Sumário
@@ -24,7 +25,8 @@
 4. [RichPicture](#4richpicture)  
   4.1 [RP01- Geral](#41-geral)<br>
   4.2 [RP02 - Usuários](#42-usuários)<br>
-  4.3 [RP03 - Configuração de Usuário](#43-configuração-de-usuário)<br>
+  4.3 [RP03 - Configuração de Usuário v1.0](#43-configuração-de-usuário-v10)<br>
+  4.3.1 [RP03 - Configuração de Usuário v2.0](#431-configuração-de-usuário-v20)<br>
   4.4 [Conexões](#44-conexões)<br>
     2.4.1 [RP04 - Conexões Spotify](#441-conexões-spotify)<br>
     2.4.2 [RP05 - Conexões Steam](#442-conexões-steam)<br>
@@ -57,9 +59,13 @@ A equipe se reuniu e definiu várias áreas essenciais do Discord que deveriam s
 ### 4.2 Usuários
 [[Rich Picture/usuario.jpg|usuário]]
 >Autor: Matheus Rodrigues e Caio Oliveira
-### 4.3 Configuração de usuário
+### 4.3 Configuração de usuário v1.0
+[[Rich Picture/config-conta-1-0.png|usuário]]
+>Autor: Matheus Rodrigues
+### 4.3.1 Configuração de usuário v2.0
 [[Rich Picture/config-conta.png|usuário]]
 >Autor: Matheus Rodrigues
+
 ### 4.4 Conexões
 #### 4.4.1 Conexões Spotify
 * Rich Picture conexão Spotify
