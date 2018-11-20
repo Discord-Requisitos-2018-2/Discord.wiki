@@ -10,6 +10,7 @@
 |18/11/2018 | William Almeida | Adição de uma nova versão do NFR de Suportabilidade | 0.8 |
 |18/11/2018 | William Almeida | Identificando NFRs | 0.9 |
 |19/11/2018| Miguel Alves | Adição da metodologia e conclusão| 1.0|
+|19/11/2018| Igor Aragão | Adição do NFR de usabilidade geral 2 | 1.1|
 
 ## 1.Introdução
 O NFR Framework, também chamado de Softgoal Interdependency Graph(SIG), é utilizado na Engenharia de Requisitos para modelagem de requisitos não funcionais onde estes são representados como metas a serem obtidas.
@@ -26,6 +27,7 @@ O grupo se reuniu e para utilizar o NFR Framework, retomou os módulos de requis
 *  [NFRSUP01 - Suporte](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nrfsup01---suporte-v10)
 *  [NFRUS01 - Usabilidade nos jogos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nfrus01---usabilidade-nos-jogos)
 *  [NFRUSGERAL01 - Usabilidade geral](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nfr-usgeral01---usabilidade-geral)
+*  [NFRUSGERAL02 - Usabilidade geral](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nfr-usgeral02---usabilidade-geral)
 *  [NFRDES01 - Desempenho](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nfrdes01---desempenho)
 *  [NFR-USSERV01 - Usabilidade do servidor](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/NFR-Framework#nfr-usserv01---usabilidade-do-servidor)
 
@@ -51,6 +53,10 @@ O grupo se reuniu e para utilizar o NFR Framework, retomou os módulos de requis
 ## NFR-USGERAL01 - Usabilidade Geral
 ![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/Usabilidade_Geral-NFR.jpg)
 >Autor: Byron Kamal e Igor Guimarães
+
+## NFR-USGERAL02 - Usabilidade Geral
+![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/NFR/NFR-UsabilidadeGeral2.jpg)
+>Autor: Igor Aragão
 
 ## NFRDES01 - Desempenho 
 ### Versão 1.0
