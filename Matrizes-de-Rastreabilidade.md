@@ -32,5 +32,7 @@ O grupo se reuniu e decidiu pela criação de 3 tabelas a fim de gerar a rastrea
 
 * [Backward-from-tecnicas](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/backward-from-tecnicas)
 
+* [Pós rastreabilidade](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Pos-rastreabilidade)
+
 ## 5.Conclusão
 Após a criação dessas tabelas e todo o rastreamento dos requisitos por meio dos artefatos pudemos perceber o quão importante e vital é a rastreabilidade em um contexto de engenharia de software. A rastreabilidade é justamente o que dá validade aos requisitos levantados e o que mostra o que é necessário mas também o porquê. É interessante notar que todo o software está conectado e que todos os artefatos gerados conversam entre si revelando os elos de ligação entre eles, os stakeholders do sistema e detalhes cruciais presentes. Assim a rastreabilidade de requisitos é vital para qualquer processo de desenvolvimento de software.
