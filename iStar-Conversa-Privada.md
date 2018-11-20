@@ -5,6 +5,10 @@
 ## SR Conversa Privada
 
 ### Usuário
+#### Versão 1.0
+![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/iStar/usuario_chat_voz.png)
+
+#### Versão 2.0
 ![](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/iStar/(Usuario)Conversa%20privada.png)
 >Autor: Byron Kamal
 
