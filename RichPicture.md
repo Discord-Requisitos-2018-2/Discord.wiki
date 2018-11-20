@@ -93,6 +93,10 @@ A equipe se reuniu e definiu várias áreas essenciais do Discord que deveriam s
 >Autor: Byron Kamal
 
 ### 4.6 Servidor
+#### Versão 1.0
+[[Rich Picture/RichPictureDiscordServidorMiguelAntes.jpg]]
+>Autor: Miguel Alves
+#### Versão 2.0
 [[Rich Picture/RichPictureDiscordServidorMiguel.jpg]]
 >Autor: Miguel Alves
 
