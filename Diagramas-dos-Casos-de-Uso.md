@@ -8,6 +8,7 @@
 | 13/11/2018 | Caio Oliveira| Adição do Diagrama 2.5 | 0.5 |
 | 18/11/2018 | Matheus Rodrigues| Adição do Diagrama 2.6 | 0.6 |
 | 19/11/2018 | João Pedro Mota e Igor Veludo| Refatoração do documento  | 0.7 |
+| 19/11/2018 | William Almeida | Adicionando versão do Diagrama de Suporte  | 0.8 |
 |19/11/2018| Miguel Alves | Adição de introdução, objetivo, metodologia, resultado e conclusão | 1.0|
 
 # Sumário
@@ -36,7 +37,12 @@ O grupo se reuniu e dentre os cenários especificados na especificação do caso
 ## 4. Diagrama de Caso de Uso
 
 ### 4.1 Suporte
-![Suporte Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/diagrama-suporte.jpg)
+#### Versão 1.0
+![Suporte Discord](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/diagrama-suporte-10.jpg)
+>Autor: William Almeida
+
+#### Versão 2.0
+![Suporte Discord 2.0](https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/DiagramasUC/diagrama-suporte.jpg)
 >Autor: William Almeida
 
 ### 4.2 Conversar com Amigo
