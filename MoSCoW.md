@@ -8,16 +8,31 @@
 |13/11/2018|   William Almeida    |  Adição da requisitos RF77 e RF78 |  0.4  |
 |18/11/2018|   Igor Veludo    |  Adição dos requisitos RNF9 e RNF10 |  0.5  |
 |18/11/2018|   Igor Veludo    |  Refatoração do documento |  0.6  |
+|19/11/2018| Miguel Alves | Adicionando introdução, objetivo, metodologia e conclusão| 1.0|
 
+1. [Introdução](#1introdução)
+2. [Objetivo](#2objetivo)
+3. [Metodologia](#3metodologia)
+4. [Moscow](#4moscow)
+5. [Conclusão](#5conclusão)
 
+## 1.Introdução
+Este documento tem por finalidade apresentar uma priorização dos requisitos elicitados até o momento. Aplicando a técnica 'Moscow' para decidir quais são as prioridades.
 
-## Legenda
+## 2.Objetivo
+Com essa técnica, pretende-se estabelecer um elo de prioridades e necessidade sobre os requisitos do Discord, aquelas que tem maior valor pro usuário e também as que são básicas (realmente necessárias) relacionadas aos desenvolvedores.
+
+## 3.Metodologia
+O grupo se reuniu e tomou toda a baseline de requisitos levantada até o momento. Então com base nos requisitos levantados aplicamos a ténica 'Moscow' e criamos uma relação de prioridade sobre os requisitos. Levamos em conta a visão do usuário mas também a visão do desenvolvedor e assim conseguimos, por consenso, estabelecer a prioridade definida a seguir.
+
+## 4.Moscow
+### Legenda
 * **_Must_** = Maior prioridade, requisitos de essenciais para o projeto.
 * **_Should_** = Prioridade secundária, requisitos importantes para o projeto.
 * **_Could_** = Terceiro nível de prioridade, requisitos interessantes para o projeto.
 * **_Want_** = Menor prioridade, requisitos desejáveis para o projeto.
 
-## Requisitos Funcionais:
+### Requisitos Funcionais:
 #### Configurações do aplicativo
 | ID | Descrição | Prioridade |
 |--|--|--|
@@ -133,3 +148,6 @@
 
 -------
 **Para ouvir o áudio completo da reunião de priorização de requisitos clique [aqui](https://drive.google.com/file/d/1yIo2sG3DNAyxz95kUA29iJZ65sQZpV7w/view?usp=sharing).**
+
+## 5.Conclusão
+Com a técnica de priorização do Moscow aplicada, pudemos classificar os requisitos conforme as definições aqui relatadas. Assim, podemos ver quais funcionalidades possuem preferências e devem ter o foco primário sobre as demais. Essas funcionalidades são relevantes dentro do Discord e agora podemos ter uma noção de como se relacionam dentro do domínio do Discord.
