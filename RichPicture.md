@@ -94,7 +94,7 @@ A equipe se reuniu e definiu várias áreas essenciais do Discord que deveriam s
 
 ### 4.6 Servidor
 #### Versão 1.0
-[[Rich Picture/RichPictureDiscordServidorMiguelAntes.jpg]]
+[[Rich Picture/RichPictureDiscordServidorMiguelAntes.png]]
 >Autor: Miguel Alves
 #### Versão 2.0
 [[Rich Picture/RichPictureDiscordServidorMiguel.jpg]]
