@@ -12,11 +12,11 @@
 
 
 ## Sumário
-1. [Introdução](#introdução)
-2. [Questionário de Cenários](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#2-questionário-de-cenários)
-3. [Questionário istar](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#3-questionário-istar)
-4. [Checklist casos de uso](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#4-checklist-casos-de-uso)
-5. [Checklist de léxicos](https://github.com/Discord-Requisitos-2018-2/Discord/wiki/Inspeção#5-checklist-de-léxicos)
+1. [Introdução](#1introdução)
+2. [Objetivo](#2objetivo)
+3. [Metodologia](#3metodologia)
+4. [Questionários](#4questionários)
+5. [Conclusão](#5conclusão)
 
 ## 1.Introdução
 A inspeção é um método que contribui para garantir a qualidade do produto de software. Todas as etapas do processo de desenvolvimento de software são suscetíveis à incorporação de defeitos, que podem ser detectados pela inspeção e posteriormente removidos.Logo, revisaremos os documentos de elicitação, os cenários e léxicos, os Casos de Usos produzidos, as histórias de usuário levantas, os diagramas NFR e os diagramas iStar.
