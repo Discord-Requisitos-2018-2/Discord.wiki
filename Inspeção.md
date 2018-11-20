@@ -8,7 +8,7 @@
 | 19/11/2018 | Matheus Rodrigues | Refatorando estrutura| 0.5 |
 | 19/11/2018 | Matheus Rodrigues e Miguel| Adicionando questionário istar| 0.6 |
 |19/11/2018| Miguel Alves | Adicionando Objetivo, metodologia e conclusão | 1.0|
-|--|--|--|
+
 
 
 ## Sumário
