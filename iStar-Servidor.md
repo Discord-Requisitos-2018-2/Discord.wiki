@@ -17,13 +17,14 @@
 
 ## SR Servidor
 ### Usuário
-[[iStar/9 - ServidorSRDiscord.png]]
->Autor: Miguel Alves
-
-### Discord
 #### Versão 1.0
-[[iStar/8 - ServidorSRUser (2).png]]
+[[iStar/9 - ServidorSRDiscord.png]]
 >Autor: Miguel Alves
 #### Versão 2.0
 [[iStar/ServidorSRDiscordNovo.png]]
 >Autor: Miguel Alves
+
+### Discord
+[[iStar/8 - ServidorSRUser (2).png]]
+>Autor: Miguel Alves
+
