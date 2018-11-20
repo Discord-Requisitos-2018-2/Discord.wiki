@@ -35,7 +35,7 @@ O grupo se reuniu e para utilizar o NFR Framework, retomou os módulos de requis
 
 
 ### NFR GERAL
-[[NFR/NFRGeral.jpg]]
+[[NFR/Geral.jpg]]
 >Autor:Miguel Alves
 ### NFRSEG01 - Segurança
 #### Versão 1.0
