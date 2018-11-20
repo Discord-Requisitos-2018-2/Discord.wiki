@@ -11,6 +11,7 @@
 |18/11/2018 | William Almeida | Identificando NFRs | 0.9 |
 |19/11/2018| Miguel Alves | Adição da metodologia e conclusão| 1.0|
 |19/11/2018| Igor Aragão | Adição do NFR de usabilidade geral 2 | 1.1|
+|19/11/2018| Miguel Alves | Adição do NFR Geral| 1.2|
 
 ## 1.Introdução
 O NFR Framework, também chamado de Softgoal Interdependency Graph(SIG), é utilizado na Engenharia de Requisitos para modelagem de requisitos não funcionais onde estes são representados como metas a serem obtidas.
@@ -33,8 +34,14 @@ O grupo se reuniu e para utilizar o NFR Framework, retomou os módulos de requis
 
 
 
-
+### NFR GERAL
+[[NFR/NFRGeral.jpg]]
+>Autor:Miguel Alves
 ### NFRSEG01 - Segurança
+#### Versão 1.0
+[[NFR/NFRSegurancabefore.jpg]]
+>Autor: Miguel Alves
+#### Versão 2.0
 [[NFR/NFRSeguranca.jpg]]
 >Autor: Miguel Alves
 ## NRFSUP01 - Suporte
