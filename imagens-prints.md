@@ -104,6 +104,10 @@
 [[PRINTS/PT53.png]]
 ## PT54
 [[PRINTS/PT54.png]]
+## PT55
+[[PRINTS/PT55.png]]
+## PT56
+[[PRINTS/PT56.png]]
 ## PT57
 [[PRINTS/PT57.png]]
 ## PT58
@@ -132,6 +136,10 @@
 [[PRINTS/PT69.png]]
 ## PT70
 [[PRINTS/PT70.png]]
+## PT71
+[[PRINTS/PT71.png]]
+## PT72
+[[PRINTS/PT72.png]]
 ## PT73
 [[PRINTS/PT73.png]]
 ## PT74
@@ -166,6 +174,10 @@
 [[PRINTS/PT88.png]]
 ## PT89
 [[PRINTS/PT89.png]]
+## PT90
+[[PRINTS/PT90.png]]
+## PT91
+[[PRINTS/PT91.png]]
 ## PT92
 [[PRINTS/PT92.png]]
 ## PT94
