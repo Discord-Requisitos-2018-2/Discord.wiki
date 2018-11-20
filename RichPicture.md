@@ -83,6 +83,11 @@ A equipe se reuniu e definiu várias áreas essenciais do Discord que deveriam s
 >Autor: Caio Oliveira
 
 ### 4.5 Bot
+
+#### Versão 1.0
+ <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/Bot-RichPicture-v1.jpg"/>
+
+#### Versão 2.0 
  <img src="https://github.com/Discord-Requisitos-2018-2/Discord/blob/master/Rich%20Picture/Bot-Rich_Picture-ByronKamal.png"/>
 
 >Autor: Byron Kamal
