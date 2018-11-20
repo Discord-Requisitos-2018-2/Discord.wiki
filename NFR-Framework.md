@@ -72,4 +72,4 @@ O grupo se reuniu e para utilizar o NFR Framework, retomou os módulos de requis
 
 
 ## 4.Conclusão
-Com a utiização do NFR Framework foi possível uma identificação de novos requisitos não funcionais e até mesmo de requisitos funcionais que não haviam sido percebidos até o momento. Percebe-se que o NFR Framework é mais efetivo que o modelo de Especificação Suplementar e permitiu uma visão mais ampla e distribuída do domínio do Discord. Este modelo foi de grande importância e impacto para o projeto.
+Com a utilização do NFR Framework foi possível uma identificação de novos requisitos não funcionais e até mesmo de requisitos funcionais que não haviam sido percebidos até o momento. Percebe-se que o NFR Framework é mais efetivo que o modelo de Especificação Suplementar e permitiu uma visão mais ampla e distribuída do domínio do Discord. Este modelo foi de grande importância e impacto para o projeto.
